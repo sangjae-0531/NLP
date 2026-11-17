@@ -1,0 +1,502 @@
+{
+ "video_id": "B42x1t5SD3k",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 581.1,
+ "usage": {
+  "prompt_tokens": 42420,
+  "completion_tokens": 2153,
+  "stage1_prompt_tokens": 8790,
+  "stage1_completion_tokens": 2130
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "비중소",
+   "target": "비중 축소",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "저는 비중소의 기회는 지금이라고 봅니다.",
+   "time": "00:00",
+   "located_time": "00:00",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "삼성전자",
+   "target": "삼성전자",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이때 매도해야 된다. 언제 매도해야 됩니까?",
+   "time": "00:43",
+   "located_time": "00:53",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "SK 하이닉스",
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이때 매도해야 된다. 언제 매도해야 됩니까?",
+   "time": "00:43",
+   "located_time": "00:53",
+   "direction": "down",
+   "confidence": 0.9997,
+   "probs": {
+    "up": 0.0,
+    "down": 0.9997,
+    "neutral": 0.0003,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "케펙스 전망",
+   "target": "CAPEX 전망",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "케펙스 전망이 꺾일 때",
+   "quote": "하이퍼스켈러들의 실적 발표에서 케펙스 전망이 꺾일 때 원래는 뭐 올해 2,억 달러 투자하기로 했는데 아 우리 조금 이제 슬로우하게 할 것 같습니다. 뭐 한억 달러 투자할게요. 이제 이러면 위험합니다.",
+   "time": "01:06",
+   "located_time": "01:03",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "메모리 스팟 가격과 고정 거래 가격 갭",
+   "target": "메모리 스팟 가격과 고정 거래 가격 갭",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "갭이 빠르게 축소될 때",
+   "quote": "스팟 가격하고 고정 거래 가격이 지금 이제 많이 벌어져 있잖아요. 과거에는 이게 이제 서로 뚫고 내려올 때 데드 크로스 때 이제 봐야 된다고 그랬는데 요즘에는 그렇게 보면 늦을 것 같고 오히려 그 갭이 빠르게 축소될 때 좀 조심해야 될 것 같습니다.",
+   "time": "01:39",
+   "located_time": "01:37",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "리드 타임",
+   "target": "리드 타임",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "리드 타임이 줄면 가격 급락 가능성",
+   "quote": "갑자기 쇼티지였는데 갑자기 원래 주문하면 주문 받는게 인도 받는게 한 40주였는데 갑자기 30주 25주 이런 식으로 리드 타임이 준다 그러면 이제 공급이 원활하다는 거고 그거는 가격이 급하게 꺾일 수도 있다라는 거니까 이제 그런 부분들 좀 조심해야 될 것 같습니다.",
+   "time": "02:00",
+   "located_time": "02:00",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "시장 유동성",
+   "target": "시장 유동성",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "유동성이 마르면 분할 매도 권고",
+   "quote": "전체 시장의 유동성이 이탈한다고 한다면 저 이렇게 보통 비율을 드리거든요. 유동성이 마른다 무조건 다 빠지는 건 아니니까 분할 매도 관점에서 보시는 것들을 가장 추천드리고요.",
+   "time": "02:29",
+   "located_time": "02:30",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "수요와 공급",
+   "target": "수요와 공급",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "수요보다 공급이 많으면 시장 악화",
+   "quote": "가장 중요한 키워드 자체를 수요와 공급으로 보고 있습니다. 늘 수요보다 공급이 많다 그러면 그 시장은 이제 점점 안 좋아지는 거니까 그걸 경계되는데 산업적인 측면에서의 수요와 공급도 있을 거고 그다음에 물량 측면에서 수요 공급도 있을 건데 지금 반도체가 꺾인 건 산업 측면에서 수요와 공급이 틀어진 건 아닙니다. 그런데 수요와 공급 측면에서 물량 매도 측면에서 공급이 늘어났다라고 볼 수 있는 거죠.",
+   "time": "03:10",
+   "located_time": "03:07",
+   "direction": "down",
+   "confidence": 0.9988,
+   "probs": {
+    "up": 0.0,
+    "down": 0.9988,
+    "neutral": 0.0012,
+    "none": 0.0001
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "비중축소",
+   "target": "비중 축소",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "저는 비중축소의 기회는 지금이라고 봅니다.",
+   "time": "04:32",
+   "located_time": "04:32",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "유동성 압박",
+   "target": "유동성 압박",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "지금 유동성은 상당히 위기라고 좀 보고 있거든요. 비중을 좀 축소해 두는게 지금 맞지 않았나라고 보고 있습니다.",
+   "time": "04:36",
+   "located_time": "00:03",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "전쟁이 끝나도 금리 내려가지 않을 것",
+   "quote": "전쟁이 끝나면은 금리가 내려갈 거다라는 그 시기는 지났다고 좀 보고 있습니다.",
+   "time": "04:41",
+   "located_time": "04:43",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "케펙스 투자",
+   "target": "CAPEX 투자",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "유동성 압박으로 케펙스 투자 어려움",
+   "quote": "유동성 압박 문제 때문에 케펙스 투자를 더 적극적으로 단행할 수 없지 않겠느냐라는 견해를 주셨어요.",
+   "time": "05:24",
+   "located_time": "05:22",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "매도",
+   "target": "매도",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "사실은 지금 매도해야 된다라는 말씀도 주신 겁니다.",
+   "time": "05:31",
+   "located_time": "05:31",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "매도",
+   "target": "매도",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "저는 매도를 서둘러 하실 필요까진 없다라는 의견을 갖고 있습니다.",
+   "time": "08:01",
+   "located_time": "08:02",
+   "direction": "neutral",
+   "confidence": 0.9991,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0009,
+    "neutral": 0.9991,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "박스권",
+   "target": "박스권",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "주도주 바뀌면 박스권 갇힐 가능성",
+   "quote": "박스권에 갇칠 가능성은 또 여전히 높다라고 의견을 갖고 있는 거. 왜냐면 주도주 자체가 바뀔 수 있기 때문에.",
+   "time": "08:10",
+   "located_time": "08:07",
+   "direction": "down",
+   "confidence": 0.9914,
+   "probs": {
+    "up": 0.0,
+    "down": 0.9914,
+    "neutral": 0.0086,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "박스권",
+   "target": "박스권",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "주도주 바뀌면 박스권 갇힐 가능성",
+   "quote": "박스권에 갇혀 있을 가능성이 높고 투자자 관점에서 아무리 물려 있어도 장기 투자했을 때 지는 사람은 거의 없잖아요. 그래서 그렇 굳이 지금 매도해야 된다는 생각까지는 아닌 것입니다.",
+   "time": "08:26",
+   "located_time": "08:26",
+   "direction": "neutral",
+   "confidence": 0.9933,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0067,
+    "neutral": 0.9933,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "분할 매수",
+   "target": "분할 매수",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "지금은 이제 분할 매수하기 좋은 시점이라고 생각한 거고요.",
+   "time": "05:58",
+   "located_time": "05:58",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "분할 매수",
+   "target": "분할 매수",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "만약에 분할 매수해서 투자한다 그러면 내년 상반기 쯤에는 이제 이익 실현 뭐 생각하는 것도 괜찮을 것 같습니다.",
+   "time": "06:24",
+   "located_time": "06:24",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "기준금리 인상",
+   "target": "기준금리 인상",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "10월에 인상 없고 12월에 인상 가능성",
+   "quote": "10월 미국의 기준 금리 인상은 없고 그리고 앞으로도 없을 수 있다라는 생각을 합니다.",
+   "time": "16:20",
+   "located_time": "12:20",
+   "direction": "down",
+   "confidence": 0.9913,
+   "probs": {
+    "up": 0.0,
+    "down": 0.9913,
+    "neutral": 0.0086,
+    "none": 0.0001
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "기준금리 인상",
+   "target": "기준금리 인상",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "12월에 추가 인상 단행해도 그게 끝일 가능성",
+   "quote": "12월에 추가 금리 인상을 단행한다 하더라도 미국 기준으로 10월에 동결하고 12월에 추가 금리 인상 한다라고 다 가정하더라도 그게 기준 금리 인상에 끝일 가능성이 굉장히 높다.",
+   "time": "15:43",
+   "located_time": "15:43",
+   "direction": "none",
+   "confidence": 0.7235,
+   "probs": {
+    "up": 0.0,
+    "down": 0.2662,
+    "neutral": 0.0103,
+    "none": 0.7235
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "기준금리 인하",
+   "target": "기준금리 인하",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "27년에 적절히 금리 인하 시작 가능성",
+   "quote": "27년이 되면 추가 금리 인상은 없고 어느 시점에 적절히 금리인하는게 좋을까를 판단하기 시작할 수 있다.",
+   "time": "16:01",
+   "located_time": "15:57",
+   "direction": "up",
+   "confidence": 0.9515,
+   "probs": {
+    "up": 0.9515,
+    "down": 0.0,
+    "neutral": 0.0474,
+    "none": 0.0011
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "국제 유가",
+   "target": "국제 유가",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "27년에 국제 유가 안정화 및 하락 예상",
+   "quote": "국제 유가는 지금이 정점이고 27년에는 상당 부분 안정화된다라는 견해를 갖고 있어요.",
+   "time": "14:42",
+   "located_time": "14:39",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "국제 유가 상승률",
+   "target": "국제 유가 상승률",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "27년에는 국제 유가 상승률 0% 또는 마이너스",
+   "quote": "국제유가 상승률은 0%가 됩니다. 그리고 100달러 밑으로 떨어지기 시작하면 국제 유가 상승률은 마이너스예요.",
+   "time": "15:05",
+   "located_time": "15:02",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  }
+ ]
+}

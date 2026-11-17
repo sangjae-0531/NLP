@@ -1,0 +1,69 @@
+{
+ "video_id": "1vRprxmeA6Q",
+ "run": "gpt-4.1-mini_t0.5",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0.5
+ },
+ "prompt_version": "v2",
+ "seconds": 5.3,
+ "usage": {
+  "completion_tokens": 392,
+  "prompt_tokens": 23097,
+  "total_tokens": 23489,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"테라\",\"target\":\"테슬라 반도체\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"테슬라가 반도체를 만든다라는 거거든요. 그니까 연초에이 얘기를 일러이 했을 때까지만 하더라도 많은 사람들의 반응은 미친 거 아니야? 장난 장난하냐? 이런 분위기였었어요. 근데 최근에는 어떻게 되는지 업데이트를 많이 안 했던 거 같거든요.\",\"time\":\"26:00\",\"confidence\":0.9},{\"target_raw\":\"테라\",\"target\":\"테슬라 반도체\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"테라 얘기를 한게 겨울이었고 봄에 돈을 다 집행을 해가지고선 장비를 산 거야. 이거는 제정신이 아닌 스피드라는 거죠. 일반적인 반도체 직원들도 엄청 많이 뽑나요? 지금 제가 알기로는 반도체 쪽 직원들이 엄청나게 뽑혔고\",\"time\":\"30:03\",\"confidence\":0.9},{\"target_raw\":\"반도체\",\"target\":\"반도체\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"반도체가 얼마나 세상이 좋아질 건데. 그걸 저기 보수적으로 저거 어 가격 흥정이나 하고 있어. 그냥 때려 주면 그냥 가져와서 할 건데 이런 생각 결국은 그 산업의 미래를 볼 수 있는 영향이 있느냐이 싸움인 거 같고\",\"time\":\"38:00\",\"confidence\":0.8}]}",
+ "calls": [
+  {
+   "target_raw": "테라",
+   "target": "테슬라 반도체",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "테슬라가 반도체를 만든다라는 거거든요. 그니까 연초에이 얘기를 일러이 했을 때까지만 하더라도 많은 사람들의 반응은 미친 거 아니야? 장난 장난하냐? 이런 분위기였었어요. 근데 최근에는 어떻게 되는지 업데이트를 많이 안 했던 거 같거든요.",
+   "time": "26:00",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "테라",
+   "target": "테슬라 반도체",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "테라 얘기를 한게 겨울이었고 봄에 돈을 다 집행을 해가지고선 장비를 산 거야. 이거는 제정신이 아닌 스피드라는 거죠. 일반적인 반도체 직원들도 엄청 많이 뽑나요? 지금 제가 알기로는 반도체 쪽 직원들이 엄청나게 뽑혔고",
+   "time": "30:03",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "반도체",
+   "target": "반도체",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "반도체가 얼마나 세상이 좋아질 건데. 그걸 저기 보수적으로 저거 어 가격 흥정이나 하고 있어. 그냥 때려 주면 그냥 가져와서 할 건데 이런 생각 결국은 그 산업의 미래를 볼 수 있는 영향이 있느냐이 싸움인 거 같고",
+   "time": "38:00",
+   "confidence": 0.8
+  }
+ ]
+}

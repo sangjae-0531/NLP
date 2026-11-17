@@ -1,0 +1,57 @@
+{
+ "video_id": "dWrNQ6oPObo",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 3.6,
+ "usage": {
+  "completion_tokens": 247,
+  "prompt_tokens": 26039,
+  "total_tokens": 26286,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"SK 하이닉스\",\"target\":\"SK하이닉스\",\"target_type\":\"stock\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"솔리다임 IPO 추진 여부에 따라 단기적으로 주가에 영향\",\"quote\":\"이게 이제 그 단기적으로 보면 SK닉스 주가에 매우 예. 매우 중요한 이슈가 될 거 같고 또 하나는 그거죠. 이제 그 10월 중에 이제 자사주 매입 다 했잖아요. 소각 다 했는데 추가로 할 거냐.\",\"time\":\"26:36\",\"confidence\":0.5},{\"target_raw\":\"PC용 디램 그 메모리 출화량\",\"target\":\"PC용 D램 출하량\",\"target_type\":\"sector\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"내년 서버 D램 수요 증가로 생산 케파를 PC용에서 줄임\",\"quote\":\"그래서 아마 많게는 PC용 디램 그 메모리 출화량을 20%까지 낮춰야 될 것 같다.\",\"time\":\"21:22\",\"confidence\":0.8}]}",
+ "calls": [
+  {
+   "target_raw": "SK 하이닉스",
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "솔리다임 IPO 추진 여부에 따라 단기적으로 주가에 영향",
+   "quote": "이게 이제 그 단기적으로 보면 SK닉스 주가에 매우 예. 매우 중요한 이슈가 될 거 같고 또 하나는 그거죠. 이제 그 10월 중에 이제 자사주 매입 다 했잖아요. 소각 다 했는데 추가로 할 거냐.",
+   "time": "26:36",
+   "confidence": 0.5
+  },
+  {
+   "target_raw": "PC용 디램 그 메모리 출화량",
+   "target": "PC용 D램 출하량",
+   "target_type": "sector",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "내년 서버 D램 수요 증가로 생산 케파를 PC용에서 줄임",
+   "quote": "그래서 아마 많게는 PC용 디램 그 메모리 출화량을 20%까지 낮춰야 될 것 같다.",
+   "time": "21:22",
+   "confidence": 0.8
+  }
+ ]
+}

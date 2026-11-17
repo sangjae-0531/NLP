@@ -1,0 +1,544 @@
+{
+ "video_id": "20CfUYvXQxM",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 35.3,
+ "usage": {
+  "prompt_tokens": 48915,
+  "completion_tokens": 3024,
+  "stage1_prompt_tokens": 10749,
+  "stage1_completion_tokens": 2999
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "나스닥",
+   "target": "나스닥",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "어제 낯쌀이 많이 빠졌어요. 예. 나스닥이 많이 빠졌고 어 그 원인에 대한 이야기를 좀 해 보도록 하겠습니다. 우선은 어떤 내용이 있는지부터 어 소개를 좀 해 드리고 그리고 어 설명을 좀 드려 보도록 할게요. 어 일단 AI 투자비에 대한 우려가 확산되면서 낮싸이 2.8% 조정받았습니다.",
+   "time": "00:01",
+   "located_time": "00:01",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "필라델피아 반도체 지수",
+   "target": "필라델피아 반도체 지수",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "특히 필라델피아 반도체 지수가 7.2% 2% 빠졌는데 뭐 주요 종목으로는 인텔 인텔이 28% AMD도 10% 데일도 10% 이런 식으로 굉장히 큰 폭으로 어 주가가 하락했다라고 보시면 되겠습니다.",
+   "time": "00:26",
+   "located_time": "00:24",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "아마존",
+   "target": "아마존",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "아마존 같은 경우에는 AWS 클라우드 서비스의 어 40% 성장을 하는 기험을 통하면서 어마어마한 AI의 엄청난 어 수요를 다시 한번 확인시켜 줬지만 [콧방귀] 어 현금 부담이 된다라는 이야기 때문에 주가가 그래도 어 장 실적 발표도 한 다음에 7% 빠졌는데 어 정규장에서는 낙폭을 주여서 1.4% 하락하면서 마감했습니다.",
+   "time": "00:55",
+   "located_time": "00:52",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "비트코인도 어제 4% 정도 조정을 받았습니다.",
+   "time": "04:41",
+   "located_time": "04:41",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "유가",
+   "target": "유가",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "호르무주 유저선 피격이 당가면서 이제 유가도 104불. 그러니까 지금 어제 잘 보시면 뒤에서 소개해 드리겠지만 금가격은 급락했어요. 근데 유가는 여전히 계속 높은 상황입니다.이 상황이 전체적으로 투자를 하기에는 좋은 상황은 아니라는 걸 이야기해 주고 있는 거예요. 유가가 지금 올라가는데 금가격은 빠져. 아니, 금가격까지 빠질 정도로 지금 돈이 부족한 거야라는 이야기가 지금 나오고 있다라는 거죠. 그래서 유가는 지금 이제 103불, 104불 뭐 이런 정도 수준이고요.",
+   "time": "04:47",
+   "located_time": "04:43",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "금가격",
+   "target": "금 가격",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "금가격은 급락했어요. 근데 유가는 여전히 계속 높은 상황입니다.이 상황이 전체적으로 투자를 하기에는 좋은 상황은 아니라는 걸 이야기해 주고 있는 거예요. 유가가 지금 올라가는데 금가격은 빠져. 아니, 금가격까지 빠질 정도로 지금 돈이 부족한 거야라는 이야기가 지금 나오고 있다라는 거죠.",
+   "time": "04:55",
+   "located_time": "04:55",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "나스닥",
+   "target": "나스닥",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "왜냐하면은 어 나스닥도 어 진짜 많이 빠졌다가 그래도 끝날 때쯤에는 이제 반등을 하면서 끝났어요. 물론 거래량이 터지면서 음봉이 나왔다라는 거는 부정적이긴 하지만 밑꼬리가 달렸다는 거는 그 그나마 긍정적으라고 해석할 수 있는 부분도 있는 거 같습니다.",
+   "time": "05:51",
+   "located_time": "05:51",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "인텔",
+   "target": "인텔",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "PC 시장이 내년 초까지 계속 어려울 것 같다라는 얘기를 했음",
+   "quote": "문제는 뭐냐면은 인텔이 PC 시장이 어 내년 초까지 계속 어려울 것 같다라는 얘기를 했는데 이렇게 얘기하다 보니까 앞으로 계속 어려워지는 거 아니야라는 생각도 하게 됐고 더 큰 문제는 AI 데이터 센터 사업의 수요가 강한데 강한데 아 이게 PCU CPU를 충분히 공급을 못 하겠네 이런 얘기를 했다는게 이제 문제입니다. 이게 이제 가장 큰 문제라고 보시면 됩니다.",
+   "time": "13:32",
+   "located_time": "13:29",
+   "direction": "down",
+   "confidence": 0.8634,
+   "probs": {
+    "up": 0.0,
+    "down": 0.8634,
+    "neutral": 0.0,
+    "none": 0.1366
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "인텔",
+   "target": "인텔",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "서버 CPU 공급 부족이 2027년 내내 혹은 2028년까지도 어려울 것 같다는 경영진 발언",
+   "quote": "경영진이 서버 CPU에 수요가 진짜 많은데 공급이 부족해 가지고 2027년 내내 혹은 2028년까지도 어려울 것 같다라는 얘기를 했다라는게 가장 큰 문제인 거 같습니다.",
+   "time": "14:07",
+   "located_time": "14:07",
+   "direction": "none",
+   "confidence": 0.9999,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0001,
+    "neutral": 0.0,
+    "none": 0.9999
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "인텔",
+   "target": "인텔",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "그래서 지금 어제 이제 인텔 같은 경우에는 주가가 뭐 크게 하락하는 모습을 보였다 이렇게 정리하고요.",
+   "time": "15:14",
+   "located_time": "15:11",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "구글",
+   "target": "구글",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "구글도 이제 어 지난 뭐 이번 주에 실적을 발표했는데 뭐 저희 모닝에서 매일 아침마다 체크를 하면서 말씀을 드렸지만 구글의 실적에서의 이제 문제라고 할 수 있는 거는 결국 본진입니다. 본진. 어, 검색 광고의 매출이 12%밖에 상승하지 못했다. 어, 영업 현금 흐름이 안 좋다.이 두 가지가 문제인데요. AI 투자를 구글이 줄일 수는 없을 겁니다. 다만 이제 문제가 되는 건 뭐냐면은 어, 이런 거죠.",
+   "time": "15:20",
+   "located_time": "15:17",
+   "direction": "none",
+   "confidence": 0.7549,
+   "probs": {
+    "up": 0.0,
+    "down": 0.2451,
+    "neutral": 0.0,
+    "none": 0.7549
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "구글",
+   "target": "구글",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "AI 모드 검색 도입으로 클릭 감소, 광고 실적 악화 우려",
+   "quote": "구글에 이제 실적이 안 좋아질 수밖에 없다. 이제 이런 우려가 생기는 거죠. 그래서 참 어려운 부분이다라고 볼 수 있는 거 같습니다. 그래서 아 구글이 이제 앞으로도 계속 투자를 하겠죠. 그런데 본업에서의 지금 망가지는 부분들이 있다 보니까 아 좀 이게 계속 투자를 할 수 있을까? 이제 그런 우려들이 좀 있는 거 같아요.",
+   "time": "17:03",
+   "located_time": "17:03",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "AMD",
+   "target": "AMD",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "AMD 같은 경우에는 CPU에 대한 기대감이 여전히 유효하면서 어제 주가가 많이 빠지긴 했지만 추세가 깨지지 않는 모습을 보여주고 있어요.",
+   "time": "07:14",
+   "located_time": "07:12",
+   "direction": "up",
+   "confidence": 0.9998,
+   "probs": {
+    "up": 0.9998,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0002
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "델",
+   "target": "델",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": "다음 실적까지는 보유 권유",
+   "quote": "저는 델은 이제 다음 실적까지는 좀 한번 보고 싶다 어라는 생각을 갖고 있습니다. 이유는 데일 같은 경우에는 이제 PC에 대한 부정적인 부분들도 있지만 장기적으로 우리가 알고 있는 PC가 AIPC 혹은 AI 팩토리 혹은 AI 컨테이너 이런 쪽으로 어 발전해 갈 가능성이 매우 높고 그 과정에서 큰 수혜를 받을 거라고 생각하기 때문에 어 저는이 정도의 가격이면은 충분히 들고 가도 된다라는 생각을 가지고 있습니다.",
+   "time": "07:48",
+   "located_time": "07:45",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "엔비디아",
+   "target": "엔비디아",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "엔비디아가 4%나 빠졌으니까 사실 엔비디아 같은 주식이 4% 빠지는 경우가 그렇게 드물거든요. 근데 어 어제 시장의 움직임은 어 한마디로 얘기하면은 AI가 끝난 것처럼 움직였다. 그 원인을 제공했던 것은 인텔이다 이렇게 보시면 되겠고요.",
+   "time": "06:11",
+   "located_time": "06:11",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "클라우드 스트라이크",
+   "target": "클라우드 스트라이크",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "최근에 이제 실적이 뭐 이제 기대감을 많이 받고 있는 어떻게 보면 주도주라고 얘기할 수 있는 클라우드 스트라이크는 어제 4% 조정을 받았는데 요것도 역시 마찬가지로 추세는 유지되고 있는 상황입니다.",
+   "time": "08:39",
+   "located_time": "08:33",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "10년물 금리",
+   "target": "미국 10년물 국채 금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "채권 금리를 보면은 채권 금리가 내려왔어요. 10년물 금리가 어, 6BP나 내려오면서 4.9%까지 내려와 있고요.",
+   "time": "08:49",
+   "located_time": "08:47",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "2년물 금리",
+   "target": "미국 2년물 국채 금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "지금 어 2년물 금리도 마찬가지고요.",
+   "time": "09:17",
+   "located_time": "09:15",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "그리고 비트코인은 어 7만7,000불까지 이제 떨어졌습니다.",
+   "time": "09:20",
+   "located_time": "09:20",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "금가격",
+   "target": "금 가격",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "금가격이 많이 빠졌어요. 아 저 제가 오늘 여러 가지 이제 매크로 변수 본 것 중에서 가장 인상적인 거는 금가격이었어요. 금가격이 이렇게 많이 빠졌다고? 와 이게 뭐지? 이런 생각이 들 정도인데 어 외신에서 나오는 얘기들을 보면 이제 은가도 많이 빠졌고요. 외신에서 나오는 얘기를 보면은 테크가 너무 많이 빠지고 그러다 보니까 금도 팔아 가지고 지금 어 받치고 있는 거 아니냐라는 이야기가 나오고 있다.",
+   "time": "09:31",
+   "located_time": "09:31",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "유가",
+   "target": "유가",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "반면에 이제 유가는 안 빠지고 있다라는게 좀 문제 있는 상황이겠죠. 브랜트는 어 이전 고점을 지금 돌파해 가지고 지금 계속 113불 위에서 지금 움직이고 있다라고 보시면 되겠습니다.",
+   "time": "10:01",
+   "located_time": "09:59",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "인텔",
+   "target": "인텔",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "이렇다 보니까 이제 PC 쪽에서의 매출이 5% 빠졌고 영업 이익이익도 15%나 빠지는 모습을 보였죠.",
+   "time": "12:55",
+   "located_time": "12:53",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "AMD",
+   "target": "AMD",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "CPU에 투자하고 싶으면 인텔보다 AMD가 더 나을 것 같다",
+   "quote": "그래서 제가 이제 어제 이제 효에서 말씀드렸지만 CPU에 대한 투자를 하고 싶으시다면 인텔보다는 AMD가 더 나을 것 같다 이런 말씀을 드렸습니다.",
+   "time": "07:22",
+   "located_time": "07:20",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "델",
+   "target": "델",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": "600불 수준에서 1차 목표가, 다음 실적까지 보유 권유",
+   "quote": "저도 이제 계속 관심을 갖고 말씀드렸던 종목인데 어 한 600불 정도 수준에서 목표가 1차 목표가를 말씀드리고 다음 실적을 좀 보자라고 말씀드렸는데 어제 이제 델도 역시 PC 쪽에서 굉장히 부진하다라는 이야기가 나오면서 10% 정도 조정을 받았는데 저는 델은 이제 다음 실적까지는 좀 한번 보고 싶다 어라는 생각을 갖고 있습니다.",
+   "time": "07:30",
+   "located_time": "07:30",
+   "direction": "up",
+   "confidence": 0.9707,
+   "probs": {
+    "up": 0.9707,
+    "down": 0.0,
+    "neutral": 0.0293,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "AI 관련주",
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "시간이 걸리더라도 버틸 수 있는 상태를 만들라는 권유",
+   "quote": "지금은 버틸 수 있는 상태를 만드시는게 중요하다. 이런 말씀을 좀 드리고 싶습니다. 저도 이제 뭐 AI에 대해서 굉장히 긍정적인 생각을 가지고 있고 그렇긴 하지만 지금은 버틸 수 있는 상태를 만드시는게 중요합니다. 왜냐면 시간이 걸리기 때문에요. 그니까 중간 선거 끝나면 바로 급등한다 이렇게 생각하지 마시고 버틸 수 있는 상태를 만드시는게 중요합니다. 왜냐하면 살아 있으면 반드시 기회가 있어요. 그러니까 버틸 수 있는 상태를 만드시는 거 중요하다는 말씀 다시 한번 드리고 싶습니다.",
+   "time": "21:38",
+   "located_time": "21:38",
+   "direction": "neutral",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 1.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  }
+ ]
+}

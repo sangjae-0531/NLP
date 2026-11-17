@@ -1,0 +1,68 @@
+{
+ "video_id": "fDQqjxfSh8Y",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v4",
+ "seconds": 2.7,
+ "usage": {
+  "completion_tokens": 177,
+  "prompt_tokens": 8502,
+  "total_tokens": 8679,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 11849,
+ "raw": "{\"calls\":[{\"quote\":\"그래서 아까 달러를 굉장히 많이 풀었다고 했잖아요. 그래서이 이제 연준 이게 이제 중앙은행인데 달러를 엄청나게 풉니다.\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"rate\",\"target\":\"미국 기준금리\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"미국이 이제 보면 넷터레스트이 순위 이자출이 훨씬 더 큰 포션을 차지하고 있는 걸 보실 수 있습니다.\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"other\",\"target\":\"미국 정부 순이자 지출\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그래서 아까 달러를 굉장히 많이 풀었다고 했잖아요. 그래서이 이제 연준 이게 이제 중앙은행인데 달러를 엄청나게 풉니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "rate",
+   "target": "미국 기준금리",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "06:58",
+   "time": "06:58",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "미국이 이제 보면 넷터레스트이 순위 이자출이 훨씬 더 큰 포션을 차지하고 있는 걸 보실 수 있습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "other",
+   "target": "미국 정부 순이자 지출",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "22:14",
+   "time": "22:14",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

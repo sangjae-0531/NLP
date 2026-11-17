@@ -1,0 +1,292 @@
+{
+ "video_id": "FzHMUHEbuwY",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 25.6,
+ "usage": {
+  "prompt_tokens": 53905,
+  "completion_tokens": 2364,
+  "stage1_prompt_tokens": 33396,
+  "stage1_completion_tokens": 2351
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "나스닥",
+   "target": "나스닥",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "나스닥에서는 지금 미래의 뭔가로 이들이 더 시장을 점유하고 강해지는 것을 좀 기대하는게 있지 않나라고 저는 개인적으로 생각이 되고 하지만이 주가 레벨이나 이런 거에 대해서는 밸류에이션이 좀 부담스럽다 이런 얘기도 많이 해요. 그런데 대안을 찾자니이 나스닥 안에 있는 기업들은 빅텍한테 뺏기면 뺏겼지. 네. 더 좋아질 만한 걸 작은 데서 찾기는 점점 어려워진다는 거죠. 그래서 어 빅테크와 작은 테크 기업들 사이의 양극화가 고금리에도 불구하고 어쩌면 고금리 구간에서 더 심해진다. 네. 그걸 보여주고 있지 않나라고 생각이 됩니다.",
+   "time": "12:25",
+   "located_time": "12:25",
+   "direction": "none",
+   "confidence": 0.9999,
+   "probs": {
+    "up": 0.0001,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.9999
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "주가 지수",
+   "target": "주가 지수",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "확실한 걸로 돈이 넘어가는 상황에서 저는 지수가 올라가는 것처럼 보인다라는 생각을 합니다. 그러니까 지금 우리가 뭐가 제일 확실할까요? AI를 빼놓고는 사실은 생각할 수 있는게 많지 않아요. 많지 않은게 아니라 사실 제 머릿속에는 AI를 빼고는 다른 후보는 없거든요. 그럼 사람들 이제 AI로 돈이 옮겨가는 과정이라고 생각하고 이미 AI가 시가 총액이 커져 있잖아요. 뭐 비테크만 합쳐도 M7만 합쳐도 막 35% 40% 된단 말이에요. 그러면 굳이 뭐 사이즈가 중요한 건 아니겠습니다만 미국의 국채 금리가 이제 5.2이고 이게 기준이 된 거잖아요. 예. 네가 주식 투자를 할 거면 5.2가 미국의 재정부채는 많다라고 하지만 위험이 없는 안전자산의 기준이 5.2이니 이것보다는 돈을 벌어오는 기업이 아니면 투자할 이유가 없어지는 거죠. 그래서 그런 주식을 정리를 하고 더 안전해 보이는 빅테크 주식으로 넘겨오면서 주가 지수는 최고치를 기록하는게 어찌 보면 되게 안 맞는 말인 거 같잖아요. 금리가 오르면 주가가 빠져야지 왜 올라. 근데 사람들이 확실한 것으로 포트폴리오를 압축하기 때문에 저는 주가 지수의 상승이 나온다라는 생각을 하고 있는 거고",
+   "time": "14:29",
+   "located_time": "14:32",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "나스닥",
+   "target": "나스닥",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "실제로 나스닥을 보면은 나스닥 최고치잖아요. 되게 부럽단 말이에요. 어제는 저렇게 우량한 기업이 많아서 최고치도 되고 좋겠다. 우리는 막 7천을 가네만해 막 안착 한해만에 하고 있는데 근데 미국에서도 신고가보다 신적가가 훨씬 많아요. 어 그래서 모두 가고 있는 상황은 아니고 우리가 되게 상투적인 표현으로 옥석가리기라고 하잖아요. 그게 되면서 미국도 최고치를 기록하고 있다라는 판단을 하고 있습니다.",
+   "time": "16:30",
+   "located_time": "16:27",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 국채 금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "중동 전쟁이 이미 공포감의 정점은 찍고 완화된다에 초점을 두고 있습니다. 저의 의견은.",
+   "quote": "국채 금리가 정점을 짓고 떨어질 소진이 있다라고 저는 보고 있고요. 다만 떨어진다 하더라도 5%대 국채 금리 10년물 기준으로 그것을 평범한 기준 금리 국채 금리라고 어 받아들이기 시작한다. 이게 굉장히 중요한게 이걸 유노몰로서 받아들이는 순간 환율도 1,300원대가 안정적이라고 평가하는 순간 그걸 고환율이라고 안 봐요. 국채 금리가 5%임을가 받아들이고 가정하는 순간 이게 부담돼서 주식 투자 못 하고 이런 일이 아닌 거예요. 그런 현상이 저는 전개되고 있다라고 저는 보고 있고요.",
+   "time": "39:07",
+   "located_time": "39:07",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 국채 금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "중동 전쟁의 긴장감만 해소되면",
+   "quote": "국채 금리는 뭐 떨어지는 흐름이 될 수 있다. 그 부분을 한번 여러분 조망하시면 어떨까 이렇게 말씀을 드려 봅니다.",
+   "time": "45:47",
+   "located_time": "45:47",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 국채 금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "지정학적 긴장감이 26년 하반기에는 그래도 안정화된다면",
+   "quote": "국채 금리가 높은 수준을 유지할 수밖에 없지만 왜냐면 제가 드렸던 말씀이 하이퍼스케일러들의 회사체 발행이라든가 국채 손바김이를 하면은 높은 구간을 유지할 수밖에 없어요. 실제 그렇습니다. 그래서 부채도 그렇고요. 근데 또 한 가지 요인이 지정학적 불안과 물가라고 한다면이 문제는 뭐 지정학적 긴장감만 해소되면 상당 부분 또 하방 요인으로 작용하니까 국채 금리는 뭐 떨어지는 흐름이 될 수 있다.",
+   "time": "45:21",
+   "located_time": "45:21",
+   "direction": "down",
+   "confidence": 0.997,
+   "probs": {
+    "up": 0.0,
+    "down": 0.997,
+    "neutral": 0.0029,
+    "none": 0.0001
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 국채 금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "유가가 빠르게 하락하거나 전쟁이 끝나면",
+   "quote": "만약에 국제 휴가가 오늘 뭐 90몇 불인데 또 뭐 종전하고 뭐 일주일 안에 뭐 어쩌고 저쩌고 요즘도 얘기를 하잖아요. 그래서 갑자기 뭐 한 75불까지만 내려가도 미국의 기준 금리 인상에 대한 전망은 상당 부분 후퇴할 테고 미국의 금리도 엄청 낮아지진 않아도 아 한 숨 돌렸다 이러면서 뭐 앞에 다시 4자를 볼 수 있고 이런 정도의 흐름은 저도 가능할 거라고 생각하거든요.",
+   "time": "30:01",
+   "located_time": "29:53",
+   "direction": "down",
+   "confidence": 0.9979,
+   "probs": {
+    "up": 0.0001,
+    "down": 0.9979,
+    "neutral": 0.0,
+    "none": 0.002
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 국채 금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "유가가 이렇게 널띠듯이 움직이면",
+   "quote": "유가가 이렇게 널띠듯이 움직이면이 앞으로의 전망의 유효성과 적시성 굉장히 떨어질 수밖에 없는 그런 상황입니다.",
+   "time": "31:28",
+   "located_time": "31:28",
+   "direction": "neutral",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 1.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "주식",
+   "target": "주식",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "지금은 어 물가가 올라갔고 금리가 올라갔고 주식을 다 팔아야 되겠다.이 전략도 저는 맞을 가능성이 그냥 다 50대 50인 거 같아요. 그것도 50이고 아니야 또 어떻게든 뭐 선거도 하고 지지율도 있다고 하니까 전쟁을 끝내고 유가를 낮추겠지라고 그냥 시나리오로 접분하는 것도 되게 위험한 상황이 아닌가라는 생각이고 이럴 때는 그러면 위든 아래든 굉장히 팽팽한 거잖아요. 그러면 이제 5% 가운데 놓고 위로 갔다 아래로 갔다 위로 갔다 아래로 갔다가 이런 국체 금리를 단기에는 예상을 하고 마음에 준비를 하는게 저는 가장 현실적인 적분이라고 사실을 생각해요.",
+   "time": "32:02",
+   "located_time": "31:36",
+   "direction": "neutral",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 1.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "유가",
+   "target": "국제 유가",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "공급 차질이 복구되는 순간",
+   "quote": "공급 차질이 복구되는 순간 유가가 어디로 갈지는 우리가 모른다는 거죠. 네.을 거라고 과거의 경험으로 보면 이게 내려갈 때가 내려갈 때 올라간 속도로 천천히 올라간 속도랑 똑같이 오거나 뭐 예측 가능한 경로로 움직이는게 아니라는 거죠. 무슨 얘기냐면 갑자기 유가가 폭락할 수도 있어요. 네네. 그러면 갑자기 물가에 대해서는 지금까지의 전망을 완전히 뒤집는 일도 생길 수 있다.",
+   "time": "32:38",
+   "located_time": "32:36",
+   "direction": "none",
+   "confidence": 0.9988,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0001,
+    "neutral": 0.0011,
+    "none": 0.9988
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "유가",
+   "target": "국제 유가",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "공급이 정상화되면",
+   "quote": "정상화되면 안정된 유가 레벨이 지금은 60불대면 안정이지라고 생각하지만 그 정도가 아니라 갑자기 40불대 이렇게 갈 수도 있는 거예요. 그러면 오히려 물가를 끌어내리는 효과로도 2, 3년 후에는 작용할 수 있는 거다.",
+   "time": "33:32",
+   "located_time": "33:32",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "유가",
+   "target": "국제 유가",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "지정학적 위험이 해소되면",
+   "quote": "공급이 적정한 수준으로만 회복되면 그니까 중동 전쟁의 긴장감 이런 것들만 해소되면 다시 50달러를 향해서 간다는 거죠. 국제 유가는 기본적으로 저도 그렇게 뷰를 갖고 있고요.",
+   "time": "44:47",
+   "located_time": "44:42",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "지정학적 긴장감이 완화되면",
+   "quote": "환율과 국채 금리가 어 비슷한 흐름처럼 환율도 제가 그동안 전망을 말씀드렸던게 강달러 뉴노멀이지만 그렇지만 환율이 1,550원을 찍고 1,300원을 향해 내려온다. 1100원대를 향해 내려오지 않는다. 강달러 유노멀리지만 환율이 정점을 찍고 안정화될 수 있다. 그리고 1,300원만 찍어도 그게 안정이라고 표현한다.",
+   "time": "36:36",
+   "located_time": "36:36",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  }
+ ]
+}

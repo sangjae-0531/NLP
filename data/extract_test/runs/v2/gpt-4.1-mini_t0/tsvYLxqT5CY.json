@@ -1,0 +1,81 @@
+{
+ "video_id": "tsvYLxqT5CY",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 7.6,
+ "usage": {
+  "completion_tokens": 619,
+  "prompt_tokens": 7374,
+  "total_tokens": 7993,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"메타\",\"target\":\"메타\",\"target_type\":\"stock\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"지금까지는 케펙스 투자 계속 늘려왔는데 앞으로 또 늘릴 수 있을까? 잉여 현금 흐름 FCF가 어떨까를 봐야 되는데 그 돈 많이 번단 말이에요. 돈 많이 버는데 왜 이렇게 쪼그라들까? 잉여 현금 흐름이 지난 분기 때 784로 많이 쪼그라들었었어. 마이너스 잉여 현금 흐름으로 전환됐다는 겁니다. 마이너스 영업. 그러니까 그동안 잉여 현금흐름이에 개선되다가이 남는 잉여 현금흐름으로 많이 케팩스 투자했는데 이제 잉여 현금흐름이 마이너스로 전환됐다. 그럼 무엇으로 메꿔요? 회사체를 발행해야죠.\",\"time\":\"05:10\",\"confidence\":0.7},{\"target_raw\":\"메타\",\"target\":\"메타\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"기본적으로 지금의 가격이 아직도 투자할 만하다. 적정한 가치를 가지고 있고 적정 레이블에 있다. 여러 비교 대상하고 함께 보셔도 양호한 어떤 흐름을 보이고 있다라는 것을 확인하실 수 있죠.\",\"time\":\"08:44\",\"confidence\":0.8},{\"target_raw\":\"테슬라\",\"target\":\"테슬라\",\"target_type\":\"stock\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"프리 캐시 플로우가 지난 분기 때 마이너스로 전환됐거든요. 그런데 어, 플러스로 전환됐습니다. 뭐 미미하지만 그리고 프리캐시 플로우가 어, 전분기랑 비교했을 때는 역시 감소하는 흐름이고요. 기본적으로 감소하는 프리 캐시 플로우에서 마이너스로까지 떨어졌다가 플러스로 올라간 흐름 이런 정도의 흐름이라고 생각하면 좋겠고 이게 장기적으로 추세적으로 강한 반등이다라고 얘기하기에는 좀 미흡한 그런 흐름이라고 생각을 해 볼 수 있겠습니다.\",\"time\":\"12:06\",\"confidence\":0.7},{\"target_raw\":\"테슬라\",\"target\":\"테슬라\",\"target_type\":\"stock\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"테슬라 같은 경우 다른 그런 기업들보다 상대적으로 고평가되어 있는게 아닌가라는 지적도 여기 확인할 수 있습니다.\",\"time\":\"14:05\",\"confidence\":0.7}]}",
+ "calls": [
+  {
+   "target_raw": "메타",
+   "target": "메타",
+   "target_type": "stock",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "지금까지는 케펙스 투자 계속 늘려왔는데 앞으로 또 늘릴 수 있을까? 잉여 현금 흐름 FCF가 어떨까를 봐야 되는데 그 돈 많이 번단 말이에요. 돈 많이 버는데 왜 이렇게 쪼그라들까? 잉여 현금 흐름이 지난 분기 때 784로 많이 쪼그라들었었어. 마이너스 잉여 현금 흐름으로 전환됐다는 겁니다. 마이너스 영업. 그러니까 그동안 잉여 현금흐름이에 개선되다가이 남는 잉여 현금흐름으로 많이 케팩스 투자했는데 이제 잉여 현금흐름이 마이너스로 전환됐다. 그럼 무엇으로 메꿔요? 회사체를 발행해야죠.",
+   "time": "05:10",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "메타",
+   "target": "메타",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "기본적으로 지금의 가격이 아직도 투자할 만하다. 적정한 가치를 가지고 있고 적정 레이블에 있다. 여러 비교 대상하고 함께 보셔도 양호한 어떤 흐름을 보이고 있다라는 것을 확인하실 수 있죠.",
+   "time": "08:44",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "프리 캐시 플로우가 지난 분기 때 마이너스로 전환됐거든요. 그런데 어, 플러스로 전환됐습니다. 뭐 미미하지만 그리고 프리캐시 플로우가 어, 전분기랑 비교했을 때는 역시 감소하는 흐름이고요. 기본적으로 감소하는 프리 캐시 플로우에서 마이너스로까지 떨어졌다가 플러스로 올라간 흐름 이런 정도의 흐름이라고 생각하면 좋겠고 이게 장기적으로 추세적으로 강한 반등이다라고 얘기하기에는 좀 미흡한 그런 흐름이라고 생각을 해 볼 수 있겠습니다.",
+   "time": "12:06",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "테슬라 같은 경우 다른 그런 기업들보다 상대적으로 고평가되어 있는게 아닌가라는 지적도 여기 확인할 수 있습니다.",
+   "time": "14:05",
+   "confidence": 0.7
+  }
+ ]
+}

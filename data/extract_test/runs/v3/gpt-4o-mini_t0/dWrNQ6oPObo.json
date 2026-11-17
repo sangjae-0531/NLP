@@ -1,0 +1,82 @@
+{
+ "video_id": "dWrNQ6oPObo",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 12.6,
+ "usage": {
+  "prompt_tokens": 30138,
+  "completion_tokens": 267,
+  "stage1_prompt_tokens": 25411,
+  "stage1_completion_tokens": 264
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "앞으로 업사이드가 남아 있다고 볼 수 있는데",
+   "target": "업사이드",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "그래도 침투 20%에서 어 한 30% 40%까지 갑니다. 예. 그래도 앞으로 업사이드가 남아 있다고 볼 수 있는데",
+   "time": "04:24",
+   "located_time": "04:24",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "이제 HBM 가격이 다시 중요해진 이유가 있어요.",
+   "target": "HBM 가격",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "내년이 HBM 가격이 다시 중요해진 이유가 있어요.",
+   "time": "15:54",
+   "located_time": "14:52",
+   "direction": "none",
+   "confidence": 0.9231,
+   "probs": {
+    "up": 0.0758,
+    "down": 0.0,
+    "neutral": 0.0011,
+    "none": 0.9231
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이제 HBM의 베이스 다이를 그냥 TSMC한테 다 줬으니까 이제 삼성 파운드리 큰일 났네.",
+   "target": "삼성 파운드리",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이제 HBM의 베이스 다이를 그냥 TSMC한테 다 줬으니까 이제 삼성 파운드리 큰일 났네.",
+   "time": "46:44",
+   "located_time": "46:44",
+   "direction": "down",
+   "confidence": 0.9997,
+   "probs": {
+    "up": 0.0,
+    "down": 0.9997,
+    "neutral": 0.0,
+    "none": 0.0003
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  }
+ ]
+}

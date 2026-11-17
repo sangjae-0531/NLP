@@ -1,0 +1,124 @@
+{
+ "video_id": "Fkre3EZkhrY",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 17.8,
+ "usage": {
+  "prompt_tokens": 17220,
+  "completion_tokens": 530,
+  "stage1_prompt_tokens": 9847,
+  "stage1_completion_tokens": 525
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "비트코인 계속 오를 것인지 아니면 떨어질 것인지 많은 분들이 궁금해하십니다.",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "비트코인 계속 오를 것인지 아니면 떨어질 것인지 많은 분들이 궁금해하십니다.",
+   "time": "00:54",
+   "located_time": "00:51",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "앞으로이 비트코인에 대한 관심과 투자는 더 늘어나지 않을까라고 이제 예상을 하고 있습니다.",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "앞으로이 비트코인에 대한 관심과 투자는 더 늘어나지 않을까라고 이제 예상을 하고 있습니다.",
+   "time": "02:52",
+   "located_time": "02:47",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "저는 나스닥과 SP를 좀 많이 주목을 했는데 충분히 퍼포먼스를 내주고 있는 기업들에게만 돈이 몰리고 있는 모습인 거죠.",
+   "target": "나스닥",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "저는 나스닥과 SP를 좀 많이 주목을 했는데 충분히 퍼포먼스를 내주고 있는 기업들에게만 돈이 몰리고 있는 모습인 거죠.",
+   "time": "04:49",
+   "located_time": "04:46",
+   "direction": "up",
+   "confidence": 0.7275,
+   "probs": {
+    "up": 0.7275,
+    "down": 0.0,
+    "neutral": 0.0049,
+    "none": 0.2676
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "스테이블 코인이 단기체 사주고 단기체로 장기체 사 주는 그니까 스테이블 코인이 절대적으로 필요해요.",
+   "target": "스테이블 코인",
+   "target_type": "crypto",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "스테이블 코인이 단기체 사주고 단기체로 장기체 사 주는 그니까 스테이블 코인이 절대적으로 필요해요.",
+   "time": "11:25",
+   "located_time": "11:20",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "스테이블 코인이 필요하다기보다는 과거처럼 쓰려면 상당히 많은 스테블 코인이 발행이 돼야만 하는 약간 그런 상황인 것이죠.",
+   "target": "스테이블 코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "스테이블 코인이 필요하다기보다는 과거처럼 쓰려면 상당히 많은 스테블 코인이 발행이 돼야만 하는 약간 그런 상황인 것이죠.",
+   "time": "13:05",
+   "located_time": "12:56",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "video_id": "IUhxtGljaOI",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 10.9,
+ "usage": {
+  "completion_tokens": 953,
+  "prompt_tokens": 8798,
+  "total_tokens": 9751,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"기준 금리\",\"target\":\"기준금리\",\"target_type\":\"rate\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"한국은행은 지난 7월의 금리 인상, 또 8월에 금리 인상, 두 차례 연이은 기준 금리 인상 이후 동결을 단행했습니다. 추가 금리 인상이 끝난 것이 아니라 금리 인상을 예고한 금리 동결, 매파적 금리 동결이었다라고 저는 표현해 보고 싶습니다.\",\"time\":\"00:12\",\"confidence\":0.9},{\"target_raw\":\"기준 금리\",\"target\":\"기준금리\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"추가 금리 인상 가능성 있음\",\"quote\":\"추가 조정 가능성은 열려 있다. 금리 인상 가능성이 있다. 그러나 긴축의 속도를 조절하는 것이다. 단순히 동결로 전환해서 금리 인상 기조를 종료한다라는 의미가 아니라 추가 인상은 있지만 언제 어느 시점에 적절한 금리 인상을 단행하는게 우리 한국 경제 최적일지 역시 강도 높은 금리 인상이 상당한 부담으로 작용하는 영역도 있거든요.\",\"time\":\"03:31\",\"confidence\":0.9},{\"target_raw\":\"원달러 환율\",\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"최근 원달러 환율이 많이 떨어져서 원화가 나름 강세화되어서 그래도 달러 기준의 수입 물가 상승률은 오히려 급등하고 원화 기준의 물가 상승률은 18.8%로 정점 대비 떨어지는 흐름. 그러니까 원화 가치가 나름 강세화가 나타나다 보니 그래서 어 아마도 물가가 강하게 뒷받침되지 않은 물가 상승세가 강하게 나타나지는 않는 뭐 나름의 물가 상승을 모면할 수 있는 하나의 배경이 수입물가 상승률에서 데이터에서 확인하는 것처럼 바로 어 환율이었다라고 생각해 볼 수 있겠네요.\",\"time\":\"07:35\",\"confidence\":0.7},{\"target_raw\":\"원달러 환율\",\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"11월 중간 선거 전까지\",\"quote\":\"제가 11월 중간 선거 때까지 어 환율이 1300원 초반대를 향해 갈 거라고 말씀드린 대로 이렇게 움직인 이유는 무엇일까? 어쨌든 원화 가치가 강해졌고 환율이 안정화됐기 때문에 그러면 연이어서 추가적으로 급격히 또 서둘러서 금리 인상할 필요까지는 없어진 것이에요.\",\"time\":\"12:02\",\"confidence\":0.9},{\"target_raw\":\"원달러 환율\",\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"환율이 1500~1600원으로 상승하면\",\"quote\":\"만약에 대내 여건 원달러 환율이 이렇게 취소 1,500원 1600원으로 취소 국면이라고 한다면 금리를 추가적으로 인상할 필요가 좀 더 있었겠지만 지금은 좀 덜해졌다라고 평가할 수 있겠습니다.\",\"time\":\"12:30\",\"confidence\":0.9},{\"target_raw\":\"서울 아파트 가격\",\"target\":\"서울 아파트 가격\",\"target_type\":\"real_estate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"서울 아파트 가격은 강한 상승세를 여전히 유지하고 있고 그래서 지방 아파트 가격은 회복세로 전환이 안 되고 있는데 평균 아파트 가격은 상승세를 보이고 있는 거죠. 사실 서울 아파트 가격만 생각한다면 추가 금리 인상을 단행할 필요가 있겠지만 물가 안정, 경기 안정, 또 대내 금융 안정 이런 걸 고루고하기 때문에 그냥 서울 아파트 가격만 보고 금리 인상을 단행할 수는 없는 것이라고 의견을 드려 보겠습니다.\",\"time\":\"15:17\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "기준 금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "direction": "neutral",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "한국은행은 지난 7월의 금리 인상, 또 8월에 금리 인상, 두 차례 연이은 기준 금리 인상 이후 동결을 단행했습니다. 추가 금리 인상이 끝난 것이 아니라 금리 인상을 예고한 금리 동결, 매파적 금리 동결이었다라고 저는 표현해 보고 싶습니다.",
+   "time": "00:12",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "추가 금리 인상 가능성 있음",
+   "quote": "추가 조정 가능성은 열려 있다. 금리 인상 가능성이 있다. 그러나 긴축의 속도를 조절하는 것이다. 단순히 동결로 전환해서 금리 인상 기조를 종료한다라는 의미가 아니라 추가 인상은 있지만 언제 어느 시점에 적절한 금리 인상을 단행하는게 우리 한국 경제 최적일지 역시 강도 높은 금리 인상이 상당한 부담으로 작용하는 영역도 있거든요.",
+   "time": "03:31",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "원달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "최근 원달러 환율이 많이 떨어져서 원화가 나름 강세화되어서 그래도 달러 기준의 수입 물가 상승률은 오히려 급등하고 원화 기준의 물가 상승률은 18.8%로 정점 대비 떨어지는 흐름. 그러니까 원화 가치가 나름 강세화가 나타나다 보니 그래서 어 아마도 물가가 강하게 뒷받침되지 않은 물가 상승세가 강하게 나타나지는 않는 뭐 나름의 물가 상승을 모면할 수 있는 하나의 배경이 수입물가 상승률에서 데이터에서 확인하는 것처럼 바로 어 환율이었다라고 생각해 볼 수 있겠네요.",
+   "time": "07:35",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "원달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "11월 중간 선거 전까지",
+   "quote": "제가 11월 중간 선거 때까지 어 환율이 1300원 초반대를 향해 갈 거라고 말씀드린 대로 이렇게 움직인 이유는 무엇일까? 어쨌든 원화 가치가 강해졌고 환율이 안정화됐기 때문에 그러면 연이어서 추가적으로 급격히 또 서둘러서 금리 인상할 필요까지는 없어진 것이에요.",
+   "time": "12:02",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "원달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "환율이 1500~1600원으로 상승하면",
+   "quote": "만약에 대내 여건 원달러 환율이 이렇게 취소 1,500원 1600원으로 취소 국면이라고 한다면 금리를 추가적으로 인상할 필요가 좀 더 있었겠지만 지금은 좀 덜해졌다라고 평가할 수 있겠습니다.",
+   "time": "12:30",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "서울 아파트 가격",
+   "target": "서울 아파트 가격",
+   "target_type": "real_estate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "서울 아파트 가격은 강한 상승세를 여전히 유지하고 있고 그래서 지방 아파트 가격은 회복세로 전환이 안 되고 있는데 평균 아파트 가격은 상승세를 보이고 있는 거죠. 사실 서울 아파트 가격만 생각한다면 추가 금리 인상을 단행할 필요가 있겠지만 물가 안정, 경기 안정, 또 대내 금융 안정 이런 걸 고루고하기 때문에 그냥 서울 아파트 가격만 보고 금리 인상을 단행할 수는 없는 것이라고 의견을 드려 보겠습니다.",
+   "time": "15:17",
+   "confidence": 0.9
+  }
+ ]
+}

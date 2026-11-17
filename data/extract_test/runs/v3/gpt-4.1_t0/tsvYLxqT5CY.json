@@ -1,0 +1,40 @@
+{
+ "video_id": "tsvYLxqT5CY",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 2.7,
+ "usage": {
+  "prompt_tokens": 8056,
+  "completion_tokens": 99,
+  "stage1_prompt_tokens": 6746,
+  "stage1_completion_tokens": 98
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "메타",
+   "target": "메타",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "지금의 가격이 아직도 투자할 만하다. 적정한 가치를 가지고 있고 적정 레이블에 있다. 여러 비교 대상하고 함께 보셔도 양호한 어떤 흐름을 보이고 있다라는 것을 확인하실 수 있죠.",
+   "time": "08:44",
+   "located_time": "08:44",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  }
+ ]
+}

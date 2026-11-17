@@ -1,0 +1,32 @@
+{
+ "video_id": "kEEI9LxQxtc",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 0.8,
+ "usage": {
+  "completion_tokens": 4,
+  "prompt_tokens": 9784,
+  "total_tokens": 9788,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[]}",
+ "calls": []
+}

@@ -1,0 +1,166 @@
+{
+ "video_id": "k4Lj4HIwMDo",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 10.5,
+ "usage": {
+  "prompt_tokens": 35314,
+  "completion_tokens": 670,
+  "stage1_prompt_tokens": 24699,
+  "stage1_completion_tokens": 663
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "저는 이런 생각의 전환이 네. 가시화가 될 때 테슬라 주가가 많이 오를 거라고 생각하는 게 지금 이거는 엄청 싸게 만든다고 했잖아요.",
+   "time": "40:34",
+   "located_time": "40:30",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이 사이버캡이 얼마나 잘 성공적으로 가느냐 이건 굉장히 좀 중요적인 측면에서 되게 중요해서 저도 좀 지켜보고 있긴 하거든요. 네.",
+   "time": "26:10",
+   "located_time": "26:10",
+   "direction": "none",
+   "confidence": 0.9872,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0128,
+    "none": 0.9872
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라 세미",
+   "target": "테슬라 세미",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이 차량도 이제 보급이 되기 시작하면 물류 혁신이 어떻게 보면 일어날 수 있는 거죠.",
+   "time": "14:53",
+   "located_time": "14:50",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "규제 기관도 주 단위로 허용을 하기 시작하면",
+   "quote": "사이버캡이 어 실제로 어떤 어 시장에서의 안정성이 좀 입증이 되고 규제 기관도 주 단위로 어 허용을 하기 시작하면은 빨리 보급을 할 수 있을 것 같아요.",
+   "time": "25:23",
+   "located_time": "25:23",
+   "direction": "up",
+   "confidence": 0.637,
+   "probs": {
+    "up": 0.637,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.363
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "자율주행 그 시대가 열리고 나면",
+   "quote": "자율주행 그 시대가 열리고 나면이 로보택시 아니면 사이버캡의 형태의 차량들을 우리가 많이 접할 수 있게 되겠다 이렇게 생각이 듭니다.",
+   "time": "26:02",
+   "located_time": "26:00",
+   "direction": "up",
+   "confidence": 0.7982,
+   "probs": {
+    "up": 0.7982,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.2018
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "2030년경 정도 되면",
+   "quote": "사이버캡이 2030년경 정도 되면 마일당 거의 0.4불까지도 불까지도 떨어질 수 있다. 이렇게 얘기를 하고 있",
+   "time": "45:45",
+   "located_time": "45:45",
+   "direction": "none",
+   "confidence": 0.6584,
+   "probs": {
+    "up": 0.0,
+    "down": 0.3416,
+    "neutral": 0.0,
+    "none": 0.6584
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "테슬라가 하려고 하는 것들이 현실화가 되는 시점, 그리고 그것이 이제 뭐 주가로도 이어져서",
+   "quote": "테슬라가 하려고 하는 그런 것들이 현실화가 되는 시점. 그리고 그것이 이제 뭐 주가로도 이어져서 테슬라의 주주분들도 이제 막 굉장히 기분이 좋아지는 그런 시점이 언제가는 오겠죠.",
+   "time": "50:29",
+   "located_time": "50:29",
+   "direction": "none",
+   "confidence": 0.9099,
+   "probs": {
+    "up": 0.0901,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.9099
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

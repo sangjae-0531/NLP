@@ -1,0 +1,69 @@
+{
+ "video_id": "xxFUfAvkvRM",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 4.0,
+ "usage": {
+  "completion_tokens": 381,
+  "prompt_tokens": 6399,
+  "total_tokens": 6780,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"코위브\",\"target\":\"코위브\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null,\"quote\":\"이번 이제 위기의 어 주인공은 누구냐면 코위브입니다 코위브가 어떤 식으로 주가가 어 움직이고 어떤 식으로 문제가 해결되는지가 핵심인데이 문제를 제대로 이해하기 위해서는 제가 좀 비유로 설명드리는게 좋을 것 같아요\",\"time\":\"00:35\",\"confidence\":0.9},{\"target_raw\":\"코이브\",\"target\":\"코이브\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null,\"quote\":\"코이브의 CDS 프리미엄인데요 왼쪽에 있는 그림을 보시는 것처럼 엄청나게 빠른 속도로 올라가고 있어요 그 말은 무슨 말이냐 아 위험하다는 얘기죠 예 지금 부도 날 수도 있다라는 이야기가 실제로 나오고 있습니다\",\"time\":\"02:26\",\"confidence\":0.9},{\"target_raw\":\"AI 투자\",\"target\":\"AI 투자\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"우리 입장에서는이 문제가 더 확산이 돼 가지고 결국에는 AI가 좌초되고 끝난다라는 쪽에 배팅하기보다는이 문제가 해결된 이후의 상황도 고민을 해 봐야 될 것 같은데요 어 그렇게 하기 위해서는 다시 AI의 투자에 대한 어 모델과 인프라 쪽에 어 수요가 생기면서 회복될 수 있다라는 생각을 하는게 어떨까라는 생각이 어 듭니다\",\"time\":\"05:25\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "코위브",
+   "target": "코위브",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "이번 이제 위기의 어 주인공은 누구냐면 코위브입니다 코위브가 어떤 식으로 주가가 어 움직이고 어떤 식으로 문제가 해결되는지가 핵심인데이 문제를 제대로 이해하기 위해서는 제가 좀 비유로 설명드리는게 좋을 것 같아요",
+   "time": "00:35",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "코이브",
+   "target": "코이브",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "코이브의 CDS 프리미엄인데요 왼쪽에 있는 그림을 보시는 것처럼 엄청나게 빠른 속도로 올라가고 있어요 그 말은 무슨 말이냐 아 위험하다는 얘기죠 예 지금 부도 날 수도 있다라는 이야기가 실제로 나오고 있습니다",
+   "time": "02:26",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "AI 투자",
+   "target": "AI 투자",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "우리 입장에서는이 문제가 더 확산이 돼 가지고 결국에는 AI가 좌초되고 끝난다라는 쪽에 배팅하기보다는이 문제가 해결된 이후의 상황도 고민을 해 봐야 될 것 같은데요 어 그렇게 하기 위해서는 다시 AI의 투자에 대한 어 모델과 인프라 쪽에 어 수요가 생기면서 회복될 수 있다라는 생각을 하는게 어떨까라는 생각이 어 듭니다",
+   "time": "05:25",
+   "confidence": 0.9
+  }
+ ]
+}

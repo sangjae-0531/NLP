@@ -1,0 +1,10 @@
+.env
+
+# 원본 자막·자막 텍스트·영상 목록 원본은 공개 저장소에 올리지 않음 (용량·저작권)
+data/pilot/subs/
+data/pilot/txt/
+data/channels/interview_videos/
+*.log
+
+__pycache__/
+.DS_Store

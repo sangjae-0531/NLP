@@ -1,0 +1,69 @@
+{
+ "video_id": "1vRprxmeA6Q",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 7.5,
+ "usage": {
+  "completion_tokens": 364,
+  "prompt_tokens": 23097,
+  "total_tokens": 23461,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 23040,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"테슬라가 반도체를 만든다라는 거거든요\",\"target\":\"테슬라 반도체\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"테슬라가 반도체를 만든다라는 거거든요. 그니까 연초에이 얘기를 일러이 했을 때까지만 하더라도 많은 사람들의 반응은 미친 거 아니야? 장난 장난하냐? 이런 분위기였었어요.\",\"time\":\"26:15\",\"confidence\":0.8},{\"target_raw\":\"테슬라의 테라은 지금 어디까지 와 있고 뭘 하고 있는 건가?\",\"target\":\"테슬라 테라\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"테슬라의 테라은 지금 어디까지 와 있고 뭘 하고 있는 건가? 예. 저도 이제 테라 처음 얘기드렸을 때는 드디어이 사람이 맛이구나라고 생각을 했어요.\",\"time\":\"26:31\",\"confidence\":0.7},{\"target_raw\":\"이게 결국엔 플라이휠이 돌 수 있게 버리컨 인티그레이션을 해야 한다라고 생각을 한 거죠\",\"target\":\"버티컬 인티그레이션\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"이게 결국엔 플라이휠이 돌 수 있게 버리컨 인티그레이션을 해야 한다라고 생각을 한 거죠.\",\"time\":\"31:17\",\"confidence\":0.8}]}",
+ "calls": [
+  {
+   "target_raw": "테슬라가 반도체를 만든다라는 거거든요",
+   "target": "테슬라 반도체",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "테슬라가 반도체를 만든다라는 거거든요. 그니까 연초에이 얘기를 일러이 했을 때까지만 하더라도 많은 사람들의 반응은 미친 거 아니야? 장난 장난하냐? 이런 분위기였었어요.",
+   "time": "26:15",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "테슬라의 테라은 지금 어디까지 와 있고 뭘 하고 있는 건가?",
+   "target": "테슬라 테라",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "테슬라의 테라은 지금 어디까지 와 있고 뭘 하고 있는 건가? 예. 저도 이제 테라 처음 얘기드렸을 때는 드디어이 사람이 맛이구나라고 생각을 했어요.",
+   "time": "26:31",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "이게 결국엔 플라이휠이 돌 수 있게 버리컨 인티그레이션을 해야 한다라고 생각을 한 거죠",
+   "target": "버티컬 인티그레이션",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "이게 결국엔 플라이휠이 돌 수 있게 버리컨 인티그레이션을 해야 한다라고 생각을 한 거죠.",
+   "time": "31:17",
+   "confidence": 0.8
+  }
+ ]
+}

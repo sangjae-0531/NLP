@@ -1,0 +1,69 @@
+{
+ "video_id": "IUhxtGljaOI",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 5.8,
+ "usage": {
+  "completion_tokens": 262,
+  "prompt_tokens": 8798,
+  "total_tokens": 9060,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1280,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"환율이 1300원 초반대를 향해 간다\",\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"null\",\"quote\":\"환율이 1300원 초반대를 향해 간다라고 의견을 연말까지 그렇게 드렸었습니다.\",\"time\":\"12:55\",\"confidence\":0.9},{\"target_raw\":\"서울 아파트 가격은 강한 상승세를 여전히 유지하고 있다\",\"target\":\"서울 아파트 가격\",\"target_type\":\"real_estate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"null\",\"quote\":\"서울 아파트 가격은 강한 상승세를 여전히 유지하고 있다.\",\"time\":\"15:28\",\"confidence\":0.9},{\"target_raw\":\"추가 금리 인상은 남아 있는 것이다\",\"target\":\"기준금리\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"null\",\"quote\":\"추가 금리 인상은 남아 있는 것이다라고 말씀을 드리겠지만 한국의 물가 상황을 고려한다면.\",\"time\":\"06:49\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "환율이 1300원 초반대를 향해 간다",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "환율이 1300원 초반대를 향해 간다라고 의견을 연말까지 그렇게 드렸었습니다.",
+   "time": "12:55",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "서울 아파트 가격은 강한 상승세를 여전히 유지하고 있다",
+   "target": "서울 아파트 가격",
+   "target_type": "real_estate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "서울 아파트 가격은 강한 상승세를 여전히 유지하고 있다.",
+   "time": "15:28",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "추가 금리 인상은 남아 있는 것이다",
+   "target": "기준금리",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "추가 금리 인상은 남아 있는 것이다라고 말씀을 드리겠지만 한국의 물가 상황을 고려한다면.",
+   "time": "06:49",
+   "confidence": 0.9
+  }
+ ]
+}

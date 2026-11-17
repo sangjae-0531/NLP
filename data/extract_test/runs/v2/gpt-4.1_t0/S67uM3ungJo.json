@@ -1,0 +1,57 @@
+{
+ "video_id": "S67uM3ungJo",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 4.1,
+ "usage": {
+  "completion_tokens": 241,
+  "prompt_tokens": 10329,
+  "total_tokens": 10570,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요. 더 빨리 안 가면.\",\"target\":\"SK하이닉스\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"더 빨리 성장하지 않으면\",\"quote\":\"SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요. 더 빨리 안 가면.\",\"time\":\"04:44\",\"confidence\":0.7},{\"target_raw\":\"창신 메모리의 움직임 어 굉장히 열심히 우리가 예의 주시야 된다고 보고 있고\",\"target\":\"창신메모리\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"창신 메모리의 움직임 어 굉장히 열심히 우리가 예의 주시야 된다고 보고 있고\",\"time\":\"15:00\",\"confidence\":0.6}]}",
+ "calls": [
+  {
+   "target_raw": "SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요. 더 빨리 안 가면.",
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "더 빨리 성장하지 않으면",
+   "quote": "SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요. 더 빨리 안 가면.",
+   "time": "04:44",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "창신 메모리의 움직임 어 굉장히 열심히 우리가 예의 주시야 된다고 보고 있고",
+   "target": "창신메모리",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "창신 메모리의 움직임 어 굉장히 열심히 우리가 예의 주시야 된다고 보고 있고",
+   "time": "15:00",
+   "confidence": 0.6
+  }
+ ]
+}

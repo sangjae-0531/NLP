@@ -1,0 +1,166 @@
+{
+ "video_id": "B42x1t5SD3k",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 13.8,
+ "usage": {
+  "prompt_tokens": 18105,
+  "completion_tokens": 569,
+  "stage1_prompt_tokens": 8790,
+  "stage1_completion_tokens": 562
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "저는 비중소의 기회는 지금이라고 봅니다.",
+   "target": "비중소",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": "null",
+   "quote": "저는 비중소의 기회는 지금이라고 봅니다.",
+   "time": "00:00",
+   "located_time": "00:00",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "일단 저는 분할 매수하기 좋은 실점이라고 생각하거든요.",
+   "target": "비중소",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": "null",
+   "quote": "일단 저는 분할 매수하기 좋은 실점이라고 생각하거든요.",
+   "time": "00:07",
+   "located_time": "00:07",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "저는 매도를 서둘러 하실 필요까진 없다라는 의견을 갖고 있습니다.",
+   "target": "삼성전자, SK하이닉스",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": "null",
+   "quote": "저는 매도를 서둘러 하실 필요까진 없다라는 의견을 갖고 있습니다.",
+   "time": "00:16",
+   "located_time": "08:02",
+   "direction": "neutral",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 1.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "이때 매도해야 된다.라는 말씀이 책에도 담겨 있었어요.",
+   "target": "삼성전자, SK하이닉스",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": "null",
+   "quote": "이때 매도해야 된다.라는 말씀이 책에도 담겨 있었어요.",
+   "time": "00:37",
+   "located_time": "00:40",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "저는 비중축소의 기회는 지금이라고 봅니다.",
+   "target": "비중소",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": "null",
+   "quote": "저는 비중축소의 기회는 지금이라고 봅니다.",
+   "time": "04:32",
+   "located_time": "04:32",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "지금 유동성은 상당히 위기라고 좀 보고 있거든요.",
+   "target": "비중소",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "null",
+   "quote": "지금 유동성은 상당히 위기라고 좀 보고 있거든요.",
+   "time": "04:38",
+   "located_time": "00:03",
+   "direction": "neutral",
+   "confidence": 0.6078,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0236,
+    "neutral": 0.6078,
+    "none": 0.3686
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "그래서 일단 뭐 지금 만약에 분할 매수해서 투자한다 그러면 내년 상반기 쯤에는 이제 이익 실현 뭐 생각하는 것도 괜찮을 것 같습니다.",
+   "target": "비중소",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "그래서 일단 뭐 지금 만약에 분할 매수해서 투자한다 그러면 내년 상반기 쯤에는 이제 이익 실현 뭐 생각하는 것도 괜찮을 것 같습니다.",
+   "time": "06:28",
+   "located_time": "06:21",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  }
+ ]
+}

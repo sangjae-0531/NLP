@@ -1,0 +1,69 @@
+{
+ "video_id": "3WJSDNbGAqY",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v1",
+ "seconds": 7.4,
+ "usage": {
+  "completion_tokens": 389,
+  "prompt_tokens": 9361,
+  "total_tokens": 9750,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"한국 경제 성장률\",\"target\":\"한국 경제 성장률\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"한국 경제 성장률은요 지난 4월에서 7월 수정 조정할 때 1.9에서 2.6으로 상향 조정하더니 또 7월에서 10월 1분기 동안 역시 또 한번 3.3%로 2.6에서 3.3으로 큰 폭으로 상향 조정합니다\",\"time\":\"15:43\",\"confidence\":0.95},{\"target_raw\":\"한국 경제 성장률\",\"target\":\"한국 경제 성장률\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"27년 경제마저도 종전에는 1.9 2.1 뭐 이렇게 지지부진할 거야라고 봤던 세계 경제 흐름과는 달리 2.1에서 2.5로 어 지난 4월에서 7월 동안 상향 조정하더니 이번에 또 2.5에서 2.8%로 또 매우 강하게 상향 조정했다\",\"time\":\"16:13\",\"confidence\":0.95},{\"target_raw\":\"삼성전자\",\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"삼성전자 영업 이익 발표했죠 역대급이지 않습니까 107조라는 어마어마한 영업 이익을 기록했고 그 영업 이익의 증가세도 매우 드라마틱하지 않습니까 네 이게 바로 어 AI가 불러온 돈의 영류죠\",\"time\":\"21:01\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "한국 경제 성장률",
+   "target": "한국 경제 성장률",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "한국 경제 성장률은요 지난 4월에서 7월 수정 조정할 때 1.9에서 2.6으로 상향 조정하더니 또 7월에서 10월 1분기 동안 역시 또 한번 3.3%로 2.6에서 3.3으로 큰 폭으로 상향 조정합니다",
+   "time": "15:43",
+   "confidence": 0.95
+  },
+  {
+   "target_raw": "한국 경제 성장률",
+   "target": "한국 경제 성장률",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "27년 경제마저도 종전에는 1.9 2.1 뭐 이렇게 지지부진할 거야라고 봤던 세계 경제 흐름과는 달리 2.1에서 2.5로 어 지난 4월에서 7월 동안 상향 조정하더니 이번에 또 2.5에서 2.8%로 또 매우 강하게 상향 조정했다",
+   "time": "16:13",
+   "confidence": 0.95
+  },
+  {
+   "target_raw": "삼성전자",
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "삼성전자 영업 이익 발표했죠 역대급이지 않습니까 107조라는 어마어마한 영업 이익을 기록했고 그 영업 이익의 증가세도 매우 드라마틱하지 않습니까 네 이게 바로 어 AI가 불러온 돈의 영류죠",
+   "time": "21:01",
+   "confidence": 0.9
+  }
+ ]
+}

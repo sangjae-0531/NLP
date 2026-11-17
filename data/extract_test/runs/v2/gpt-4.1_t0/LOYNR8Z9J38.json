@@ -1,0 +1,69 @@
+{
+ "video_id": "LOYNR8Z9J38",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 3.7,
+ "usage": {
+  "completion_tokens": 263,
+  "prompt_tokens": 15599,
+  "total_tokens": 15862,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"비트코인을 지금 저축하고 계시면은 4년 후에 어 여러분 인생이 많이 달라져 있을 것 같습니다\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"half\",\"condition\":null,\"quote\":\"비트코인을 지금 저축하고 계시면은 4년 후에 어 여러분 인생이 많이 달라져 있을 것 같습니다\",\"time\":\"00:27\",\"confidence\":0.9},{\"target_raw\":\"비트코인 불장 초입으로 들어가는 거 같다\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"비트코인 불장 초입으로 들어가는 거 같다\",\"time\":\"01:02\",\"confidence\":0.7},{\"target_raw\":\"비트코인한테 호재라고 생각합니다\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"저는이 모든게 비트코인한테 호재라고 생각합니다\",\"time\":\"02:38\",\"confidence\":0.7}]}",
+ "calls": [
+  {
+   "target_raw": "비트코인을 지금 저축하고 계시면은 4년 후에 어 여러분 인생이 많이 달라져 있을 것 같습니다",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "half",
+   "condition": null,
+   "quote": "비트코인을 지금 저축하고 계시면은 4년 후에 어 여러분 인생이 많이 달라져 있을 것 같습니다",
+   "time": "00:27",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "비트코인 불장 초입으로 들어가는 거 같다",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "비트코인 불장 초입으로 들어가는 거 같다",
+   "time": "01:02",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "비트코인한테 호재라고 생각합니다",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "저는이 모든게 비트코인한테 호재라고 생각합니다",
+   "time": "02:38",
+   "confidence": 0.7
+  }
+ ]
+}

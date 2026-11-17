@@ -1,0 +1,45 @@
+{
+ "video_id": "UTOJ4uLE4h4",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 2.9,
+ "usage": {
+  "completion_tokens": 259,
+  "prompt_tokens": 10428,
+  "total_tokens": 10687,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"미국 AI 주식 특히 이제 반도체 섹터가 거의 한 2, 30% 상승했습니다\",\"target\":\"미국 반도체주\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null,\"quote\":\"미국 AI 주식 특히 이제 반도체 섹터가 거의 한 2, 30% 상승했습니다네 같은 기간 동안에 같은 반도체임에도 불구하고 하이닉스 삼성전자는 그만큼 안 나왔거든요. 그니까 지금 코스피에서 보면 올라가는 종목이 거의 삼성전자 하이닉스밖에 없었어요. 최근에. 나머지는 거기도 이제 양극화가 있는 거죠. 코스피도 나스닥의 양극화가 있었듯이 그러면 이런 물음이 남습니다. 한국 사람들은 뭘 해서 돈을 벌지? 어디다 투자해서 돈을 벌지? 미국에 투자했더니 20% 30% 올라가네. 네. 그럼 그거 보고 사람들이 뭐 하겠어요? 돈을 미국으로 보내겠죠.\",\"time\":\"17:01\",\"confidence\":0.6}]}",
+ "calls": [
+  {
+   "target_raw": "미국 AI 주식 특히 이제 반도체 섹터가 거의 한 2, 30% 상승했습니다",
+   "target": "미국 반도체주",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "미국 AI 주식 특히 이제 반도체 섹터가 거의 한 2, 30% 상승했습니다네 같은 기간 동안에 같은 반도체임에도 불구하고 하이닉스 삼성전자는 그만큼 안 나왔거든요. 그니까 지금 코스피에서 보면 올라가는 종목이 거의 삼성전자 하이닉스밖에 없었어요. 최근에. 나머지는 거기도 이제 양극화가 있는 거죠. 코스피도 나스닥의 양극화가 있었듯이 그러면 이런 물음이 남습니다. 한국 사람들은 뭘 해서 돈을 벌지? 어디다 투자해서 돈을 벌지? 미국에 투자했더니 20% 30% 올라가네. 네. 그럼 그거 보고 사람들이 뭐 하겠어요? 돈을 미국으로 보내겠죠.",
+   "time": "17:01",
+   "confidence": 0.6
+  }
+ ]
+}

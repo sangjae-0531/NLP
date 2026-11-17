@@ -1,0 +1,81 @@
+{
+ "video_id": "kEEI9LxQxtc",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v1",
+ "seconds": 5.1,
+ "usage": {
+  "completion_tokens": 391,
+  "prompt_tokens": 9434,
+  "total_tokens": 9825,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"GPU\",\"target\":\"GPU\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"속도 조절 멈추지 말아야 뭐 GPU 더 많이 팔아먹는다 반도체 더 많이 팔아먹는다\",\"time\":\"10:25\",\"confidence\":0.9},{\"target_raw\":\"반도체\",\"target\":\"반도체\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"속도 조절 멈추지 말아야 뭐 GPU 더 많이 팔아먹는다 반도체 더 많이 팔아먹는다\",\"time\":\"10:25\",\"confidence\":0.9},{\"target_raw\":\"엔비디아\",\"target\":\"엔비디아\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"돈 버는 기업들은 반도체라든가 뭐 엔비디아 대표져 있고요 이런 기업들은 지금 신나죠 너무 신나고 계속 AI KX 계속 투자가 일어나기를 바라고 있겠죠\",\"time\":\"11:00\",\"confidence\":0.9},{\"target_raw\":\"MS 구글\",\"target\":\"MS, 구글\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"MS 구글 뭐 이런 데들은 돈 많잖아요 사실 지금 버는 돈도 많고 그런 기업들 입장에서는 죽일 수 있는 기회가 되는 거죠 그러면 생각해 보세요 그 경쟁에서 쟤네가 좀 위험하니까 우리도 좀 거기 동참해서 봐주자 이렇게 갈 가능성은 매우 낮다는 겁니다\",\"time\":\"11:41\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "GPU",
+   "target": "GPU",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "속도 조절 멈추지 말아야 뭐 GPU 더 많이 팔아먹는다 반도체 더 많이 팔아먹는다",
+   "time": "10:25",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "반도체",
+   "target": "반도체",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "속도 조절 멈추지 말아야 뭐 GPU 더 많이 팔아먹는다 반도체 더 많이 팔아먹는다",
+   "time": "10:25",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "엔비디아",
+   "target": "엔비디아",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "돈 버는 기업들은 반도체라든가 뭐 엔비디아 대표져 있고요 이런 기업들은 지금 신나죠 너무 신나고 계속 AI KX 계속 투자가 일어나기를 바라고 있겠죠",
+   "time": "11:00",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "MS 구글",
+   "target": "MS, 구글",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "MS 구글 뭐 이런 데들은 돈 많잖아요 사실 지금 버는 돈도 많고 그런 기업들 입장에서는 죽일 수 있는 기회가 되는 거죠 그러면 생각해 보세요 그 경쟁에서 쟤네가 좀 위험하니까 우리도 좀 거기 동참해서 봐주자 이렇게 갈 가능성은 매우 낮다는 겁니다",
+   "time": "11:41",
+   "confidence": 0.9
+  }
+ ]
+}

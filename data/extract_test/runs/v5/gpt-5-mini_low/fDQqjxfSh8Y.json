@@ -1,0 +1,52 @@
+{
+ "video_id": "fDQqjxfSh8Y",
+ "run": "gpt-5-mini_low",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07",
+  "reasoning_effort": "low"
+ },
+ "prompt_version": "v5",
+ "seconds": 9.6,
+ "usage": {
+  "completion_tokens": 933,
+  "prompt_tokens": 8800,
+  "total_tokens": 9733,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 832,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 11849,
+ "raw": "{\"calls\":[{\"quote\":\"계속해서 연준이 사 줄 거야. 돈 풀 거야. 이건 계속될 거야 하면서 버블이 생겼거든요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 국채\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "계속해서 연준이 사 줄 거야. 돈 풀 거야. 이건 계속될 거야 하면서 버블이 생겼거든요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 국채",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "05:44",
+   "time": "05:44",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

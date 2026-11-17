@@ -1,0 +1,93 @@
+{
+ "video_id": "49QDs_rrr8I",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v1",
+ "seconds": 7.3,
+ "usage": {
+  "completion_tokens": 663,
+  "prompt_tokens": 9384,
+  "total_tokens": 10047,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"SP 500\",\"target\":\"S&P 500\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"만약에 우리가 미국 SP 500을 투자를 한다고 하면 우리가 기대할 수 있는 수익이 있고 그리고 이게 얼만큼 많이 빠질까 이런 거에 대해서도 미리 좀 마음에 준비를 해야 하잖아요. 근데 SP 500 같은 경우에는 우리가 기대할 수 있는 수익이 최근 이제 몇 년간 평균을 냈을 때 약 15% 정도를 연애 기대를 할 수가 있어요. 수익을 연평균 수익이\",\"time\":\"06:00\",\"confidence\":0.95},{\"target_raw\":\"SP 500\",\"target\":\"S&P 500\",\"target_type\":\"index\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"그리고 낙폭은음 우리가 2008년 금융위 같은 경우도 있었기 때문에 낙폭은 - 50%까지 빠질 수도 있겠다라고 생각하셔야 합니다.\",\"time\":\"06:15\",\"confidence\":0.95},{\"target_raw\":\"60 40 포트폴리오\",\"target\":\"60/40 포트폴리오\",\"target_type\":\"other\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"그 미국의 채권 40% 나눠서는 방법이 일반적인데요. 요렇게 했을 때는 기대 수익률이 한 10% 정도로 조금 떨어지지만 최대 낙폭도 -3% 정도로 아까 50%에 비해서는 훨씬 나은 걸 보여 줍니다.\",\"time\":\"06:40\",\"confidence\":0.85},{\"target_raw\":\"60 40 포트폴리오\",\"target\":\"60/40 포트폴리오\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"여기서 중요한 건 낙폭입니다. 낙폭이 아까는 -50이었다면 지금은 -30으로 6040 포트폴리오가 훨씬 더 하방이 좀 단단하잖아요.\",\"time\":\"07:40\",\"confidence\":0.9},{\"target_raw\":\"SOX ETF\",\"target\":\"SOX ETF\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":\"20% 비중으로 넣었을 때\",\"quote\":\"그러면은 공격수를 좀 어 생각해 본다면요? 공격수를 투입을 한다면 소스 SOX ETF를 한번 생각해 볼 수 있을 것 같아요. 얘를 투입을 20% 비중으로 넣었을 때를 가정을 하면 수익률은 한 14%까지 다시 좀 살짝 올라가고 그리고 낙폭은 38% 정도로 어 채권을 넣었을 때보다 조금 올라가지만 SPY 단독으로 있을 때보다는 조금 더 낮아지는 그런 효과가 있습니다.\",\"time\":\"08:10\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "SP 500",
+   "target": "S&P 500",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "만약에 우리가 미국 SP 500을 투자를 한다고 하면 우리가 기대할 수 있는 수익이 있고 그리고 이게 얼만큼 많이 빠질까 이런 거에 대해서도 미리 좀 마음에 준비를 해야 하잖아요. 근데 SP 500 같은 경우에는 우리가 기대할 수 있는 수익이 최근 이제 몇 년간 평균을 냈을 때 약 15% 정도를 연애 기대를 할 수가 있어요. 수익을 연평균 수익이",
+   "time": "06:00",
+   "confidence": 0.95
+  },
+  {
+   "target_raw": "SP 500",
+   "target": "S&P 500",
+   "target_type": "index",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "그리고 낙폭은음 우리가 2008년 금융위 같은 경우도 있었기 때문에 낙폭은 - 50%까지 빠질 수도 있겠다라고 생각하셔야 합니다.",
+   "time": "06:15",
+   "confidence": 0.95
+  },
+  {
+   "target_raw": "60 40 포트폴리오",
+   "target": "60/40 포트폴리오",
+   "target_type": "other",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "그 미국의 채권 40% 나눠서는 방법이 일반적인데요. 요렇게 했을 때는 기대 수익률이 한 10% 정도로 조금 떨어지지만 최대 낙폭도 -3% 정도로 아까 50%에 비해서는 훨씬 나은 걸 보여 줍니다.",
+   "time": "06:40",
+   "confidence": 0.85
+  },
+  {
+   "target_raw": "60 40 포트폴리오",
+   "target": "60/40 포트폴리오",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "여기서 중요한 건 낙폭입니다. 낙폭이 아까는 -50이었다면 지금은 -30으로 6040 포트폴리오가 훨씬 더 하방이 좀 단단하잖아요.",
+   "time": "07:40",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "SOX ETF",
+   "target": "SOX ETF",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "20% 비중으로 넣었을 때",
+   "quote": "그러면은 공격수를 좀 어 생각해 본다면요? 공격수를 투입을 한다면 소스 SOX ETF를 한번 생각해 볼 수 있을 것 같아요. 얘를 투입을 20% 비중으로 넣었을 때를 가정을 하면 수익률은 한 14%까지 다시 좀 살짝 올라가고 그리고 낙폭은 38% 정도로 어 채권을 넣었을 때보다 조금 올라가지만 SPY 단독으로 있을 때보다는 조금 더 낮아지는 그런 효과가 있습니다.",
+   "time": "08:10",
+   "confidence": 0.9
+  }
+ ]
+}

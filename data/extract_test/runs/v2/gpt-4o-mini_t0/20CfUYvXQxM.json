@@ -1,0 +1,105 @@
+{
+ "video_id": "20CfUYvXQxM",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 200.2,
+ "usage": {
+  "completion_tokens": 522,
+  "prompt_tokens": 11377,
+  "total_tokens": 11899,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 11264,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"나스닥\",\"target\":\"나스닥\",\"target_type\":\"index\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"null\",\"quote\":\"AI 투자비에 대한 우려가 확산되면서 낮싸이 2.8% 조정받았습니다.\",\"time\":\"00:21\",\"confidence\":0.9},{\"target_raw\":\"인텔\",\"target\":\"인텔\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"null\",\"quote\":\"인텔이 가지고 있는 데이터 센터와 관련된 AI 매출은요. 전년 동기 대비 무려 매출이 205, 215%나 상승했어요. 그러니까 30억 달러 매출을 어 기록했다라는 거죠. 아, 그니까 73억 달러요. 근데 이거하고 거의 비슷한 수준에 지금 이제 매출을내는 것이 PC 쪽이에요. 그런데 PC가 안 팔린다는 겁니다.\",\"time\":\"12:28\",\"confidence\":0.9},{\"target_raw\":\"AMD\",\"target\":\"AMD\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"null\",\"quote\":\"CPU에 대한 투자를 하고 싶으시다면 인텔보다는 AMD가 더 나을 것 같다 이런 말씀을 드렸습니다.\",\"time\":\"07:26\",\"confidence\":0.9},{\"target_raw\":\"유가\",\"target\":\"유가\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"null\",\"quote\":\"유가는 지금 103불, 104불 뭐 이런 정도 수준이고요.\",\"time\":\"05:15\",\"confidence\":0.9},{\"target_raw\":\"비트코인\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"null\",\"quote\":\"비트코인은 어 7만7,000불까지 이제 떨어졌습니다.\",\"time\":\"09:21\",\"confidence\":0.9},{\"target_raw\":\"금가격\",\"target\":\"금가격\",\"target_type\":\"commodity\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"null\",\"quote\":\"금가격이 많이 빠졌어요. 아 저 제가 오늘 여러 가지 이제 매크로 변수 본 것 중에서 가장 인상적인 거는 금가격이었어요.\",\"time\":\"09:33\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "나스닥",
+   "target": "나스닥",
+   "target_type": "index",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "null",
+   "quote": "AI 투자비에 대한 우려가 확산되면서 낮싸이 2.8% 조정받았습니다.",
+   "time": "00:21",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "인텔",
+   "target": "인텔",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "null",
+   "quote": "인텔이 가지고 있는 데이터 센터와 관련된 AI 매출은요. 전년 동기 대비 무려 매출이 205, 215%나 상승했어요. 그러니까 30억 달러 매출을 어 기록했다라는 거죠. 아, 그니까 73억 달러요. 근데 이거하고 거의 비슷한 수준에 지금 이제 매출을내는 것이 PC 쪽이에요. 그런데 PC가 안 팔린다는 겁니다.",
+   "time": "12:28",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "AMD",
+   "target": "AMD",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "CPU에 대한 투자를 하고 싶으시다면 인텔보다는 AMD가 더 나을 것 같다 이런 말씀을 드렸습니다.",
+   "time": "07:26",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "유가",
+   "target": "유가",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "null",
+   "quote": "유가는 지금 103불, 104불 뭐 이런 정도 수준이고요.",
+   "time": "05:15",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "null",
+   "quote": "비트코인은 어 7만7,000불까지 이제 떨어졌습니다.",
+   "time": "09:21",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "금가격",
+   "target": "금가격",
+   "target_type": "commodity",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "null",
+   "quote": "금가격이 많이 빠졌어요. 아 저 제가 오늘 여러 가지 이제 매크로 변수 본 것 중에서 가장 인상적인 거는 금가격이었어요.",
+   "time": "09:33",
+   "confidence": 0.9
+  }
+ ]
+}

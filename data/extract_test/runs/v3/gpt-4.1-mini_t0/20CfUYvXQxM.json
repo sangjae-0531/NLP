@@ -1,0 +1,544 @@
+{
+ "video_id": "20CfUYvXQxM",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 34.5,
+ "usage": {
+  "prompt_tokens": 48068,
+  "completion_tokens": 2164,
+  "stage1_prompt_tokens": 10749,
+  "stage1_completion_tokens": 2139
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "낮싸이",
+   "target": "나스닥",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "AI 투자비에 대한 우려가 확산되면서 낮싸이 2.8% 조정받았습니다",
+   "time": "00:21",
+   "located_time": "00:17",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "필라델피아 반도체 지수",
+   "target": "필라델피아 반도체 지수",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "필라델피아 반도체 지수가 7.2% 2% 빠졌는데",
+   "time": "00:24",
+   "located_time": "00:24",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "인텔",
+   "target": "인텔",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "인텔이 28%나 하락했어요",
+   "time": "00:41",
+   "located_time": "00:41",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "아마존",
+   "target": "아마존",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "아마존 같은 경우에는 AWS 클라우드 서비스의 40% 성장을 하는 기험을 통하면서 어마어마한 AI의 엄청난 수요를 다시 한번 확인시켜 줬지만 현금 부담이 된다라는 이야기 때문에 주가가 그래도 장 실적 발표도 한 다음에 7% 빠졌는데",
+   "time": "00:55",
+   "located_time": "00:52",
+   "direction": "none",
+   "confidence": 0.9998,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0002,
+    "neutral": 0.0,
+    "none": 0.9998
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "엔비디아",
+   "target": "엔비디아",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "엔비디아가 4%나 빠졌으니까 사실 엔비디아 같은 주식이 4% 빠지는 경우가 그렇게 드물거든요",
+   "time": "06:11",
+   "located_time": "06:11",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "나스닥",
+   "target": "나스닥",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "나스닥도 진짜 많이 빠졌다가 그래도 끝날 때쯤에는 반등을 하면서 끝났어요",
+   "time": "05:55",
+   "located_time": "05:55",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "AMD",
+   "target": "AMD",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": null,
+   "quote": "CPU에 대한 투자를 하고 싶으시다면 인텔보다는 AMD가 더 나을 것 같다",
+   "time": "07:24",
+   "located_time": "07:24",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "델",
+   "target": "델",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "델도 역시 PC 쪽에서 굉장히 부진하다라는 이야기가 나오면서 10% 정도 조정을 받았는데 저는 델은 이제 다음 실적까지는 좀 한번 보고 싶다",
+   "time": "07:41",
+   "located_time": "07:39",
+   "direction": "neutral",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 1.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "비트코인도 어제 4% 정도 조정을 받았습니다",
+   "time": "04:41",
+   "located_time": "04:41",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "금가격",
+   "target": "금가격",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "금가격은 급락했어요",
+   "time": "04:55",
+   "located_time": "04:55",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "유가",
+   "target": "유가",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "유가는 104불. 그러니까 지금 어제 잘 보시면 뒤에서 소개해 드리겠지만 금가격은 급락했어요. 근데 유가는 여전히 계속 높은 상황입니다",
+   "time": "04:50",
+   "located_time": "04:50",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "금리",
+   "target": "국채 10년물 금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "채권 금리가 내려왔어요. 10년물 금리가 6BP나 내려오면서 4.9%까지 내려와 있고요",
+   "time": "08:49",
+   "located_time": "08:47",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "마이크로소프트 회사 발행 조건",
+   "target": "마이크로소프트 회사채",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "마이크로소프트 250억 달러 회사 발행 조건이 확정됐습니다",
+   "time": "03:31",
+   "located_time": "03:29",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "인텔",
+   "target": "인텔",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "인텔은 AI 수요가 너무 강데 실적이 안 좋아질 것 같다라는 우려 때문에 어제 주가가 빠진 거예요",
+   "time": "12:11",
+   "located_time": "12:11",
+   "direction": "none",
+   "confidence": 0.9391,
+   "probs": {
+    "up": 0.0,
+    "down": 0.06,
+    "neutral": 0.0009,
+    "none": 0.9391
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "인텔",
+   "target": "인텔",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "만약 AI 데이터 센터 수요가 계속 강하면 주가가 빠지지 않았을 것",
+   "quote": "데이터 센터가 좋아지면은 계속 좋아질 수 있다. 이렇게 생각할 수 있습니다. 만약에 이렇게 된다라면은 주가가 이렇게까지 많이 빠지지 않았을 거예요",
+   "time": "13:11",
+   "located_time": "13:09",
+   "direction": "none",
+   "confidence": 0.5528,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0167,
+    "neutral": 0.4305,
+    "none": 0.5528
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "인텔",
+   "target": "인텔",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "half",
+   "condition": "만약 공급 부족이 2027년 내내 혹은 2028년까지 지속된다면 어려울 것",
+   "quote": "경영진이 서버 CPU에 수요가 진짜 많은데 공급이 부족해 가지고 2027년 내내 혹은 2028년까지도 어려울 것 같다라는 얘기를 했다라는게 가장 큰 문제인 거 같습니다",
+   "time": "14:07",
+   "located_time": "14:07",
+   "direction": "none",
+   "confidence": 0.9991,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0009,
+    "neutral": 0.0,
+    "none": 0.9991
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "인텔",
+   "target": "인텔",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "half",
+   "condition": null,
+   "quote": "애널리스트들이 실적 전망치를 실적이나 컨퍼런스 코를 듣고 목표가를 완전히 낮춰잡았어요. 그래서 인텔 같은 경우에는 주가가 크게 하락하는 모습을 보였다",
+   "time": "15:02",
+   "located_time": "15:02",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "구글",
+   "target": "구글",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "구글의 실적에서의 문제는 검색 광고 매출이 12%밖에 상승하지 못했다. 영업 현금 흐름이 안 좋다",
+   "time": "15:28",
+   "located_time": "15:28",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "구글",
+   "target": "구글",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "구글에 AI 모드로 검색을 하게 되면 클릭을 안 한다는 거예요. 그래서 구글에 실적이 안 좋아질 수밖에 없다",
+   "time": "16:30",
+   "located_time": "16:30",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "구글",
+   "target": "구글",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "구글이 앞으로도 계속 투자를 하겠지만 본업에서의 지금 망가지는 부분들이 있다 보니까 계속 투자를 할 수 있을까 우려가 있다",
+   "time": "17:12",
+   "located_time": "17:12",
+   "direction": "down",
+   "confidence": 0.9859,
+   "probs": {
+    "up": 0.0,
+    "down": 0.9859,
+    "neutral": 0.0031,
+    "none": 0.011
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "AI 관련 주식",
+   "target": "AI 관련 주식",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "병목 현상이 돈으로 단기간에 해결되지 않으면 시장에 부정적 영향",
+   "quote": "병목이 돈을 더 투자해도 단기간에 해결되지 않는다면 어떻게 될까? 이 질문을 인텔 실적을 보면서 사람들이 한 거다. 사실이 부분이 안 좋은 부분이라고 볼 수 있다는 거죠",
+   "time": "18:20",
+   "located_time": "18:20",
+   "direction": "down",
+   "confidence": 0.9756,
+   "probs": {
+    "up": 0.0,
+    "down": 0.9756,
+    "neutral": 0.0066,
+    "none": 0.0179
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "AI 관련 주식",
+   "target": "AI 관련 주식",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "병목이 시간으로 해결되는 문제라 시간이 걸리면 투자 회복 지연",
+   "quote": "좋은 병목은 돈으로 해결될 수 있는게 좋은 병목이라면 나쁜 병목은 시간으로 해결되는 문제예요. 그래서 이 부분이 지금 어제 시장에 반영된게 아닌가라는 생각이 듭니다",
+   "time": "19:08",
+   "located_time": "19:08",
+   "direction": "none",
+   "confidence": 0.9997,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0003,
+    "neutral": 0.0,
+    "none": 0.9997
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "AI 관련 주식",
+   "target": "AI 관련 주식",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "물리적 병목이 금융적 병목으로 전염되면 심각한 문제 발생 가능",
+   "quote": "물리적인 병목이 금융적인 병목으로 전염될 때 좀 더 심각한 문제가 생길 수 있다. 앞으로는 그래서 저는 어떤 기업이 주목을 해야 되느냐라고 생각해 보면 그 기업이 병목을 해결할 수 있는지 그리고 병목 때문에 영향을 받는지 그리고 시간이 얼마나 걸리는지 그래서 전체적인 밸류체인에 긍정적인 영향을 줄 수 있다면 저는 또 때돈을 벌 수 있다라고 생각해요",
+   "time": "20:13",
+   "located_time": "20:08",
+   "direction": "up",
+   "confidence": 0.9399,
+   "probs": {
+    "up": 0.9399,
+    "down": 0.0,
+    "neutral": 0.0601,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "AI 관련 주식",
+   "target": "AI 관련 주식",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "AI에 대한 수요는 정말 강하고 AI가 세상을 바꾼다는 그런 의심은 없다. 문제는 공급망의 문제가 생겼을 때 생길 수 있는 시간적인 문제다. 돈의 문제가 시간의 문제로 바뀌었을뿐 AI 혁명은 계속된다",
+   "time": "20:36",
+   "located_time": "20:36",
+   "direction": "neutral",
+   "confidence": 0.5577,
+   "probs": {
+    "up": 0.4343,
+    "down": 0.0,
+    "neutral": 0.5577,
+    "none": 0.008
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "AI 관련 주식",
+   "target": "AI 관련 주식",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "quote": "시간이 걸린다라는 얘기를 들었을 때 여러분은 두 가지 생각이 들 거예요. 그러면 나 안 해라는 생각이 들 거고 두 번째로는 아 시간이 걸리면 어쩔 수 없지 뭐 버텨 봐야 되겠다. 이렇게 생각하실 수가 있을 텐데 저는 지금부터 중요한 거는 버틸 수 있는 상태를 만드시는게 중요하다",
+   "time": "21:00",
+   "located_time": "20:58",
+   "direction": "neutral",
+   "confidence": 0.8518,
+   "probs": {
+    "up": 0.148,
+    "down": 0.0001,
+    "neutral": 0.8518,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  }
+ ]
+}

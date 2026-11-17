@@ -1,0 +1,103 @@
+{
+ "video_id": "tsvYLxqT5CY",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 7.5,
+ "usage": {
+  "prompt_tokens": 12099,
+  "completion_tokens": 447,
+  "stage1_prompt_tokens": 6746,
+  "stage1_completion_tokens": 443
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "메타",
+   "target": "메타",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "잉여 현금 흐름이 쪼그라들면 앞으로 어떻게 어 계속 데이터 센터 질 수 있을까 하는 의문이 제기되지 않겠습니까? 예. 그런 의문이 제기되는 국면이다라고 볼 수 있겠습니다.",
+   "time": "07:01",
+   "located_time": "07:01",
+   "direction": "down",
+   "confidence": 0.5841,
+   "probs": {
+    "up": 0.0,
+    "down": 0.5841,
+    "neutral": 0.0616,
+    "none": 0.3543
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "메타",
+   "target": "메타",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "지금의 가격이 아직도 투자할 만하다. 적정한 가치를 가지고 있고 적정 레이블에 있다. 여러 비교 대상하고 함께 보셔도 양호한 어떤 흐름을 보이고 있다라는 것을 확인하실 수 있죠.",
+   "time": "08:44",
+   "located_time": "08:44",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "프리 캐시 플로우가 지난 분기 때 마이너스로 전환됐거든요. 그런데 어, 플러스로 전환됐습니다. 뭐 미미하지만 그리고 프리캐시 플로우가 어, 전분기랑 비교했을 때는 역시 감소하는 흐름이고요. 기본적으로 감소하는 프리 캐시 플로우에서 마이너스로까지 떨어졌다가 플러스로 올라간 흐름 이런 정도의 흐름이라고 생각하면 좋겠고 이게 장기적으로 추세적으로 강한 반등이다라고 얘기하기에는 좀 미흡한 그런 흐름이라고 생각을 해 볼 수 있겠습니다.",
+   "time": "12:06",
+   "located_time": "12:06",
+   "direction": "none",
+   "confidence": 0.9959,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0041,
+    "none": 0.9959
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "테슬라 같은 경우 다른 그런 기업들보다 상대적으로 고평가되어 있는게 아닌가라는 지적도 여기 확인할 수 있습니다.",
+   "time": "14:05",
+   "located_time": "14:05",
+   "direction": "none",
+   "confidence": 0.9769,
+   "probs": {
+    "up": 0.0,
+    "down": 0.023,
+    "neutral": 0.0001,
+    "none": 0.9769
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

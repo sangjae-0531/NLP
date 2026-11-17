@@ -1,0 +1,88 @@
+{
+ "video_id": "k4Lj4HIwMDo",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 5.5,
+ "usage": {
+  "completion_tokens": 275,
+  "prompt_tokens": 16543,
+  "total_tokens": 16818,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 25395,
+ "raw": "{\"calls\":[{\"quote\":\"그래서 저희가 이제 2030년 정도면이 운행 비용이 0.4불 마일당 0.4불 불 정도까지 떨어질 걸로 예상을 하고 있거든요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"사이버캡\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"저희가 얘기하기로는 1년이면은 차값을 뽑는다 이렇게 얘기하고 있어요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"사이버캡\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"저는 이래서 전 이런 생각의 전환이 가시화가 될 때 테슬라 주가가 많이 오를 거라고 생각하는 게 지금 이거는 엄청 싸게 만든다고 했잖아요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"테슬라\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그래서 저희가 이제 2030년 정도면이 운행 비용이 0.4불 마일당 0.4불 불 정도까지 떨어질 걸로 예상을 하고 있거든요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "사이버캡",
+   "target_type": "sector",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "26:35",
+   "time": "26:35",
+   "quote_match": "fuzzy",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "저희가 얘기하기로는 1년이면은 차값을 뽑는다 이렇게 얘기하고 있어요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "사이버캡",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "39:56",
+   "time": "39:56",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "저는 이래서 전 이런 생각의 전환이 가시화가 될 때 테슬라 주가가 많이 오를 거라고 생각하는 게 지금 이거는 엄청 싸게 만든다고 했잖아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "테슬라",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "40:28",
+   "time": "40:28",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

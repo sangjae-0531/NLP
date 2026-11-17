@@ -1,0 +1,124 @@
+{
+ "video_id": "kEEI9LxQxtc",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 8.2,
+ "usage": {
+  "prompt_tokens": 16222,
+  "completion_tokens": 463,
+  "stage1_prompt_tokens": 9156,
+  "stage1_completion_tokens": 458
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "GPU",
+   "target": "GPU",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "속도 조절 멈추지 말아야 뭐 GPU 더 많이 팔아먹는다 반도체 더 많이 팔아먹는다",
+   "time": "10:25",
+   "located_time": "10:25",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "반도체",
+   "target": "반도체",
+   "target_type": "sector",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "속도 조절 멈추지 말아야 뭐 GPU 더 많이 팔아먹는다 반도체 더 많이 팔아먹는다",
+   "time": "10:25",
+   "located_time": "10:25",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "AI 폼들",
+   "target": "AI 폼들",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "자금 사정이 괜찮은 기업들을 중심으로 어쩌면이 탑 3 뭐 AI 폼들이 재편될 수는 있어도 정말 속도 조절이 일어날 것인가에 대해서는 저도 의문을 갖고 있다",
+   "time": "10:41",
+   "located_time": "10:41",
+   "direction": "neutral",
+   "confidence": 0.982,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.982,
+    "none": 0.018
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "MS 구글 뭐 이런 데들",
+   "target": "MS, 구글",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "MS 구글 뭐 이런 데들은 돈 많잖아요 사실 지금 버는 돈도 많고 그런 기업들 입장에서는 죽일 수 있는 기회가 되는 거죠 그러면 생각해 보세요 그 경쟁에서 쟤네가 좀 위험하니까 우리도 좀 거기 동참해서 봐주자 이렇게 갈 가능성은 매우 낮다는 겁니다",
+   "time": "11:41",
+   "located_time": "00:11",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "AI 폼들",
+   "target": "AI 폼들",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "기업들 AI 폼들의 옥석가리기가 전개될 수는 있겠지만 AI 자체가 뭐 멈추거나 속도 조절이 있거나 하지는 않을 것이다라는 좀 그림을 먼저 그릴게요",
+   "time": "18:44",
+   "located_time": "18:47",
+   "direction": "none",
+   "confidence": 0.9975,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0025,
+    "none": 0.9975
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

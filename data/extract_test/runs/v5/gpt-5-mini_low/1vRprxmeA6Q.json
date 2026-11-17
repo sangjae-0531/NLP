@@ -1,0 +1,88 @@
+{
+ "video_id": "1vRprxmeA6Q",
+ "run": "gpt-5-mini_low",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07",
+  "reasoning_effort": "low"
+ },
+ "prompt_version": "v5",
+ "seconds": 16.9,
+ "usage": {
+  "completion_tokens": 1587,
+  "prompt_tokens": 15403,
+  "total_tokens": 16990,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1344,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 23650,
+ "raw": "{\"calls\":[{\"quote\":\"가장 심각하고 위협적으로 받아들여야 될게 결국 테슬라가 반도체를 만든다라는 거거든요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"반도체\",\"target_type\":\"sector\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그쪽은 제가 봤었을 때는 프라핏이 굉장히 좋을 것으로 예상이 돼요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"other\",\"target_type\":\"other\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"엔비디아가 좋아지고 있고 오픈 AI가 좋아지고 있거든.\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"엔비디아\",\"target_type\":\"stock\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "가장 심각하고 위협적으로 받아들여야 될게 결국 테슬라가 반도체를 만든다라는 거거든요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "반도체",
+   "target_type": "sector",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "26:07",
+   "time": "26:07",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "그쪽은 제가 봤었을 때는 프라핏이 굉장히 좋을 것으로 예상이 돼요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "other",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "08:42",
+   "time": "08:42",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "엔비디아가 좋아지고 있고 오픈 AI가 좋아지고 있거든.",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "엔비디아",
+   "target_type": "stock",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "11:16",
+   "time": "11:16",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

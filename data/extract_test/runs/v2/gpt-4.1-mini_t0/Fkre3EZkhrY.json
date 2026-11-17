@@ -1,0 +1,69 @@
+{
+ "video_id": "Fkre3EZkhrY",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 4.3,
+ "usage": {
+  "completion_tokens": 309,
+  "prompt_tokens": 10475,
+  "total_tokens": 10784,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"비트코인 가격\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"금감 내려가는데 비트코인 가격은 지금 올라가고 있거든요 8월부터 보통 원래 우리가 알고 있던 상식대로라면 비트코인도 가격이 좀 주춤해야 되는데 어쨌든 반등을 하고 있다\",\"time\":\"00:00\",\"confidence\":0.9},{\"target_raw\":\"나스닥과 SP\",\"target\":\"나스닥과 S&P500\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"특히 이렇게 국채 금리가 높아져 있는 상황에서 저는 나스닥과 SP를 좀 많이 주목을 했는데 충분히 퍼포먼스를 내주고 있는 기업들에게만 돈이 몰리고 있는 모습인 거죠\",\"time\":\"04:46\",\"confidence\":0.8},{\"target_raw\":\"비트코인 가격\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"시장 센티먼트가 생기고 실제로 그 이후에 비트코인 가격이 거의 30% 올랐습니다\",\"time\":\"10:19\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "비트코인 가격",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "금감 내려가는데 비트코인 가격은 지금 올라가고 있거든요 8월부터 보통 원래 우리가 알고 있던 상식대로라면 비트코인도 가격이 좀 주춤해야 되는데 어쨌든 반등을 하고 있다",
+   "time": "00:00",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "나스닥과 SP",
+   "target": "나스닥과 S&P500",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "특히 이렇게 국채 금리가 높아져 있는 상황에서 저는 나스닥과 SP를 좀 많이 주목을 했는데 충분히 퍼포먼스를 내주고 있는 기업들에게만 돈이 몰리고 있는 모습인 거죠",
+   "time": "04:46",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "비트코인 가격",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "시장 센티먼트가 생기고 실제로 그 이후에 비트코인 가격이 거의 30% 올랐습니다",
+   "time": "10:19",
+   "confidence": 0.9
+  }
+ ]
+}

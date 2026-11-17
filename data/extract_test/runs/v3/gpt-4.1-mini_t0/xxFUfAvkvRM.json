@@ -1,0 +1,145 @@
+{
+ "video_id": "xxFUfAvkvRM",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 10.4,
+ "usage": {
+  "prompt_tokens": 14834,
+  "completion_tokens": 643,
+  "stage1_prompt_tokens": 5771,
+  "stage1_completion_tokens": 637
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "코위브",
+   "target": "코위브",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "코위브가 어떤 식으로 주가가 어 움직이고 어떤 식으로 문제가 해결되는지가 핵심인데이 문제를 제대로 이해하기 위해서는 제가 좀 비유로 설명드리는게 좋을 것 같아요",
+   "time": "00:37",
+   "located_time": "00:37",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "코이브",
+   "target": "코위브",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "코이브라는 회사인데이 회사가 워낙 대출을 많이 일으키고 하다 보니까 금리도 높아지고 있는 과정에서 망할 수도 있겠다라는 이야기가 나오고 있는 것이 지금 현재의 어 상황입니다",
+   "time": "01:19",
+   "located_time": "01:19",
+   "direction": "none",
+   "confidence": 0.8805,
+   "probs": {
+    "up": 0.0,
+    "down": 0.1192,
+    "neutral": 0.0003,
+    "none": 0.8805
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "코이브",
+   "target": "코위브",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "코이브뿐만 아니라 코이브와 연결되 있는 많은 기업들이 다 얽히고 설혀 있기 때문에 하나 망하면 다 무너질 수 있다라는 위기 의식이 있기 때문에 한번 위기가 생성되면은 엄청나게 크게 확산될 수 있다",
+   "time": "03:41",
+   "located_time": "02:39",
+   "direction": "down",
+   "confidence": 0.9991,
+   "probs": {
+    "up": 0.0,
+    "down": 0.9991,
+    "neutral": 0.0,
+    "none": 0.0009
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "코입부",
+   "target": "코위브",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "해결하기 위한 방법은 코입부를 중심으로 해서 신용이 보강되어야 합니다 그냥 어 괜찮을 거야라고 해서 말로 때우고 넘어가기에는 이미 너무 많은 사람들이 의심하기 시작했어요 그래서 누군가가 어 신용 보강 어 내가 책임져 줄테니까 나 믿고 그냥 갑시다라는 이야기가 나와야 된다는 거고요",
+   "time": "04:54",
+   "located_time": "04:54",
+   "direction": "neutral",
+   "confidence": 0.8552,
+   "probs": {
+    "up": 0.0547,
+    "down": 0.0,
+    "neutral": 0.8552,
+    "none": 0.0901
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "AI 투자",
+   "target": "AI 투자",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "AI의 투자에 대한 어 모델과 인프라 쪽에 어 수요가 생기면서 회복될 수 있다라는 생각을 하는게 어떨까라는 생각이 어 듭니다",
+   "time": "05:37",
+   "located_time": "05:37",
+   "direction": "up",
+   "confidence": 0.9241,
+   "probs": {
+    "up": 0.9241,
+    "down": 0.0,
+    "neutral": 0.0759,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "AI 투자",
+   "target": "AI 투자",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "AI가 끝난 건 아니라고 저는 생각하고요 하지만 이것이 아무 문제가 없는 것도 아닙니다 그래서 흔들릴 수 있다라는 그런 가정을 하시고 채비를 하셔야 되는 거 같아요 이 문제가 끝나고 아예 다 망했다 거블이 2026년 10월 달에 터졌어라고 끝나지는 않는다는 그런 생각은 하시되 흔들릴 수 있다라는 점을 감안하셔 가지고 투자 판단하시면 좋을 것 같습니다",
+   "time": "10:27",
+   "located_time": "10:28",
+   "direction": "neutral",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 1.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "video_id": "k4Lj4HIwMDo",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 196.1,
+ "usage": {
+  "completion_tokens": 260,
+  "prompt_tokens": 25327,
+  "total_tokens": 25587,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1024,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"테슬라 주가가 많이 오를 거라고 생각하는 게\",\"target\":\"테슬라 주가\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"아 저는 무조건 사요. 왜냐면은 아니 한 올해 내가 그 이게 지금 3만 불에 샀는데 올해 3만 불이 나와. 배당 수익률이 100%인 거예요. 그러면 배당 수익률이 100%짜리 있는 주식이 어디 있어? 그러면 무조건 사야죠.\",\"time\":\"40:38\",\"confidence\":0.9},{\"target_raw\":\"2030년 정도면이 운행 비용이 0.4불 마일당 0.4불 정도까지 떨어질 걸로 예상하고 있거든요.\",\"target\":\"운행 비용\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"어, 저희가 얘기하기로는 1년이면은 차값을 뽑는다 이렇게 얘기하고 있어요.\",\"time\":\"40:10\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "테슬라 주가가 많이 오를 거라고 생각하는 게",
+   "target": "테슬라 주가",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "아 저는 무조건 사요. 왜냐면은 아니 한 올해 내가 그 이게 지금 3만 불에 샀는데 올해 3만 불이 나와. 배당 수익률이 100%인 거예요. 그러면 배당 수익률이 100%짜리 있는 주식이 어디 있어? 그러면 무조건 사야죠.",
+   "time": "40:38",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "2030년 정도면이 운행 비용이 0.4불 마일당 0.4불 정도까지 떨어질 걸로 예상하고 있거든요.",
+   "target": "운행 비용",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "어, 저희가 얘기하기로는 1년이면은 차값을 뽑는다 이렇게 얘기하고 있어요.",
+   "time": "40:10",
+   "confidence": 0.9
+  }
+ ]
+}

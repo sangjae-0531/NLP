@@ -1,0 +1,124 @@
+{
+ "video_id": "S67uM3ungJo",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 9.3,
+ "usage": {
+  "prompt_tokens": 16792,
+  "completion_tokens": 559,
+  "stage1_prompt_tokens": 9701,
+  "stage1_completion_tokens": 554
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "SK 하이닉스",
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "더 가지 않은 이상",
+   "quote": "SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요.",
+   "time": "05:44",
+   "located_time": "05:44",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "창신 메모리",
+   "target": "창신메모리",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "전 시간 문제라고 봐요. 그다음에 이따 궤도에 올라서면 저는 SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요.",
+   "time": "05:40",
+   "located_time": "05:37",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "디램 시장",
+   "target": "디램 시장",
+   "target_type": "sector",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "어느새 창신 메모리가 전체 디램 시장에서 어 불가 3년 전까지만 해도 시장 점유율을 0%였는데 어느새 2% 5% 어 올해 2분기 12% 뭐 이렇게 옵니다. 그만큼 우리나라의 시장 점유율이 디램 시장 점유율이 3전직스 앞에서 24년 1분기 75%네 20 24년 1분기 75% 25년 1분기 70% 26년 2분기 63% 제 팩트만 여러분께 보여 드립니다.",
+   "time": "15:08",
+   "located_time": "00:19",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "중국이 넘어설 수 있다라고 가정하고 대응책을 고민하는게 맞지 않을까?",
+   "target": "중국 반도체 기업",
+   "target_type": "sector",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "뭐 중국이 넘어설 수 없다라고 가정하기보다 넘어설 수 있다. 음라고 가정하고 대응책을 고민하는게 맞지 않을까?",
+   "time": "15:48",
+   "located_time": "15:46",
+   "direction": "up",
+   "confidence": 0.5851,
+   "probs": {
+    "up": 0.5851,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.4149
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "크립토 시장",
+   "target": "크립토 시장",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "그런 의미에서 우리가 또 빼놓지 않고 봐야 될 영역이 크립토 시장입니다. 근데 지금의 크립토 시장의 특히 미국 시장 중심으로 굉장히 급격한 변화가 있는데 SEC의 행방",
+   "time": "19:55",
+   "located_time": "19:53",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

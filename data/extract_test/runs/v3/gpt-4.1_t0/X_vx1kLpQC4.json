@@ -1,0 +1,145 @@
+{
+ "video_id": "X_vx1kLpQC4",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 8.6,
+ "usage": {
+  "prompt_tokens": 16325,
+  "completion_tokens": 566,
+  "stage1_prompt_tokens": 7724,
+  "stage1_completion_tokens": 560
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "원화 가치",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "원화 가치가 이례적으로 높은 것이다. 그니까 1,300원대가 그러면 앞으로는 어 환율이 예를 들면 뭐 1,500원 1,600원 1700원을 향해 구조적으로 갈 수 있다. 그만큼 달러가 더 많이 유통되면서 달러의 선호나 달러의 가치가 강해질 것이다.",
+   "time": "00:45",
+   "located_time": "00:45",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "11월까지",
+   "quote": "환율을 전망할 때 정점을 이제 550원에서 1300 초반대로 내려갈 것이다.이 11월까지를 겨냥해서 이렇게 의견을 드려왔었어요.",
+   "time": "07:44",
+   "located_time": "07:44",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "달러",
+   "target": "달러",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "저는 장기적으로 봐서는 달러가이 전 세계를 공략하고 달러 강세로 계속 이루어지는 것은 빛 못할 말씀 감사합니다.",
+   "time": "06:42",
+   "located_time": "06:42",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "달러 스테이블 코인",
+   "target": "달러 스테이블 코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "달러 스테이블 코인이 환율과의 관계를 좀 규명해 본다면 오히려 이것은 달러 스테이블코인이 아니었다면 달러의 더 강세화가 약이 될 수도 있었을 것을 상대적으로 약세화를 유도하는 장치로서 역할되는게 아닌가라고 보고 있어요.",
+   "time": "11:12",
+   "located_time": "11:12",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "비미국 국가의 통화",
+   "target": "비미국 국가 통화",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "비미국 국가의 통화 약세는 뭐 그냥 디폴트다.",
+   "time": "13:10",
+   "located_time": "13:08",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "달러",
+   "target": "달러",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "미국의 다른 우리나라를 비롯한 화폐들의 약세는 피지 못할 것이고 달러는 더 많이 퍼트려질게 될 것이고 그에 따라서 달러의 어떤 힘은 더 강해질 것이다.",
+   "time": "15:40",
+   "located_time": "15:37",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  }
+ ]
+}

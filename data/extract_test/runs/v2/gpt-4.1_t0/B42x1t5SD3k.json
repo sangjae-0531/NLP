@@ -1,0 +1,93 @@
+{
+ "video_id": "B42x1t5SD3k",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 6.5,
+ "usage": {
+  "completion_tokens": 695,
+  "prompt_tokens": 9418,
+  "total_tokens": 10113,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"비중축소의 기회는 지금이라고 봅니다.\",\"target\":\"반도체주\",\"target_type\":\"sector\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"저는 비중축소의 기회는 지금이라고 봅니다. 지금? 네. 지금 유동성은 상당히 위기라고 좀 보고 있거든요.\",\"time\":\"04:32\",\"confidence\":0.9},{\"target_raw\":\"지금은 이제 분할 매수하기 좋은 시점이라고 생각한 거고요.\",\"target\":\"반도체주\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"지금은 이제 분할 매수하기 좋은 시점이라고 생각한 거고요. 맞습니다. 결국 이제 펀더멘탈로 봤을 때는 지금 너무 좋은 상황인데 결국 매크로라는 중력이 결국 금리라고 하는 중력이 결국은 그 더 못 올라가게 지금 잡고 있는 상황이라고 생각합니다.\",\"time\":\"05:58\",\"confidence\":0.8},{\"target_raw\":\"내년 상반기 쯤에는 이제 이익 실현 뭐 생각하는 것도 괜찮을 것 같습니다.\",\"target\":\"반도체주\",\"target_type\":\"sector\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"half\",\"condition\":null,\"quote\":\"내년 상반기까지는 기회가 많다. 그래서 일단 뭐 지금 만약에 분할 매수해서 투자한다 그러면 내년 상반기 쯤에는 이제 이익 실현 뭐 생각하는 것도 괜찮을 것 같습니다.\",\"time\":\"06:17\",\"confidence\":0.7},{\"target_raw\":\"박스권에 갇칠 가능성은 또 여전히 높다라고 의견을 갖고 있는 거\",\"target\":\"반도체주\",\"target_type\":\"sector\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"박스권에 갇칠 가능성은 또 여전히 높다라고 의견을 갖고 있는 거. 왜냐면 두 분의 의견도 아닌 저는 주도주 자체가 바뀔 수 있기 때문에 주도주 자체가 바뀌는데 여전히 업화이 괜찮아요. 그러면 이게 급한 조정이라기보다는 박스권에 갇혀 있을 가능성이 높고\",\"time\":\"08:07\",\"confidence\":0.7},{\"target_raw\":\"27년이 되면 추가 금리 인상은 없고 어느 시점에 적절히 금리인하는게 좋을까를 판단하기 시작할 수 있다.\",\"target\":\"미국 기준금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"27년이 되면 추가 금리 인상은 없고 어느 시점에 적절히 금리인하는게 좋을까를 판단하기 시작할 수 있다. 이것은 굉장히 유동성 관점에서 어 또 달리 급격히 전환되는 시나리오입니다. 저는 이렇게 강하게 의견을 갖고 있고 주장 이거는 거의 주장에 가깝습니다.\",\"time\":\"16:01\",\"confidence\":0.6}]}",
+ "calls": [
+  {
+   "target_raw": "비중축소의 기회는 지금이라고 봅니다.",
+   "target": "반도체주",
+   "target_type": "sector",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "저는 비중축소의 기회는 지금이라고 봅니다. 지금? 네. 지금 유동성은 상당히 위기라고 좀 보고 있거든요.",
+   "time": "04:32",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "지금은 이제 분할 매수하기 좋은 시점이라고 생각한 거고요.",
+   "target": "반도체주",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "지금은 이제 분할 매수하기 좋은 시점이라고 생각한 거고요. 맞습니다. 결국 이제 펀더멘탈로 봤을 때는 지금 너무 좋은 상황인데 결국 매크로라는 중력이 결국 금리라고 하는 중력이 결국은 그 더 못 올라가게 지금 잡고 있는 상황이라고 생각합니다.",
+   "time": "05:58",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "내년 상반기 쯤에는 이제 이익 실현 뭐 생각하는 것도 괜찮을 것 같습니다.",
+   "target": "반도체주",
+   "target_type": "sector",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "half",
+   "condition": null,
+   "quote": "내년 상반기까지는 기회가 많다. 그래서 일단 뭐 지금 만약에 분할 매수해서 투자한다 그러면 내년 상반기 쯤에는 이제 이익 실현 뭐 생각하는 것도 괜찮을 것 같습니다.",
+   "time": "06:17",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "박스권에 갇칠 가능성은 또 여전히 높다라고 의견을 갖고 있는 거",
+   "target": "반도체주",
+   "target_type": "sector",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "박스권에 갇칠 가능성은 또 여전히 높다라고 의견을 갖고 있는 거. 왜냐면 두 분의 의견도 아닌 저는 주도주 자체가 바뀔 수 있기 때문에 주도주 자체가 바뀌는데 여전히 업화이 괜찮아요. 그러면 이게 급한 조정이라기보다는 박스권에 갇혀 있을 가능성이 높고",
+   "time": "08:07",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "27년이 되면 추가 금리 인상은 없고 어느 시점에 적절히 금리인하는게 좋을까를 판단하기 시작할 수 있다.",
+   "target": "미국 기준금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "27년이 되면 추가 금리 인상은 없고 어느 시점에 적절히 금리인하는게 좋을까를 판단하기 시작할 수 있다. 이것은 굉장히 유동성 관점에서 어 또 달리 급격히 전환되는 시나리오입니다. 저는 이렇게 강하게 의견을 갖고 있고 주장 이거는 거의 주장에 가깝습니다.",
+   "time": "16:01",
+   "confidence": 0.6
+  }
+ ]
+}

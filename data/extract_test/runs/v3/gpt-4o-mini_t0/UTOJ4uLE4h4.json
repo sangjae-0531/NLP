@@ -1,0 +1,103 @@
+{
+ "video_id": "UTOJ4uLE4h4",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 9.9,
+ "usage": {
+  "prompt_tokens": 15451,
+  "completion_tokens": 533,
+  "stage1_prompt_tokens": 9800,
+  "stage1_completion_tokens": 529
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "한국은행이 필요 없어진다",
+   "target": "한국은행",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "아, 제가 강하게 말씀드리면 한국은행이 필요 없어진다. 금리 결정을 하면 뭐 합니까? 우리나라는 달러를 쓰고 있는데 미국의 금리 결정에 따라서 우리나라가 좌지 유지되는 거.",
+   "time": "00:25",
+   "located_time": "00:25",
+   "direction": "none",
+   "confidence": 0.7309,
+   "probs": {
+    "up": 0.0,
+    "down": 0.2689,
+    "neutral": 0.0001,
+    "none": 0.7309
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "달러 스테이블 코인이 확산할 것은 거의 정해져 있는 것이다",
+   "target": "달러 스테이블 코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "결과적으로 달러 스테이블 코인이 아까도 그런 말씀 스테이블 코인이 확산할 것은 거의 정해져 있는 것이다. 아마 공감하실 겁니다.",
+   "time": "00:50",
+   "located_time": "00:47",
+   "direction": "none",
+   "confidence": 0.9625,
+   "probs": {
+    "up": 0.0373,
+    "down": 0.0,
+    "neutral": 0.0002,
+    "none": 0.9625
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "우리가 막아야 되는데 뭐 원화를 버릴 거 같으면 상관없어요. 근데 원화를 저희는 버릴 수 없잖아요. 그러면 원화를 우리가 어떻게 해서든 살리려고 하면 사실 그래서 이제 다양한 의견들이 나올 수 있지만 그중에서 이제 하나가 원화 스테이블 코인도 얘기가 나오는 것이죠",
+   "target": "원화 스테이블 코인",
+   "target_type": "crypto",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "그러면 이거를 어쨌든 우리는 막아야 되는데 뭐 원화를 버릴 거 같으면 상관없어요. 근데 원화를 저희는 버릴 수 없잖아요. 그러면 원화를 우리가 어떻게 해서든 살리려고 하면 사실 그래서 이제 다양한 의견들이 나올 수 있지만 그중에서 이제 하나가 원화 스테이블 코인도 얘기가 나오는 것이죠.",
+   "time": "04:24",
+   "located_time": "04:21",
+   "direction": "none",
+   "confidence": 0.9988,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0012,
+    "none": 0.9988
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "우리나라 기업들이 하나 둘씩 이제 미국으로 떠나게 되고 통화의 종류도 달러로 이제 점점점 늘어나게 되면 과연 우리나라가 설자리가 있을까?",
+   "target": "달러",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "우리나라 기업들이 하나 둘씩 이제 미국으로 떠나게 되고 통화의 종류도 달러로 이제 점점점 늘어나게 되면 과연 우리나라가 설자리가 있을까?",
+   "time": "19:36",
+   "located_time": "19:25",
+   "direction": "none",
+   "confidence": 0.983,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0085,
+    "neutral": 0.0085,
+    "none": 0.983
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

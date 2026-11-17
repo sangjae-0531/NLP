@@ -1,0 +1,88 @@
+{
+ "video_id": "UTOJ4uLE4h4",
+ "run": "gpt-5-mini_low",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07",
+  "reasoning_effort": "low"
+ },
+ "prompt_version": "v5",
+ "seconds": 13.9,
+ "usage": {
+  "completion_tokens": 1403,
+  "prompt_tokens": 7319,
+  "total_tokens": 8722,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1152,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1664,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 9949,
+ "raw": "{\"calls\":[{\"quote\":\"그에 따라서 이제 그 강달러를 계속 예측을 하는 거고 아마 더 강하게 밀어붙일 것이다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그럼 그거 보고 사람들이 뭐 하겠어요? 돈을 미국으로 보내겠죠.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 주식\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"9월 이후에 아마 제가 알기로 미국 AI 주식 특히 이제 반도체 섹터가 거의 한 2, 30% 상승했습니다네\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"반도체\",\"target_type\":\"sector\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그에 따라서 이제 그 강달러를 계속 예측을 하는 거고 아마 더 강하게 밀어붙일 것이다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "03:22",
+   "time": "03:22",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그럼 그거 보고 사람들이 뭐 하겠어요? 돈을 미국으로 보내겠죠.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 주식",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "17:41",
+   "time": "17:41",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "9월 이후에 아마 제가 알기로 미국 AI 주식 특히 이제 반도체 섹터가 거의 한 2, 30% 상승했습니다네",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "반도체",
+   "target_type": "sector",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "17:02",
+   "time": "17:02",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

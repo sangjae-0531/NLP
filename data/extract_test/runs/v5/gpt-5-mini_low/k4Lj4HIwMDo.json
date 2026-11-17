@@ -1,0 +1,70 @@
+{
+ "video_id": "k4Lj4HIwMDo",
+ "run": "gpt-5-mini_low",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07",
+  "reasoning_effort": "low"
+ },
+ "prompt_version": "v5",
+ "seconds": 15.2,
+ "usage": {
+  "completion_tokens": 1490,
+  "prompt_tokens": 16542,
+  "total_tokens": 18032,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1344,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 25395,
+ "raw": "{\"calls\":[{\"quote\":\"가시화가 될 때 테슬라 주가가 많이 오를 거라고 생각하는 게\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"테슬라\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그러면 무조건 사야죠.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"테슬라\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "가시화가 될 때 테슬라 주가가 많이 오를 거라고 생각하는 게",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "테슬라",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "40:34",
+   "time": "40:34",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그러면 무조건 사야죠.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "테슬라",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "41:04",
+   "time": "41:04",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

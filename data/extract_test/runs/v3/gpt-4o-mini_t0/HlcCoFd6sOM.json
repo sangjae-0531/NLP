@@ -1,0 +1,166 @@
+{
+ "video_id": "HlcCoFd6sOM",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 193.0,
+ "usage": {
+  "prompt_tokens": 25651,
+  "completion_tokens": 533,
+  "stage1_prompt_tokens": 14822,
+  "stage1_completion_tokens": 526
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "앞으로 업사이드가 남아 있다고 볼 수 있는데",
+   "target": "업사이드",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "앞으로 업사이드가 남아 있다고 볼 수 있는데",
+   "time": "04:14",
+   "located_time": "04:13",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "40%에서 50% 언저리 갈 때는 투자하면 안 됩니다.",
+   "target": "투자",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "40%에서 50% 언저리 갈 때",
+   "quote": "40%에서 50% 언저리 갈 때는 투자하면 안 됩니다.",
+   "time": "04:18",
+   "located_time": "04:16",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "그럼 왜 그러냐면은 그 남들이 다 쓰고 있다는데도 안 쓰는 사람들은 문제가 있는 거예요.",
+   "target": "투자",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "그럼 왜 그러냐면은 그 남들이 다 쓰고 있다는데도 안 쓰는 사람들은 문제가 있는 거예요.",
+   "time": "04:30",
+   "located_time": "04:27",
+   "direction": "none",
+   "confidence": 0.9985,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0015,
+    "none": 0.9985
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이제 HBM 가격이 다시 중요해진 이유가 있어요.",
+   "target": "HBM 가격",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "내년이 HBM 가격이 다시 중요해진 이유가 있어요.",
+   "time": "14:45",
+   "located_time": "14:43",
+   "direction": "none",
+   "confidence": 0.9935,
+   "probs": {
+    "up": 0.0041,
+    "down": 0.0,
+    "neutral": 0.0025,
+    "none": 0.9935
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이제 HBM에 따라서 내년에 그 어떤 성장 폭이 달라지기 때문에요.",
+   "target": "HBM",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이제 HBM에 따라서 내년에 그 어떤 성장 폭이 달라지기 때문에요.",
+   "time": "15:03",
+   "located_time": "15:03",
+   "direction": "up",
+   "confidence": 0.9519,
+   "probs": {
+    "up": 0.9519,
+    "down": 0.0,
+    "neutral": 0.0007,
+    "none": 0.0474
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "이제 계약에 따라서 내년에 증가 폭이 결정될 수 있다.",
+   "target": "계약",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "계약에 따라서 내년에 증가 폭이 결정될 수 있다.",
+   "time": "12:46",
+   "located_time": "12:46",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이제 삼성전자 실적 발표해서 확인해야 될 것 좀 정리하고 넘어갈까요?",
+   "target": "삼성전자",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "삼성전자 실적 발표해서 확인해야 될 것 좀 정리하고 넘어갈까요?",
+   "time": "28:21",
+   "located_time": "28:18",
+   "direction": "none",
+   "confidence": 0.9991,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0009,
+    "none": 0.9991
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

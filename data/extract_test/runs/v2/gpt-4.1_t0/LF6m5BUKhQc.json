@@ -1,0 +1,105 @@
+{
+ "video_id": "LF6m5BUKhQc",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 7.7,
+ "usage": {
+  "completion_tokens": 939,
+  "prompt_tokens": 9054,
+  "total_tokens": 9993,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"현금\",\"target\":\"현금\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"현금을 들고 있지 마라. 현금. 현금을 왜 들고 있냐? 이런 이야기라고 보시면 되겠습니다. 그 현금은 어 영어로 하면은 이제 커런씨 이렇게 되겠는데요. 커런씨인데 흘려 보내라. 흘려보내. 너한테 그냥 왜 이렇게 그 많은 분들이 이제 월급 받으면 그냥 다 나가요. 이런 얘기를 하는 것처럼 흘려 보내라는 거야. 내 통장에 놔두지 말고 흘려 보내라고. 그걸 이제 현금이라고 얘기하는데이 현금을 들고 있지 마라.\",\"time\":\"00:42\",\"confidence\":0.9},{\"target_raw\":\"현금성 자산\",\"target\":\"현금성 자산\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"현금성 자산은 오케이. 현금은 안 돼. 근데 현금성 자산은 오케이야. 두 번째는 뭐냐면은 대기 자금 오케이. 그러니까 내가 뭘 사려고 하고 있는데 아직 지금 살 때가 아니야. 혹은 지금 내가 뭔가를 돈을 줘야 돼. 그럴 때 대기자금으로 놔두고 있는 건 오케이. 근데 평소에 현금을 들고 있어. 이거는 네가 문제가 있다.\",\"time\":\"01:29\",\"confidence\":0.7},{\"target_raw\":\"코덱스 CD 금리 액티브 ETF\",\"target\":\"코덱스 CD 금리 액티브 ETF\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"CD를 가지고 CD를 가지고 ETF 만든 거에 대표적인 것이 코덱스 CD 금리 액티브 ETF입니다. 이렇게 조회 보시면 나와요. 그러니까 여기에다 투자하시거나 아니면은 KOF도 있어요. KOF 같은 경우에는 타이거 KR 금리 액티브 이런 ETF도 있습니다.\",\"time\":\"12:56\",\"confidence\":0.8},{\"target_raw\":\"타이거 KR 금리 액티브 ETF\",\"target\":\"타이거 KR 금리 액티브 ETF\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"KOF도 있어요. KOF 같은 경우에는 타이거 KR 금리 액티브 이런 ETF도 있습니다. 그렇죠? 그리고 나는 요것보다는 조금 더 어 금리가 하락할 때 이득을 볼 수 있는 그런 채권이었으면 좋겠다. 그러니까 현금성 자산이 아니고 채권 같은 거 타고 싶다. 그러면은 긴 채권 말고 단기 채권 같은 걸 사실 수가 있거든요.\",\"time\":\"13:12\",\"confidence\":0.7},{\"target_raw\":\"코덱스 단기 채권 플러스 ETF\",\"target\":\"코덱스 단기 채권 플러스 ETF\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"단기 채권 같은 건 예를 들자면은 코덱스 단기 채권 플러스 요런 ETF들이 있으니까 이런 ETF를 참고해 보시면 좋을 것 같습니다. 개인적으로 저도 현금에 이제 주식하다가 현금 남은게 있어 가지고 요것 좀 샀는데 요거 좀 샀는데 최근에 금리가 오르니까 얘도 조금 소질해야 되고 아주 미미하긴 하지만\",\"time\":\"13:41\",\"confidence\":0.7},{\"target_raw\":\"타이거 CD 금리 투자 KIS 합성 ETF\",\"target\":\"타이거 CD 금리 투자 KIS 합성 ETF\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"타이거에서 나온게 타이거 CD 금리 투자 KIS 합성이 있거든요. 이게 한 5만 원대 6만 원 미만이어서 비슷한 걸로 살 수 있어요.\",\"time\":\"15:44\",\"confidence\":0.7}]}",
+ "calls": [
+  {
+   "target_raw": "현금",
+   "target": "현금",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "현금을 들고 있지 마라. 현금. 현금을 왜 들고 있냐? 이런 이야기라고 보시면 되겠습니다. 그 현금은 어 영어로 하면은 이제 커런씨 이렇게 되겠는데요. 커런씨인데 흘려 보내라. 흘려보내. 너한테 그냥 왜 이렇게 그 많은 분들이 이제 월급 받으면 그냥 다 나가요. 이런 얘기를 하는 것처럼 흘려 보내라는 거야. 내 통장에 놔두지 말고 흘려 보내라고. 그걸 이제 현금이라고 얘기하는데이 현금을 들고 있지 마라.",
+   "time": "00:42",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "현금성 자산은 오케이. 현금은 안 돼. 근데 현금성 자산은 오케이야. 두 번째는 뭐냐면은 대기 자금 오케이. 그러니까 내가 뭘 사려고 하고 있는데 아직 지금 살 때가 아니야. 혹은 지금 내가 뭔가를 돈을 줘야 돼. 그럴 때 대기자금으로 놔두고 있는 건 오케이. 근데 평소에 현금을 들고 있어. 이거는 네가 문제가 있다.",
+   "time": "01:29",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "코덱스 CD 금리 액티브 ETF",
+   "target": "코덱스 CD 금리 액티브 ETF",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "CD를 가지고 CD를 가지고 ETF 만든 거에 대표적인 것이 코덱스 CD 금리 액티브 ETF입니다. 이렇게 조회 보시면 나와요. 그러니까 여기에다 투자하시거나 아니면은 KOF도 있어요. KOF 같은 경우에는 타이거 KR 금리 액티브 이런 ETF도 있습니다.",
+   "time": "12:56",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "타이거 KR 금리 액티브 ETF",
+   "target": "타이거 KR 금리 액티브 ETF",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "KOF도 있어요. KOF 같은 경우에는 타이거 KR 금리 액티브 이런 ETF도 있습니다. 그렇죠? 그리고 나는 요것보다는 조금 더 어 금리가 하락할 때 이득을 볼 수 있는 그런 채권이었으면 좋겠다. 그러니까 현금성 자산이 아니고 채권 같은 거 타고 싶다. 그러면은 긴 채권 말고 단기 채권 같은 걸 사실 수가 있거든요.",
+   "time": "13:12",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "코덱스 단기 채권 플러스 ETF",
+   "target": "코덱스 단기 채권 플러스 ETF",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "단기 채권 같은 건 예를 들자면은 코덱스 단기 채권 플러스 요런 ETF들이 있으니까 이런 ETF를 참고해 보시면 좋을 것 같습니다. 개인적으로 저도 현금에 이제 주식하다가 현금 남은게 있어 가지고 요것 좀 샀는데 요거 좀 샀는데 최근에 금리가 오르니까 얘도 조금 소질해야 되고 아주 미미하긴 하지만",
+   "time": "13:41",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "타이거 CD 금리 투자 KIS 합성 ETF",
+   "target": "타이거 CD 금리 투자 KIS 합성 ETF",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "타이거에서 나온게 타이거 CD 금리 투자 KIS 합성이 있거든요. 이게 한 5만 원대 6만 원 미만이어서 비슷한 걸로 살 수 있어요.",
+   "time": "15:44",
+   "confidence": 0.7
+  }
+ ]
+}

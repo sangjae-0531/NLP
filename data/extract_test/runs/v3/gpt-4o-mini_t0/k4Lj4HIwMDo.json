@@ -1,0 +1,271 @@
+{
+ "video_id": "k4Lj4HIwMDo",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 207.6,
+ "usage": {
+  "prompt_tokens": 42425,
+  "completion_tokens": 1448,
+  "stage1_prompt_tokens": 24699,
+  "stage1_completion_tokens": 1436
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "2030년경이면 우리가 연 2천만 대를 생산할 거야 뭐 이렇게 얘기했는데 사실은 지금 규모가 180만대 정도에 머물러 있으니까 사실 기존에 얘기했던 거하고 크게 차이가 갭이 있죠 맞아요",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "2030년경이면 우리가 연 2천만 대를 생산할 거야 뭐 이렇게 얘기했는데 사실은 지금 규모가 180만대 정도에 머물러 있으니까 사실 기존에 얘기했던 거하고 크게 차이가 갭이 있죠 맞아요",
+   "time": "03:06",
+   "located_time": "03:06",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "우리가 이런 저가형 소형 대중 시장에서 판갈람을 내는 거는 승산이 없는 거 같다 약간 이미 판단했던 걸로 보이고",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "우리가 이런 저가형 소형 대중 시장에서 판갈람을 내는 거는 승산이 없는 거 같다 약간 이미 판단했던 걸로 보이고",
+   "time": "04:10",
+   "located_time": "04:02",
+   "direction": "down",
+   "confidence": 0.9858,
+   "probs": {
+    "up": 0.0,
+    "down": 0.9858,
+    "neutral": 0.0002,
+    "none": 0.0141
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "이제 LRM 내지는 AI 이쪽에 많은 투자를 해야겠다 그래서 24년부터 그런 자원들을 프로젝트를 접으면서 어 다 AI 쪽으로 이제 올인하는 그런 모습들을 퍼졌습니다",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": null,
+   "quote": "이제 LRM 내지는 AI 이쪽에 많은 투자를 해야겠다 그래서 24년부터 그런 자원들을 프로젝트를 접으면서 어 다 AI 쪽으로 이제 올인하는 그런 모습들을 퍼졌습니다",
+   "time": "04:22",
+   "located_time": "04:17",
+   "direction": "none",
+   "confidence": 0.9985,
+   "probs": {
+    "up": 0.0015,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.9985
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이런 것들이 미래 모빌리티를 어떻게 재정해 하는가를 좀 보여 드리고 싶어요",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이런 것들이 미래 모빌리티를 어떻게 재정해 하는가를 좀 보여 드리고 싶어요",
+   "time": "08:09",
+   "located_time": "08:04",
+   "direction": "none",
+   "confidence": 0.9998,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0002,
+    "none": 0.9998
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이런 차량을 보면서 소비자들은 굉장히 구매 욕구를 느끼게 된다는 거죠 상징적으로 아 세상에서 가장 빠른 차를 내가 보유하고 있어라는 상징 자체가 아 그러면 테슬라라는 브랜드를 내가 타게 되면 어 시장 안에서도 아 내가 누군가의 주목을 받을 수 있고 너는 좋은 차를 타는구나라는 이미지를 팔 수 있다는 거죠",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이런 차량을 보면서 소비자들은 굉장히 구매 욕구를 느끼게 된다는 거죠 상징적으로 아 세상에서 가장 빠른 차를 내가 보유하고 있어라는 상징 자체가 아 그러면 테슬라라는 브랜드를 내가 타게 되면 어 시장 안에서도 아 내가 누군가의 주목을 받을 수 있고 너는 좋은 차를 타는구나라는 이미지를 팔 수 있다는 거죠",
+   "time": "11:02",
+   "located_time": "10:19",
+   "direction": "none",
+   "confidence": 0.9998,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0002,
+    "none": 0.9998
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이게 10월 15일로 날짜를 굳이 옮겨가면서까지 이 이벤트를 연기한 데는 뭐 이제 뭐 비가 와서 잘 안 보일 수도 있겠지만이 로드를 띄워 보겠다라는 그런 이야기가 돌고 있어요 그래서",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이게 10월 15일로 날짜를 굳이 옮겨가면서까지 이 이벤트를 연기한 데는 뭐 이제 뭐 비가 와서 잘 안 보일 수도 있겠지만이 로드를 띄워 보겠다라는 그런 이야기가 돌고 있어요 그래서",
+   "time": "09:02",
+   "located_time": "09:00",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이 차량이 정말 얼마나 판매될지도 좀 주목할 부분이 될 거 같고",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이 차량이 정말 얼마나 판매될지도 좀 주목할 부분이 될 거 같고",
+   "time": "13:41",
+   "located_time": "13:39",
+   "direction": "none",
+   "confidence": 0.9997,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0003,
+    "none": 0.9997
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이게 1년에서 1년 반 안에 양산을 시작하겠다 그랬거든요 같은 또 테슬라의 어떤 새로운 라인업 스포츠칼라인업을 우리가 접해볼 수 있는",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이게 1년에서 1년 반 안에 양산을 시작하겠다 그랬거든요 같은 또 테슬라의 어떤 새로운 라인업 스포츠칼라인업을 우리가 접해볼 수 있는",
+   "time": "14:01",
+   "located_time": "13:44",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이 차량도 이제 보급이 되기 시작하면 물류 혁신이 어떻게 보면 일어날 수 있는 거죠",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이 차량도 이제 보급이 되기 시작하면 물류 혁신이 어떻게 보면 일어날 수 있는 거죠",
+   "time": "15:55",
+   "located_time": "14:50",
+   "direction": "none",
+   "confidence": 0.9975,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0025,
+    "none": 0.9975
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이런 테슬라 세미를 굉장히 염두해 두고 있다 이렇게 좀 생각이 듭니다",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이런 테슬라 세미를 굉장히 염두해 두고 있다 이렇게 좀 생각이 듭니다",
+   "time": "18:51",
+   "located_time": "18:49",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이런 사이버캡의 대량 생산 그리고 보급에 굉장히 노력을 기울이고 있다 이렇게 생각이 듭니다",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이런 사이버캡의 대량 생산 그리고 보급에 굉장히 노력을 기울이고 있다 이렇게 생각이 듭니다",
+   "time": "31:20",
+   "located_time": "31:15",
+   "direction": "none",
+   "confidence": 0.9999,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0001,
+    "none": 0.9999
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이런 것들을 누가 제일 잘하나 이렇게 찾아보니 한국을 봤던 거죠",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이런 것들을 누가 제일 잘하나 이렇게 찾아보니 한국을 봤던 거죠",
+   "time": "52:33",
+   "located_time": "52:33",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

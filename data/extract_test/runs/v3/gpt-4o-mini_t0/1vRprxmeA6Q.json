@@ -1,0 +1,124 @@
+{
+ "video_id": "1vRprxmeA6Q",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 199.4,
+ "usage": {
+  "prompt_tokens": 30655,
+  "completion_tokens": 1004,
+  "stage1_prompt_tokens": 22469,
+  "stage1_completion_tokens": 999
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "만약에 뭐 진짜 전 세계가 뭐 전 세계가 그렇게는 좀 어려울 것 같고 뭐 미국만이라도 약간 모델을 개발하는 속도를 좀 누추기로 뭐 그런 식으로 모든 프론티어 랩들이 잠깐 스톱을 하게 된다라고 하면은 사실 엔트로픽 지금 IPO 앞두고 있는데 그러면 사실 재무 같은 거를 한 번에 끌어 올릴 수 있는",
+   "target": "엔트로픽",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "만약에 뭐 진짜 전 세계가 뭐 전 세계가 그렇게는 좀 어려울 것 같고 뭐 미국만이라도 약간 모델을 개발하는 속도를 좀 누추기로 뭐 그런 식으로 모든 프론티어 랩들이 잠깐 스톱을 하게 된다라고 하면은 사실 엔트로픽 지금 IPO 앞두고 있는데 그러면 사실 재무 같은 거를 한 번에 끌어 올릴 수 있는",
+   "time": "02:43",
+   "located_time": "02:43",
+   "direction": "none",
+   "confidence": 0.9991,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0009,
+    "none": 0.9991
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "이게 지금 원래는 이제 스크립션 플랜이고 API는 그런 거 없이 쓴 만큼 이제 낸다 이제 그런 거죠. 근데 거의 대부분 이제 엔터프라이즈, 회사를 위한 플랜들은 다 이제 API 플랜으로 가고 있고 그쪽은 제가 봤었을 때는 프라핏이 굉장히 좋을 것으로 예상이 돼요.",
+   "target": "API 플랜",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "null",
+   "quote": "이게 지금 원래는 이제 스크립션 플랜이고 API는 그런 거 없이 쓴 만큼 이제 낸다 이제 그런 거죠. 근데 거의 대부분 이제 엔터프라이즈, 회사를 위한 플랜들은 다 이제 API 플랜으로 가고 있고 그쪽은 제가 봤었을 때는 프라핏이 굉장히 좋을 것으로 예상이 돼요.",
+   "time": "08:45",
+   "located_time": "08:45",
+   "direction": "up",
+   "confidence": 0.9988,
+   "probs": {
+    "up": 0.9988,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0012
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "결국엔 200불 플랜이 실리콘 밸리에 있는 그런 미디어에서 추적을 해 봤을 때 이게 한 달에 크레딧에서 얼마나 얻게 되냐로 이제 계산을 돈으로 환산을 해 봤을 때 거의 한 24시간 진짜 그 크레딧에서 한 번도 까먹지 않고 다 돌린다라고 했었을 때 그러면은 한 7,000에서 6,000불까지의 갑어치 API로 사용을 했었을 때 기준으로 보면 그 정도 된다는 거예요.",
+   "target": "API",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "null",
+   "quote": "결국엔 200불 플랜이 실리콘 밸리에 있는 그런 미디어에서 추적을 해 봤을 때 이게 한 달에 크레딧에서 얼마나 얻게 되냐로 이제 계산을 돈으로 환산을 해 봤을 때 거의 한 24시간 진짜 그 크레딧에서 한 번도 까먹지 않고 다 돌린다라고 했었을 때 그러면은 한 7,000에서 6,000불까지의 갑어치 API로 사용을 했었을 때 기준으로 보면 그 정도 된다는 거예요.",
+   "time": "07:12",
+   "located_time": "07:20",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "결국엔 호리젠탈이 이길 것 같다라고 얘기를 했었는데 그 생각이 최근에 굉장히 크게 바뀌었어요. 그 이유가 AI 때문이라는 생각이 들어요.",
+   "target": "AI",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "null",
+   "quote": "결국엔 호리젠탈이 이길 것 같다라고 얘기를 했었는데 그 생각이 최근에 굉장히 크게 바뀌었어요. 그 이유가 AI 때문이라는 생각이 들어요.",
+   "time": "21:44",
+   "located_time": "21:44",
+   "direction": "none",
+   "confidence": 0.9949,
+   "probs": {
+    "up": 0.0032,
+    "down": 0.0,
+    "neutral": 0.0019,
+    "none": 0.9949
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "결국엔 스페이스 X랑 만약에 테슬라가 진짜 합병하게 된다라고 한다면은 그때부터는 사실 뭐 회사 이름은 뭘로 갈지 모르겠지만 그때 이제 주가가 높은 놈 이름을 따라갈 가능성이",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "null",
+   "quote": "결국엔 스페이스 X랑 만약에 테슬라가 진짜 합병하게 된다라고 한다면은 그때부터는 사실 뭐 회사 이름은 뭘로 갈지 모르겠지만 그때 이제 주가가 높은 놈 이름을 따라갈 가능성이",
+   "time": "34:06",
+   "located_time": "34:05",
+   "direction": "none",
+   "confidence": 0.9985,
+   "probs": {
+    "up": 0.0015,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.9985
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

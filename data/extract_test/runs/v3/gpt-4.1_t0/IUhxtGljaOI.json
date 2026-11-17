@@ -1,0 +1,229 @@
+{
+ "video_id": "IUhxtGljaOI",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 12.6,
+ "usage": {
+  "prompt_tokens": 21409,
+  "completion_tokens": 905,
+  "stage1_prompt_tokens": 8170,
+  "stage1_completion_tokens": 895
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "기준 금리",
+   "target": "한국 기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "물가 등 지표에 따라",
+   "quote": "추가 금리 인상이 끝난 것이 아니라 금리 인상을 예고한 금리 동결, 매파적 금리 동결이었다라고 저는 표현해 보고 싶습니다.",
+   "time": "00:55",
+   "located_time": "00:49",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "한국 기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "물가가 3.3, 3.4로 올라간다면",
+   "quote": "3.2%를 초과하면서이 3.3, 3.4로 올라간다면 추가 금리 인상을 단행할 필요가 조금 더 있을지 모르지만 아 그렇지 않은 것이다.",
+   "time": "06:28",
+   "located_time": "06:25",
+   "direction": "neutral",
+   "confidence": 0.954,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.954,
+    "none": 0.046
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "한국 기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "물가 상황 등 고려",
+   "quote": "여전히 금리 인상은 남아 있지만 연이어 금리 인상할 필요까지는 없다고 판단한 것이라고 해석해 보면 좋겠습니다.",
+   "time": "07:02",
+   "located_time": "06:59",
+   "direction": "neutral",
+   "confidence": 0.9363,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.9363,
+    "none": 0.0637
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "원달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "연말까지",
+   "quote": "1300원 초반대를 향해 간다라고 의견을 연말까지 그렇게 드렸었습니다.",
+   "time": "11:52",
+   "located_time": "11:52",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "SP 어, 또 나스닥",
+   "target": "S&P500, 나스닥",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "8~10월 동안",
+   "quote": "미국장은 어, SP 어, 또 나스닥 강한 상승세를 만들 거라는 의견을 들렸었던 것도 여기에 있습니다.",
+   "time": "14:18",
+   "located_time": "14:18",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "서울 아파트 가격",
+   "target": "서울 아파트 가격",
+   "target_type": "real_estate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "서울 아파트 가격은 강한 상승세를 여전히 유지하고 있고 그래서 지방 아파트 가격은 회복세로 전환이 안 되고 있는데 평균 아파트 가격은 상승세를 보이고 있는 거죠.",
+   "time": "15:25",
+   "located_time": "15:25",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "35억 이상 아파트",
+   "target": "35억 이상 아파트 가격",
+   "target_type": "real_estate",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "2026~2027년",
+   "quote": "35억 이상 아파트는 35억을 향해서 내려오고 35억 미만의 아파트는 35억을 향해서 올라가는",
+   "time": "16:30",
+   "located_time": "16:30",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "한국 기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "11월 금통위",
+   "quote": "11월의 금리 인상 가능성은 현재로서는 높다라고 할 수 있겠는데 역시 11월 초에 발표될 물가 상승률이나 그다음에 여러 지표들도 볼 수 있겠고",
+   "time": "18:35",
+   "located_time": "18:33",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "한국 기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "10월에 금리 인상까지 연의 단행한다면",
+   "quote": "10월에 금리 인상까지 연의 단행한다면 그 모든 그 뭐라고 해야 되나 증시 하락이나 뭐 이런 것들에 대한 표적이 또 한국은행으로 넘어갈 수 있겠다.",
+   "time": "18:50",
+   "located_time": "18:50",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "미국의 금리",
+   "target": "미국 기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "12월 FOMC",
+   "quote": "12월에 금리 인상 가능성이 높죠. 그래서 이때 11월 12월에 한국은행과 미국의 금리 인상 가능성이 현재로서는 상당히 높게 남아 있다라는 의견까지 종합적으로 드리도록 하겠습니다.",
+   "time": "19:25",
+   "located_time": "19:22",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  }
+ ]
+}

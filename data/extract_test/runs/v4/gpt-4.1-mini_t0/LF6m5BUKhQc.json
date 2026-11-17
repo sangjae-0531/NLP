@@ -1,0 +1,85 @@
+{
+ "video_id": "LF6m5BUKhQc",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v4",
+ "seconds": 4.7,
+ "usage": {
+  "completion_tokens": 355,
+  "prompt_tokens": 6369,
+  "total_tokens": 6724,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 8261,
+ "raw": "{\"calls\":[{\"quote\":\"HS 아카데미에서는 10% 이상의 현금을 가져갑니다. 아 근데 요거를 저희는 최근에 이제 10월 전략하면서도 20% 정도까지 높혔는데 기회를 보면서 좀 현금 비중을 낮춰 가지고 뭔가를 살려고 합니다\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"other\",\"target\":\"현금 비중\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"현금의 가치는 100% 떨어진다라는 거는 100%예요. 100%. 근데 한번 생각해 보세요. 현금의 가치는 100% 떨어져.데 주가는 어때? 오르기도 하고 떨어지기도 하죠. 그러면 이걸 들고 있는게 맞아?\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"other\",\"target\":\"현금 가치\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"HS 아카데미에서는 10% 이상의 현금을 가져갑니다. 아 근데 요거를 저희는 최근에 이제 10월 전략하면서도 20% 정도까지 높혔는데 기회를 보면서 좀 현금 비중을 낮춰 가지고 뭔가를 살려고 합니다라고 했다가 상황이 안 좋은 거 같아서 그냥 20%는 가져 갈게요.\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"other\",\"target\":\"현금 비중\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "HS 아카데미에서는 10% 이상의 현금을 가져갑니다. 아 근데 요거를 저희는 최근에 이제 10월 전략하면서도 20% 정도까지 높혔는데 기회를 보면서 좀 현금 비중을 낮춰 가지고 뭔가를 살려고 합니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "other",
+   "target": "현금 비중",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "04:25",
+   "time": "04:25",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "현금의 가치는 100% 떨어진다라는 거는 100%예요. 100%. 근데 한번 생각해 보세요. 현금의 가치는 100% 떨어져.데 주가는 어때? 오르기도 하고 떨어지기도 하죠. 그러면 이걸 들고 있는게 맞아?",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "other",
+   "target": "현금 가치",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "02:21",
+   "time": "02:21",
+   "quote_match": "fuzzy",
+   "is_call": false,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "HS 아카데미에서는 10% 이상의 현금을 가져갑니다. 아 근데 요거를 저희는 최근에 이제 10월 전략하면서도 20% 정도까지 높혔는데 기회를 보면서 좀 현금 비중을 낮춰 가지고 뭔가를 살려고 합니다라고 했다가 상황이 안 좋은 거 같아서 그냥 20%는 가져 갈게요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "other",
+   "target": "현금 비중",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "04:25",
+   "time": "04:25",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

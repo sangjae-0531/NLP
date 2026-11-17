@@ -1,0 +1,93 @@
+{
+ "video_id": "UTOJ4uLE4h4",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 8.8,
+ "usage": {
+  "completion_tokens": 442,
+  "prompt_tokens": 10428,
+  "total_tokens": 10870,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 10368,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"달러 스테이블 코인이 확산할 것은 거의 정해져 있는 것이다\",\"target\":\"달러 스테이블 코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"달러 스테이블 코인이 확산할 것은 거의 정해져 있는 것이다\",\"time\":\"00:54\",\"confidence\":0.9},{\"target_raw\":\"한국은행이 필요 없어질 수도 있다\",\"target\":\"한국은행\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"강하게 말씀드리면 한국은행이 필요 없어질 수도 있다\",\"time\":\"13:16\",\"confidence\":0.9},{\"target_raw\":\"우리나라는 달러를 쓰고 있는데 미국의 금리 결정에 따라서 우리나라가 좌지 유지되는 거\",\"target\":\"한국\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"우리나라는 달러를 쓰고 있는데 미국의 금리 결정에 따라서 우리나라가 좌지 유지되는 거\",\"time\":\"00:30\",\"confidence\":0.9},{\"target_raw\":\"스테이블 코인 확산에 있어서 제일 먼저 대응해야 되는 거는 세수 감소\",\"target\":\"세수\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"스테이블 코인 확산에 있어서 제일 먼저 대응해야 되는 거는 세수 감소\",\"time\":\"11:07\",\"confidence\":0.9},{\"target_raw\":\"한국의 세수를 내야 되는 기업들이 굳이 한국에서 내지 않고 미국으로 다 이전하게 되는 거죠\",\"target\":\"한국\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"한국의 세수를 내야 되는 기업들이 굳이 한국에서 내지 않고 미국으로 다 이전하게 되는 거죠\",\"time\":\"19:15\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "달러 스테이블 코인이 확산할 것은 거의 정해져 있는 것이다",
+   "target": "달러 스테이블 코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "달러 스테이블 코인이 확산할 것은 거의 정해져 있는 것이다",
+   "time": "00:54",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "한국은행이 필요 없어질 수도 있다",
+   "target": "한국은행",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "강하게 말씀드리면 한국은행이 필요 없어질 수도 있다",
+   "time": "13:16",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "우리나라는 달러를 쓰고 있는데 미국의 금리 결정에 따라서 우리나라가 좌지 유지되는 거",
+   "target": "한국",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "우리나라는 달러를 쓰고 있는데 미국의 금리 결정에 따라서 우리나라가 좌지 유지되는 거",
+   "time": "00:30",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "스테이블 코인 확산에 있어서 제일 먼저 대응해야 되는 거는 세수 감소",
+   "target": "세수",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "스테이블 코인 확산에 있어서 제일 먼저 대응해야 되는 거는 세수 감소",
+   "time": "11:07",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "한국의 세수를 내야 되는 기업들이 굳이 한국에서 내지 않고 미국으로 다 이전하게 되는 거죠",
+   "target": "한국",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "한국의 세수를 내야 되는 기업들이 굳이 한국에서 내지 않고 미국으로 다 이전하게 되는 거죠",
+   "time": "19:15",
+   "confidence": 0.9
+  }
+ ]
+}

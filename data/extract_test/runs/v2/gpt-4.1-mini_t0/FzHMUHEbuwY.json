@@ -1,0 +1,177 @@
+{
+ "video_id": "FzHMUHEbuwY",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 17.8,
+ "usage": {
+  "completion_tokens": 1640,
+  "prompt_tokens": 34024,
+  "total_tokens": 35664,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 33792,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"국채 금리 10년물\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"half\",\"condition\":null,\"quote\":\"국채 금리가 정점을 짓고 떨어질 소진에 있다라고 저는 보고 있고요 다만 떨어진다 하더라도 5%대 국채금리 10년물 기준으로 평범한 국채 금리라고 받아들이기 시작한다\",\"time\":\"00:27\",\"confidence\":0.9},{\"target_raw\":\"나스닥\",\"target\":\"나스닥\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"근데 왜 나스닥은 연일 최고치를 찍습니까 하는 질문을 많이들 하고 계세요 혹시이 부분에 대한 견해가 있으신지 먼저 이번에는 네 지금 나스닥 같은 경우에는 어쨌거나 빅테크들이 지금 당장 이익이 꺾이는 것도 아니고 성장률도 좋고 이익도 잘 나오고 그런 상황입니다\",\"time\":\"11:03\",\"confidence\":0.9},{\"target_raw\":\"빅테크 주식\",\"target\":\"빅테크 주식\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"오히려이 고금리가 지속되면 지속될수록 작은 기업들이 충격을 받으면서 빅테크의 시장 점유율은 더 올라갈 거 같아요 네\",\"time\":\"11:34\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"half\",\"condition\":\"중동 전쟁이 완화되고 지정학적 긴장감이 다소 완화될 경우\",\"quote\":\"국채 금리가 정점을 짓고 떨어질 소진이 있다라고 저는 보고 있고요 다만 떨어진다 하더라도 5%대 국채 금리 10년물 기준으로 그것을 평범한 기준 금리 국채 금리라고 받아들이기 시작한다\",\"time\":\"39:07\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"국제 유가가 75불까지 내려가면 금리 인상 전망 후퇴 가능\",\"quote\":\"만약에 국제 휴가가 오늘 뭐 90몇 불인데 또 뭐 종전하고 뭐 일주일 안에 뭐 어쩌고 저쩌고 요즘도 얘기를 하잖아요 그래서 갑자기 뭐 한 75불까지만 내려가도 미국의 기준 금리 인상에 대한 전망은 상당 부분 후퇴할 테고 미국의 금리도 엄청 낮아지진 않아도 아 한 숨 돌렸다 이러면서 뭐 앞에 다시 4자를 볼 수 있고 이런 정도의 흐름은 저도 가능할 거라고 생각하거든요\",\"time\":\"29:48\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"국제 유가가 급락할 경우\",\"quote\":\"갑자기 유가가 폭락할 수도 있어요 그러면 갑자기 물가에 대해서는 지금까지의 전망을 완전히 뒤집는 일도 생길 수 있다\",\"time\":\"33:01\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"중동 전쟁이 완화되지 않더라도 긴장감 유지 시\",\"quote\":\"중동 전쟁이 완화되지 않더라도 긴장감이 계속 유지되더라도 그 이상의 긴장감을 갖게 되기보다는 다소 어 기대감을 갖는 종전 휴전 뭐 이런 종류에 그렇게 저는 가정을 해요 그렇기 때문에 국채 금리가 정점을 짓고 떨어질 소진이 있다라고 저는 보고 있고요\",\"time\":\"38:48\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"2026년은 그 두 가지가 방향이 다릅니다 그러니까 그 방향이 다르기 때문에 높은 국채 금리가 놓여진 겁니다 지금 재정지배 현상으로서 저는 보고 있습니다\",\"time\":\"52:22\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"통화긴축은 맞아요 통화정책만 보면 긴축적으로 스탠스가 바뀐 건 맞지만 재정정책 관점에서는 전혀 긴축에는 안 중에도 없다 그니까 오로지 경기 부양적 또 AI 패권 경제이 움직임이 있고 굉장히 재밌게도 부채 의존도가 줄지라도 우리나라도 내년에 부채 의존도가 줍니다 재정 권전성이 강화됩니다\",\"time\":\"52:53\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"이 AI가 정말로 안착되고 피지컬 AI로까지 정말 확산이 많이 되면 그다음에 물가는 다시 쓰여지겠죠 근데 우리가 지금 살고 있는 지금은 저금리의 시대는 좀 많이 가고 있는게 아닌가라는 생각을 저는 합니다\",\"time\":\"48:28\",\"confidence\":0.8},{\"target_raw\":\"원/달러 환율\",\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"환율이 1300원대에 안정화될 경우\",\"quote\":\"환율이 1,550원을 찍고 1,300원을 향해 내려온다 1100원대를 향해 내려오지 않는다 강달러 뉴노멀이지만 환율이 정점을 찍고 안정화될 수 있다 그리고 1,300원만 찍어도 그게 안정이라고 표현한다\",\"time\":\"36:43\",\"confidence\":0.7},{\"target_raw\":\"빅테크 주식\",\"target\":\"빅테크 주식\",\"target_type\":\"sector\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"밸류에이션 부담 있음\",\"quote\":\"나스닥 최고치잖아요 되게 부럽단 말이에요 어제는 저렇게 우량한 기업이 많아서 최고치도 되고 좋겠다 우리는 막 7천을 가네만해 막 안착 한해만에 하고 있는데 근데 미국에서도 신고가보다 신적가가 훨씬 많아요 그래서 모두 가고 있는 상황은 아니고 우리가 되게 상투적인 표현으로 옥석가리기라고 하잖아요 그게 되면서 미국도 최고치를 기록하고 있다라는 판단을 하고 있습니다\",\"time\":\"16:10\",\"confidence\":0.8}]}",
+ "calls": [
+  {
+   "target_raw": "국채 금리 10년물",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "half",
+   "condition": null,
+   "quote": "국채 금리가 정점을 짓고 떨어질 소진에 있다라고 저는 보고 있고요 다만 떨어진다 하더라도 5%대 국채금리 10년물 기준으로 평범한 국채 금리라고 받아들이기 시작한다",
+   "time": "00:27",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "나스닥",
+   "target": "나스닥",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "근데 왜 나스닥은 연일 최고치를 찍습니까 하는 질문을 많이들 하고 계세요 혹시이 부분에 대한 견해가 있으신지 먼저 이번에는 네 지금 나스닥 같은 경우에는 어쨌거나 빅테크들이 지금 당장 이익이 꺾이는 것도 아니고 성장률도 좋고 이익도 잘 나오고 그런 상황입니다",
+   "time": "11:03",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "빅테크 주식",
+   "target": "빅테크 주식",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "오히려이 고금리가 지속되면 지속될수록 작은 기업들이 충격을 받으면서 빅테크의 시장 점유율은 더 올라갈 거 같아요 네",
+   "time": "11:34",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "half",
+   "condition": "중동 전쟁이 완화되고 지정학적 긴장감이 다소 완화될 경우",
+   "quote": "국채 금리가 정점을 짓고 떨어질 소진이 있다라고 저는 보고 있고요 다만 떨어진다 하더라도 5%대 국채 금리 10년물 기준으로 그것을 평범한 기준 금리 국채 금리라고 받아들이기 시작한다",
+   "time": "39:07",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "국제 유가가 75불까지 내려가면 금리 인상 전망 후퇴 가능",
+   "quote": "만약에 국제 휴가가 오늘 뭐 90몇 불인데 또 뭐 종전하고 뭐 일주일 안에 뭐 어쩌고 저쩌고 요즘도 얘기를 하잖아요 그래서 갑자기 뭐 한 75불까지만 내려가도 미국의 기준 금리 인상에 대한 전망은 상당 부분 후퇴할 테고 미국의 금리도 엄청 낮아지진 않아도 아 한 숨 돌렸다 이러면서 뭐 앞에 다시 4자를 볼 수 있고 이런 정도의 흐름은 저도 가능할 거라고 생각하거든요",
+   "time": "29:48",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "국제 유가가 급락할 경우",
+   "quote": "갑자기 유가가 폭락할 수도 있어요 그러면 갑자기 물가에 대해서는 지금까지의 전망을 완전히 뒤집는 일도 생길 수 있다",
+   "time": "33:01",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "중동 전쟁이 완화되지 않더라도 긴장감 유지 시",
+   "quote": "중동 전쟁이 완화되지 않더라도 긴장감이 계속 유지되더라도 그 이상의 긴장감을 갖게 되기보다는 다소 어 기대감을 갖는 종전 휴전 뭐 이런 종류에 그렇게 저는 가정을 해요 그렇기 때문에 국채 금리가 정점을 짓고 떨어질 소진이 있다라고 저는 보고 있고요",
+   "time": "38:48",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "2026년은 그 두 가지가 방향이 다릅니다 그러니까 그 방향이 다르기 때문에 높은 국채 금리가 놓여진 겁니다 지금 재정지배 현상으로서 저는 보고 있습니다",
+   "time": "52:22",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "통화긴축은 맞아요 통화정책만 보면 긴축적으로 스탠스가 바뀐 건 맞지만 재정정책 관점에서는 전혀 긴축에는 안 중에도 없다 그니까 오로지 경기 부양적 또 AI 패권 경제이 움직임이 있고 굉장히 재밌게도 부채 의존도가 줄지라도 우리나라도 내년에 부채 의존도가 줍니다 재정 권전성이 강화됩니다",
+   "time": "52:53",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이 AI가 정말로 안착되고 피지컬 AI로까지 정말 확산이 많이 되면 그다음에 물가는 다시 쓰여지겠죠 근데 우리가 지금 살고 있는 지금은 저금리의 시대는 좀 많이 가고 있는게 아닌가라는 생각을 저는 합니다",
+   "time": "48:28",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "원/달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "환율이 1300원대에 안정화될 경우",
+   "quote": "환율이 1,550원을 찍고 1,300원을 향해 내려온다 1100원대를 향해 내려오지 않는다 강달러 뉴노멀이지만 환율이 정점을 찍고 안정화될 수 있다 그리고 1,300원만 찍어도 그게 안정이라고 표현한다",
+   "time": "36:43",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "빅테크 주식",
+   "target": "빅테크 주식",
+   "target_type": "sector",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "밸류에이션 부담 있음",
+   "quote": "나스닥 최고치잖아요 되게 부럽단 말이에요 어제는 저렇게 우량한 기업이 많아서 최고치도 되고 좋겠다 우리는 막 7천을 가네만해 막 안착 한해만에 하고 있는데 근데 미국에서도 신고가보다 신적가가 훨씬 많아요 그래서 모두 가고 있는 상황은 아니고 우리가 되게 상투적인 표현으로 옥석가리기라고 하잖아요 그게 되면서 미국도 최고치를 기록하고 있다라는 판단을 하고 있습니다",
+   "time": "16:10",
+   "confidence": 0.8
+  }
+ ]
+}

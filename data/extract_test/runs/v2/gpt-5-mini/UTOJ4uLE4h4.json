@@ -1,0 +1,44 @@
+{
+ "video_id": "UTOJ4uLE4h4",
+ "run": "gpt-5-mini",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "prompt_version": "v2",
+ "seconds": 197.3,
+ "usage": {
+  "completion_tokens": 2021,
+  "prompt_tokens": 10427,
+  "total_tokens": 12448,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1920,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 10368,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"그 강달러\",\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\">> 그에 따라서 이제 그 강달러를 계속 예측을 하는 거고 아마 더 강하게 밀어붙일 것이다.\",\"time\":\"03:22\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "그 강달러",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": ">> 그에 따라서 이제 그 강달러를 계속 예측을 하는 거고 아마 더 강하게 밀어붙일 것이다.",
+   "time": "03:22",
+   "confidence": 0.9
+  }
+ ]
+}

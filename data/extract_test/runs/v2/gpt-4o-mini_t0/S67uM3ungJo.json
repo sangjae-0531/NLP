@@ -1,0 +1,69 @@
+{
+ "video_id": "S67uM3ungJo",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 6.3,
+ "usage": {
+  "completion_tokens": 302,
+  "prompt_tokens": 10329,
+  "total_tokens": 10631,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1024,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"SK 하이닉스\",\"target\":\"SK 하이닉스\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요\",\"quote\":\"저는 SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요\",\"time\":\"05:44\",\"confidence\":0.9},{\"target_raw\":\"창신 메모리\",\"target\":\"창신 메모리\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"시간 문제라고 봐요\",\"quote\":\"전 시간 문제라고 봐요\",\"time\":\"05:40\",\"confidence\":0.9},{\"target_raw\":\"중국\",\"target\":\"중국\",\"target_type\":\"other\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"망한다라고 보는 거는 잘못되서 제가 설득시키기 위해서 뉴 차이나와 올드 차이나로 중국 경제를 말을 하죠\",\"quote\":\"중국은 망한다라고 보는 거는 잘못되서 제가 설득시키기 위해서 뉴 차이나와 올드 차이나로 중국 경제를 말을 하죠\",\"time\":\"06:35\",\"confidence\":0.5}]}",
+ "calls": [
+  {
+   "target_raw": "SK 하이닉스",
+   "target": "SK 하이닉스",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요",
+   "quote": "저는 SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요",
+   "time": "05:44",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "창신 메모리",
+   "target": "창신 메모리",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "시간 문제라고 봐요",
+   "quote": "전 시간 문제라고 봐요",
+   "time": "05:40",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "중국",
+   "target": "중국",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "망한다라고 보는 거는 잘못되서 제가 설득시키기 위해서 뉴 차이나와 올드 차이나로 중국 경제를 말을 하죠",
+   "quote": "중국은 망한다라고 보는 거는 잘못되서 제가 설득시키기 위해서 뉴 차이나와 올드 차이나로 중국 경제를 말을 하죠",
+   "time": "06:35",
+   "confidence": 0.5
+  }
+ ]
+}

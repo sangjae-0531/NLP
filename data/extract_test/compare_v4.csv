@@ -1,0 +1,2 @@
+﻿run,videos,calls,calls_per_video,up,down,neutral,none,kept_p0.7,conf_median,conf_ge_0.9,quote_exact,quote_missing,sec_median,cost_usd
+gpt-4.1-mini_t0,18,119,6.6,42,14,13,50,69,,,55%,11%,8.4,0.074

@@ -1,0 +1,69 @@
+{
+ "video_id": "HlcCoFd6sOM",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 192.8,
+ "usage": {
+  "completion_tokens": 248,
+  "prompt_tokens": 15450,
+  "total_tokens": 15698,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"HBM 가격\",\"target\":\"HBM 가격\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"null\",\"quote\":\"HBM의 ASP가 어떻게 나오느냐? HBM 가격 인상 폭이 얼마나 됩니까? 이번 실적 발표에서.\",\"time\":\"09:02\",\"confidence\":0.9},{\"target_raw\":\"삼성전자\",\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"null\",\"quote\":\"삼성전자 실적 발표해서 확인해야 될 것 좀 정리하고 넘어갈까요?\",\"time\":\"28:21\",\"confidence\":0.7},{\"target_raw\":\"SK 하이닉스\",\"target\":\"SK 하이닉스\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"null\",\"quote\":\"SK 하이닉스 같은 경우는 일단 40조원 그리고 이제 전체 지분의 3.3%를 자사주 매입 소각 발표를 했지 않습니까?\",\"time\":\"25:41\",\"confidence\":0.7}]}",
+ "calls": [
+  {
+   "target_raw": "HBM 가격",
+   "target": "HBM 가격",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "HBM의 ASP가 어떻게 나오느냐? HBM 가격 인상 폭이 얼마나 됩니까? 이번 실적 발표에서.",
+   "time": "09:02",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "삼성전자",
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "삼성전자 실적 발표해서 확인해야 될 것 좀 정리하고 넘어갈까요?",
+   "time": "28:21",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "SK 하이닉스",
+   "target": "SK 하이닉스",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "SK 하이닉스 같은 경우는 일단 40조원 그리고 이제 전체 지분의 3.3%를 자사주 매입 소각 발표를 했지 않습니까?",
+   "time": "25:41",
+   "confidence": 0.7
+  }
+ ]
+}

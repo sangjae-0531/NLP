@@ -1,0 +1,57 @@
+{
+ "video_id": "fDQqjxfSh8Y",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v1",
+ "seconds": 5.2,
+ "usage": {
+  "completion_tokens": 275,
+  "prompt_tokens": 12398,
+  "total_tokens": 12673,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"미국 국채\",\"target\":\"미국 국채\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":\"지속 불가능한 재정 구조로 인해\",\"quote\":\"지속 불가능한 재정 구조를 가지고 있다 경고다. 그리고이 미국 정부의 부채 비율도 요거 많이 보셨을 텐데 GDP 대비 정부 부채 비율이 지금 100% 넘었 네. 넘어 넘었고이 2056년에는 175%까지 상승할 거다. 지금 그런 전망을 내놓고 있습니다. 심각한 수준이잖아요.\",\"time\":\"20:33\",\"confidence\":0.9},{\"target_raw\":\"미국 국채\",\"target\":\"미국 국채\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"국내 투자자들 중에 연준이 국채를 보유한게 40%가 넘습니다. 그래서 연준이 굉장히 많이 보유를 했었고요. 그리고 나서 이제 말씀 주신이 해외 중앙은행대 해외 투자자들이 전체에 한 33%를 이제 투자를 했다.\",\"time\":\"23:52\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "지속 불가능한 재정 구조로 인해",
+   "quote": "지속 불가능한 재정 구조를 가지고 있다 경고다. 그리고이 미국 정부의 부채 비율도 요거 많이 보셨을 텐데 GDP 대비 정부 부채 비율이 지금 100% 넘었 네. 넘어 넘었고이 2056년에는 175%까지 상승할 거다. 지금 그런 전망을 내놓고 있습니다. 심각한 수준이잖아요.",
+   "time": "20:33",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "국내 투자자들 중에 연준이 국채를 보유한게 40%가 넘습니다. 그래서 연준이 굉장히 많이 보유를 했었고요. 그리고 나서 이제 말씀 주신이 해외 중앙은행대 해외 투자자들이 전체에 한 33%를 이제 투자를 했다.",
+   "time": "23:52",
+   "confidence": 0.9
+  }
+ ]
+}

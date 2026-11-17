@@ -1,0 +1,106 @@
+{
+ "video_id": "Fkre3EZkhrY",
+ "run": "gpt-5-mini_low",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07",
+  "reasoning_effort": "low"
+ },
+ "prompt_version": "v5",
+ "seconds": 15.5,
+ "usage": {
+  "completion_tokens": 1547,
+  "prompt_tokens": 7386,
+  "total_tokens": 8933,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1216,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1664,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 9788,
+ "raw": "{\"calls\":[{\"quote\":\"금감 내려가는데 비트코인 가격은 지금 올라가고 있거든요.\",\"is_forward\":false,\"is_own_view\":false,\"is_price_view\":false,\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그에 따라서 뭐 국가 차원이나 아니면 기업 차원에서도 앞으로이 비트코인에 대한 관심과 투자는 더 늘어나지 않을까라고 이제 예상을 하고 있습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"돈이 그쪽으로 몰릴 것이다 하고 저는 생각을 하고요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"스테이블 코인이 단기체 사주고 단기체로 장기체 사 주는 그니까 스테이블 코인이 절대적으로 필요해요.\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"스테이블 코인\",\"target_type\":\"crypto\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "금감 내려가는데 비트코인 가격은 지금 올라가고 있거든요.",
+   "is_forward": false,
+   "is_own_view": false,
+   "is_price_view": false,
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:00",
+   "time": "00:00",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "그에 따라서 뭐 국가 차원이나 아니면 기업 차원에서도 앞으로이 비트코인에 대한 관심과 투자는 더 늘어나지 않을까라고 이제 예상을 하고 있습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "02:45",
+   "time": "02:45",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "돈이 그쪽으로 몰릴 것이다 하고 저는 생각을 하고요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "04:41",
+   "time": "04:41",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "스테이블 코인이 단기체 사주고 단기체로 장기체 사 주는 그니까 스테이블 코인이 절대적으로 필요해요.",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "스테이블 코인",
+   "target_type": "crypto",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "11:20",
+   "time": "11:20",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

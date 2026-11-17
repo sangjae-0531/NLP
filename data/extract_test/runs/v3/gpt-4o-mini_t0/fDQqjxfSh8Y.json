@@ -1,0 +1,82 @@
+{
+ "video_id": "fDQqjxfSh8Y",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 17.5,
+ "usage": {
+  "prompt_tokens": 16256,
+  "completion_tokens": 263,
+  "stage1_prompt_tokens": 12120,
+  "stage1_completion_tokens": 260
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "미국이 인플레를 수출한 거네.",
+   "target": "미국",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "null",
+   "quote": "미국이 인플레를 수출한 거네.",
+   "time": "10:15",
+   "located_time": "10:15",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "미래 대세대가 이제 갚게 된다.",
+   "target": "미래 대세대",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "null",
+   "quote": "갚게 되는 거는 누가 갚게 되냐? 미래 대세대가 이제 갚게 된다.",
+   "time": "18:14",
+   "located_time": "00:10",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "부채를 발행해서 계속 불러갈 수밖에 없는 구조다 보니까 미래 세대의 불을 계속해서 이제 현재 세대를 당겨서 갈 수밖에 없는 구조다.",
+   "target": "부채",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "null",
+   "quote": "부채를 발행해서 계속 불러갈 수밖에 없는 구조다 보니까 미래 세대의 불을 계속해서 이제 현재 세대를 당겨서 갈 수밖에 없는 구조다.",
+   "time": "18:20",
+   "located_time": "18:12",
+   "direction": "none",
+   "confidence": 0.9998,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0002,
+    "none": 0.9998
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

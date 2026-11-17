@@ -1,0 +1,119 @@
+{
+ "video_id": "3WJSDNbGAqY",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v4",
+ "seconds": 9.5,
+ "usage": {
+  "completion_tokens": 596,
+  "prompt_tokens": 6609,
+  "total_tokens": 7205,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1280,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 9175,
+ "raw": "{\"calls\":[{\"quote\":\"한국 경제 성장률은 지난 4월에서 7월 수정 조정할 때 1.9에서 2.6으로 상향 조정하더니 또 7월에서 10월 1분기 동안 역시 또 한번 3.3%로 2.6에서 3.3으로 큰 폭으로 상향 조정합니다.\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"stock\",\"target\":\"한국 경제\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"27년 경제마저도 종전에는 1.9 2.1 뭐 이렇게 지지부진할 거야라고 봤던 세계 경제 흐름과는 달리 2.1에서 2.5로 지난 4월에서 7월 동안 상향 조정하더니 이번에 또 2.5에서 2.8%로 또 매우 강하게 상향 조정했다.\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"stock\",\"target\":\"한국 경제\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"AI가 불러온 돈의 영류를 이해해야 되고 이게 세계 경제를 또 한국 경제를 또 주식 시장을 자본 시장을 흐름을 완전히 바꿔 놓을 수 있는 대주제이기 때문에 여러분들께 다시 한번 꼭 추천드리는 한번이 경제전망서 한번 읽어 보시고 27년을 한번 간해 볼 시간이 되셨으면 좋겠다라는 말씀을 다시 한번 드리는데요.\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"other\",\"target\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"AI 영역으로 돈이 쏠려 들어가고 있는데 그로 인해 엄청난 호재를 경험하는 세계 주요 강대국 한국을 포함한 이런 국가는 상당한 기회를 보지만 200여개 나라 중에 열개 나라를 제외한 나머지 나라들은 전혀 경제 회복을 실감할 수 없는 거죠.\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"stock\",\"target\":\"한국 경제\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"중동 전쟁의 충격이 강하게 작용하고 있지만 그 AI 밸류체인에 올라타 있는 나라들을 중심으로 상방압력이 있다 보니 그만큼 충격적이지는 않은 것이다.\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"other\",\"target\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "한국 경제 성장률은 지난 4월에서 7월 수정 조정할 때 1.9에서 2.6으로 상향 조정하더니 또 7월에서 10월 1분기 동안 역시 또 한번 3.3%로 2.6에서 3.3으로 큰 폭으로 상향 조정합니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "stock",
+   "target": "한국 경제",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "15:47",
+   "time": "15:47",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "27년 경제마저도 종전에는 1.9 2.1 뭐 이렇게 지지부진할 거야라고 봤던 세계 경제 흐름과는 달리 2.1에서 2.5로 지난 4월에서 7월 동안 상향 조정하더니 이번에 또 2.5에서 2.8%로 또 매우 강하게 상향 조정했다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "stock",
+   "target": "한국 경제",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "16:14",
+   "time": "16:14",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "AI가 불러온 돈의 영류를 이해해야 되고 이게 세계 경제를 또 한국 경제를 또 주식 시장을 자본 시장을 흐름을 완전히 바꿔 놓을 수 있는 대주제이기 때문에 여러분들께 다시 한번 꼭 추천드리는 한번이 경제전망서 한번 읽어 보시고 27년을 한번 간해 볼 시간이 되셨으면 좋겠다라는 말씀을 다시 한번 드리는데요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "other",
+   "target": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "17:07",
+   "time": "17:07",
+   "quote_match": "fuzzy",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "AI 영역으로 돈이 쏠려 들어가고 있는데 그로 인해 엄청난 호재를 경험하는 세계 주요 강대국 한국을 포함한 이런 국가는 상당한 기회를 보지만 200여개 나라 중에 열개 나라를 제외한 나머지 나라들은 전혀 경제 회복을 실감할 수 없는 거죠.",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "stock",
+   "target": "한국 경제",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "18:35",
+   "time": "18:35",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "중동 전쟁의 충격이 강하게 작용하고 있지만 그 AI 밸류체인에 올라타 있는 나라들을 중심으로 상방압력이 있다 보니 그만큼 충격적이지는 않은 것이다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "other",
+   "target": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "19:14",
+   "time": "19:14",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

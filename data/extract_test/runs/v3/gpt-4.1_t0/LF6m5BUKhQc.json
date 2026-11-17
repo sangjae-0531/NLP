@@ -1,0 +1,187 @@
+{
+ "video_id": "LF6m5BUKhQc",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 12.2,
+ "usage": {
+  "prompt_tokens": 20402,
+  "completion_tokens": 937,
+  "stage1_prompt_tokens": 8426,
+  "stage1_completion_tokens": 929
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "현금",
+   "target": "현금",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "절대 이건 하지 마라. 그러면서 현금을 들고 있지 마라. 이렇게 이야기를 [목을 가다듬음] 한다고 하더라고요. 절대 현금을 들고 있지 마라. 현금. 현금을 왜 들고 있냐? 이런 이야기라고 보시면 되겠습니다.",
+   "time": "00:39",
+   "located_time": "00:39",
+   "direction": "none",
+   "confidence": 0.8222,
+   "probs": {
+    "up": 0.0,
+    "down": 0.1778,
+    "neutral": 0.0,
+    "none": 0.8222
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "자산",
+   "target": "자산",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "quote": "장기적으로 보면 우상향하는 자산이고 어 좋은 우량 자산이라고 한다면 현금을 들고 있는 것보다는 가급적이면 뭘 가지고 있는게 중요하다라는 얘기냐면은 이거죠. 자산을 들고 있는게 중요하다라는 거예요. 자산. 자산.",
+   "time": "02:37",
+   "located_time": "02:37",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "현금성도 자산이면 괜찮다는 거예요. 아니면 내가 자산을 사기 위해서 대기하는 자금이면 괜찮다는 거예요. 근데 평소에 현금을 들고 있으면 안 된다. 이거는 왜냐면 100% 100% 가치가 떨어지기 때문이다라고 보시면 되겠습니다.",
+   "time": "03:01",
+   "located_time": "03:01",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "기회가 될 때마다 무언가를 사 놓거든요. 물론 뭐 이게 어물론 주직을 산다라는 개념도 있지만 현금성 자산, 대기 자금 이런 것들로 항상 옮겨 놓으려고 노력을 많이 하는 편인 거 같아요.",
+   "time": "03:47",
+   "located_time": "03:47",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "코덱스 CD 금리 액티브 ETF",
+   "target": "코덱스 CD 금리 액티브 ETF",
+   "target_type": "rate",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "CD를 가지고 CD를 가지고 ETF 만든 거에 대표적인 것이 코덱스 CD 금리 액티브 ETF입니다. 이렇게 조회 보시면 나와요. 그러니까 여기에다 투자하시거나 아니면은 KOF도 있어요.",
+   "time": "12:56",
+   "located_time": "12:56",
+   "direction": "none",
+   "confidence": 0.9952,
+   "probs": {
+    "up": 0.0048,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.9952
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "타이거 KR 금리 액티브 ETF",
+   "target": "타이거 KR 금리 액티브 ETF",
+   "target_type": "rate",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "KOF 같은 경우에는 타이거 KR 금리 액티브 이런 ETF도 있습니다. 그렇죠? 그리고 나는 요것보다는 조금 더 어 금리가 하락할 때 이득을 볼 수 있는 그런 채권이었으면 좋겠다.",
+   "time": "13:12",
+   "located_time": "13:12",
+   "direction": "none",
+   "confidence": 0.9951,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0049,
+    "neutral": 0.0,
+    "none": 0.9951
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "코덱스 단기 채권 플러스 ETF",
+   "target": "코덱스 단기 채권 플러스 ETF",
+   "target_type": "rate",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "그러니까 현금성 자산이 아니고 채권 같은 거 타고 싶다. 그러면은 긴 채권 말고 단기 채권 같은 걸 사실 수가 있거든요. 단기 채권 같은 걸 사실 수가 있는데 단기 채권 같은 건 예를 들자면은 코덱스 단기 채권 플러스 요런 ETF들이 있으니까 이런 ETF를 참고해 보시면 좋을 것 같습니다.",
+   "time": "13:32",
+   "located_time": "13:28",
+   "direction": "none",
+   "confidence": 0.9989,
+   "probs": {
+    "up": 0.0011,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.9989
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "타이거 CD 금리 투자 KIS 합성 ETF",
+   "target": "타이거 CD 금리 투자 KIS 합성 ETF",
+   "target_type": "rate",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "그 비슷한 걸로 타이거에서 나온게 타이거 CD 금리 투자 KIS 합성이 있거든요. 이게 한 5만 원대 6만 원 미만이어서 비슷한 걸로 살 수 있어요.",
+   "time": "15:41",
+   "located_time": "15:41",
+   "direction": "none",
+   "confidence": 0.945,
+   "probs": {
+    "up": 0.055,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.945
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

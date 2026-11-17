@@ -1,0 +1,271 @@
+{
+ "video_id": "1vRprxmeA6Q",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 566.9,
+ "usage": {
+  "prompt_tokens": 41914,
+  "completion_tokens": 1201,
+  "stage1_prompt_tokens": 22469,
+  "stage1_completion_tokens": 1189
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "테슬라가 반도체를 만든다라는 거거든요. 그니까 연초에이 얘기를 일러이 했을 때까지만 하더라도 많은 사람들의 반응은 미친 거 아니야? 장난 장난하냐? 이런 분위기였었어요. 근데 최근에는 어떻게 되는지 업데이트를 많이 안 했던 거 같거든요.",
+   "time": "26:13",
+   "located_time": "26:13",
+   "direction": "none",
+   "confidence": 0.9945,
+   "probs": {
+    "up": 0.0003,
+    "down": 0.0,
+    "neutral": 0.0052,
+    "none": 0.9945
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라 테라",
+   "target": "테슬라 테라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "테슬라의 테라은 지금 어디까지 와 있고 뭘 하고 있는 건가? 예. 저도 이제 테라 처음 얘기드렸을 때는 드디어이 사람이 맛이구나라고 생각을 했어요.",
+   "time": "26:31",
+   "located_time": "26:31",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "반도체",
+   "target": "반도체",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "반도체를 만드는 장비 자체가 하늘의 별딱이라는 거예요. 장비를 구하는 거 자체가 어렵다는 얘기",
+   "time": "28:06",
+   "located_time": "28:04",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "반도체",
+   "target": "반도체",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "반도체 다 화랑이니까 다들 이제 증설하고 싶고 하이닉스도 공장 더 만든다고 삼성도 더 만든다라고 지금 마이크로 뭐 다 더 만든다라고 하고 있단 말이야. 그렇기 때문에 이미 지금 대기표가 지금 끊으면은 맨 뒤란 말이에요.",
+   "time": "28:29",
+   "located_time": "28:29",
+   "direction": "none",
+   "confidence": 0.9996,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0003,
+    "none": 0.9996
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라 테라팬",
+   "target": "테슬라 테라팬",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "일런 머스크가 최근에 이제 트윗한 것 중에 하나가 세미컨터 자기는 이제 그 테라팬 만드는 거에 대해서 한번 얘기를 했었는데 그 인터뷰에 나왔던 얘긴 거 같아요. 생각보다이 반도체 업체들이 거의 대부분 생각보다 되게 컨서베티브하더라.",
+   "time": "29:24",
+   "located_time": "29:24",
+   "direction": "none",
+   "confidence": 0.5621,
+   "probs": {
+    "up": 0.4377,
+    "down": 0.0,
+    "neutral": 0.0002,
+    "none": 0.5621
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라 테라",
+   "target": "테슬라 테라",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "quote": "그 테라 얘기를 한게 겨울이었고 봄에 돈을 다 집행을 해가지고선 장비를 산 거야. 이거는 제정신이 아닌 스피드라는 거죠.",
+   "time": "30:03",
+   "located_time": "30:03",
+   "direction": "none",
+   "confidence": 0.6212,
+   "probs": {
+    "up": 0.3768,
+    "down": 0.0,
+    "neutral": 0.002,
+    "none": 0.6212
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "반도체",
+   "target": "반도체",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "돈을 얼마를 줘도 이게 가져올 수 있고 없고의 사실 비즈니스가 꼭 그런 거 아니잖아. 순번이라는게 있는데 예. 돈을 더 준다라고 해서 삼성이 지금 다음 번인데 야, 너 뒤로 가고 일런 앞에 이런게 안 된단 말이에요.",
+   "time": "29:08",
+   "located_time": "29:11",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "일런 마스크가 결국엔 자기가 여태까지 성공해 왔던 그런 사업들에서 배운 철칙 중에 하나 같아요. 무조건 산업을이 플라이휠이 돌 수 있게 버리컨 인티그레이션을 해야 한다라고 생각을 한 거죠.",
+   "time": "31:11",
+   "located_time": "31:11",
+   "direction": "none",
+   "confidence": 0.9968,
+   "probs": {
+    "up": 0.0032,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.9968
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "테슬라도 만약에 FSD만 개발했다 그러면 모빌라이처럼 안 좋아졌을 수도 있죠. 그런데 자기 자동차에다 올리게 되니까 이게 결국엔 플라이 차도 팔리고 뭐도 하고 그리고 수노이도 마찬가지죠.",
+   "time": "31:31",
+   "located_time": "31:31",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "테슬라가 뭐 하는 회사냐라고 물어보면 사실 AI 회사라고 밖엔 얘기할 방법이 없는 거 같아. 더 자동차 회사라고는 좀 어려운 만약에 거의 대부분 예상하시고 계시겠죠.",
+   "time": "33:52",
+   "located_time": "33:52",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "테슬라가 진짜 합병하게 된다라고 한다면은 그때부터는 사실 뭐 회사 이름은 뭘로 갈지 모르겠지만 그때 이제 주가가 높은 놈 이름을 따라갈 가능성이",
+   "time": "34:05",
+   "located_time": "34:05",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "원/달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "원화로 한 사람에는 대략 한 뭐 100만 원 정도 쓰는 거네요. 100만 원 살짝 좀 안 되는 거죠?",
+   "time": "09:02",
+   "located_time": "09:00",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

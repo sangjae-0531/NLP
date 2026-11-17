@@ -1,0 +1,166 @@
+{
+ "video_id": "49QDs_rrr8I",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 16.7,
+ "usage": {
+  "prompt_tokens": 20704,
+  "completion_tokens": 1180,
+  "stage1_prompt_tokens": 9106,
+  "stage1_completion_tokens": 1173
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "SP 500",
+   "target": "S&P 500",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "만약에 우리가 미국 SP 500을 투자를 한다고 하면 우리가 기대할 수 있는 수익이 있고 그리고 이게 얼만큼 많이 빠질까 이런 거에 대해서도 미리 좀 마음에 준비를 해야 하잖아요. 근데 SP 500 같은 경우에는 우리가 기대할 수 있는 수익이 최근 이제 몇 년간 평균을 냈을 때 약 15% 정도를 연애 기대를 할 수가 있어요. 수익을 연평균 수익이",
+   "time": "05:53",
+   "located_time": "05:53",
+   "direction": "neutral",
+   "confidence": 0.6624,
+   "probs": {
+    "up": 0.1478,
+    "down": 0.0,
+    "neutral": 0.6624,
+    "none": 0.1898
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "SP 500",
+   "target": "S&P 500",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "그리고 낙폭은음 우리가 2008년 금융위 같은 경우도 있었기 때문에 낙폭은 - 50%까지 빠질 수도 있겠다라고 생각하셔야 합니다.",
+   "time": "06:13",
+   "located_time": "06:13",
+   "direction": "neutral",
+   "confidence": 0.9723,
+   "probs": {
+    "up": 0.0009,
+    "down": 0.004,
+    "neutral": 0.9723,
+    "none": 0.0229
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "60 40 포트폴리오",
+   "target": "60/40 포트폴리오",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "그니까 이제 60, 40 포트폴리오가 최근에 좀 어 뭐 별로다 이런 얘기를 하시는 분도 있긴 한데 어 채권 금리가 많이 올랐잖아요. 그 지금 채권은 맞아요. 그 솔직히 내가 생각할 때 채권을 내가 잘 안 써서 그렇지 사야 돼. 왜냐면은 지금 피가 낭자하거든. 그러니까 채권도 읽고 있는 사람 진짜 죽을 마이에요. 이게 지금 약간 7월에 우리나라 주식 투자하시는 분들하고 비슷한 감정이 채권 투자자들 사이에 있을 거라고. 그러니까 이거는 어 자산 배분 관점에서 6대설 한다 이런 것도 괜찮을 것 같아. 근데 이제 문제는 뭐냐면 기대 수익률이 이게 너무 많이 빠지는 거 아닌가? 음. 이게 기대 수익률만 봤을 때는 아까는 15, 지금은 10이기 때문에 빠진다고 생각할 수 있어요. 근데 여기서 중요한 건 낙폭입니다. 낙폭이 아까는 -50이었다면 지금은 -30으로 6040 포트폴리오가 훨씬 더 하방이 좀 단단하잖아요. 이러면 사실 우리가 아주 좋은 포트폴리오더라도 3년밖에 못 갖고 간다 이러면 사실 좋은 포트폴리오가 아니잖아요. 우리가 적당한 포트폴리오를 잘 골라서 얘를 20년 30년 끌고 갈 수 있어야 그게 이제 100점짜리 포트폴리오라고 할 수 있는데 요게 바로 화방이 조금 더 단단할 때 우리가 길게 끌고 갈 수 있으니까 우리한테 어쩌면 조금 더 좋은 포트폴리오일 수 있다라고 말씀드릴 수 있어요.",
+   "time": "06:43",
+   "located_time": "06:43",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "SOX ETF",
+   "target": "SOX ETF",
+   "target_type": "sector",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "그러면은 공격수를 좀 어 생각해 본다면요? 공격수를 투입을 한다면 소스 SOX ETF를 한번 생각해 볼 수 있을 것 같아요. 얘를 투입을 20% 비중으로 넣었을 때를 가정을 하면 수익률은 한 14%까지 다시 좀 살짝 올라가고 그리고 낙폭은 38% 정도로 어 채권을 넣었을 때보다 조금 올라가지만 SPY 단독으로 있을 때보다는 조금 더 낮아지는 그런 효과가 있습니다.",
+   "time": "08:12",
+   "located_time": "08:12",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "ISA",
+   "target": "ISA",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "2, 30대 ISA. 그리고 40대는 연금 저축. 2, 30대는 목돈 들어갈 일 많잖아요. 뭐 결혼, 집장만, 아이. 그러니까 막 길게 묶여 있기보다는 3년 빡 해서 ISA 먼저 채운다 하고 2, 30대는 ISA.",
+   "time": "13:08",
+   "located_time": "13:08",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "연금 저축",
+   "target": "연금 저축",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "quote": "40대. 40대는 이제 어떻게 보면이 생애 주기에서 소득도 제일 많고 연말 정산 세액 공제 혜택 받을 것도 많고 그리고 조금 더 이제 목도 나갈 것도 끝났으니까 좀 더 길게 볼 수 있고 하니까 연금 저축 그냥 길게 빡 하면",
+   "time": "13:08",
+   "located_time": "13:25",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "연금 저축",
+   "target": "연금 저축",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "올해 가기 전에 이 한도 꽉 채워야 됩니다. 그래야지 내년에 13월에 월급이든 뭐든 다 받을 수 있잖아요. 올해 가기를 꼭 하셔야 돼요.",
+   "time": "13:54",
+   "located_time": "14:00",
+   "direction": "up",
+   "confidence": 0.9981,
+   "probs": {
+    "up": 0.9981,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0019
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "video_id": "B42x1t5SD3k",
+ "run": "gpt-4.1-mini_t0.5",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0.5
+ },
+ "prompt_version": "v2",
+ "seconds": 196.7,
+ "usage": {
+  "completion_tokens": 1498,
+  "prompt_tokens": 9418,
+  "total_tokens": 10916,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 9216,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"삼성전자\",\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"none\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"삼성전자 SK 하이닉스 정말 많은 분들이 물려 계시기도 하거든요. 이때 매도해야 된다. 언제 매도해야 됩니까?\",\"time\":\"00:48\",\"confidence\":0.5},{\"target_raw\":\"하이퍼스켈러들의 케펙스 전망\",\"target\":\"반도체 업종\",\"target_type\":\"sector\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"케펙스 전망이 꺾일 때\",\"quote\":\"하이퍼스켈러들의 실적 발표에서 케펙스 전망이 꺾일 때 원래는 뭐 올해 2,억 달러 투자하기로 했는데 아 우리 조금 이제 슬로우하게 할 것 같습니다. 뭐 한억 달러 투자할게요. 이제 이러면 위험합니다. 근데 그렇게 안 나오니까\",\"time\":\"01:03\",\"confidence\":0.9},{\"target_raw\":\"메모리 측면 스팟 가격과 고정 거래 가격 갭\",\"target\":\"메모리 가격\",\"target_type\":\"commodity\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"스팟 가격과 고정 거래 가격 갭이 빠르게 축소될 때\",\"quote\":\"스팟 가격하고 고정 거래 가격이 지금 이제 많이 벌어져 있잖아요. 과거에는 이게 이제 서로 뚫고 내려올 때 데드 크로스 때 이제 봐야 된다고 그랬는데 요즘에는 그렇게 보면 늦을 것 같고 오히려 그 갭이 빠르게 축소될 때 좀 조심해야 될 것 같습니다. 산 가격이 고정 거래 가격을 따라서 내 이렇게 이제 갭이 붙을 때 이제 그렇게 조심해야 될 것 같고\",\"time\":\"01:37\",\"confidence\":0.9},{\"target_raw\":\"리드 타임이 줄면 가격 급격히 꺾일 수 있다\",\"target\":\"메모리 가격\",\"target_type\":\"commodity\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"리드 타임이 갑자기 줄어들 때\",\"quote\":\"갑자기 쇼티지였는데 갑자기 원래 주문하면 주문 받는게 인도 받는게 한 40주였는데 갑자기 30주 25주 이런 식으로 리드 타임이 준다 그러면 이제 공급이 원활하다는 거고 그거는 가격이 급하게 꺾일 수도 있다라는 거니까 이제 그런 부분들 좀 조심해야 될 것 같습니다.\",\"time\":\"02:00\",\"confidence\":0.9},{\"target_raw\":\"유동성은 상당히 위기\",\"target\":\"시장 유동성\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"지금 유동성은 상당히 위기라고 좀 보고 있거든요.\",\"time\":\"00:02\",\"confidence\":0.7},{\"target_raw\":\"비중축소의 기회는 지금\",\"target\":\"주식 비중\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"저는 비중축소의 기회는 지금이라고 봅니다.\",\"time\":\"00:32\",\"confidence\":0.9},{\"target_raw\":\"전쟁이 끝나면 금리 내려갈 시기는 지났다\",\"target\":\"기준금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"근데 아까 이제 이영수 대표님의 의견과 살짝 다른게 어떤 거냐면 전쟁이 끝나면은 금리가 내려갈 거다라는 그 시기는 지났다고 좀 보고 있습니다.\",\"time\":\"00:43\",\"confidence\":0.7},{\"target_raw\":\"QS 사이클 본격화 시 내년 상반기까지 기회 많다\",\"target\":\"주식 시장\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"half\",\"condition\":null,\"quote\":\"QS 사이클이 본격가 된다고 할 경우에는 내년 상반기까지는 기회가 많다. 그래서 일단 뭐 지금 만약에 분할 매수해서 투자한다 그러면 내년 상반기 쯤에는 이제 이익 실현 뭐 생각하는 것도 괜찮을 것 같습니다.\",\"time\":\"06:17\",\"confidence\":0.9},{\"target_raw\":\"매도를 서둘러 할 필요 없다 다만 박스권 갇힐 가능성 높다\",\"target\":\"삼성전자, SK하이닉스\",\"target_type\":\"stock\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"저는 매도를 서둘러 하실 필요까진 없다라는 의견을 갖고 있습니다. 다만 박스권의 갇칠 가능성은 또 여전히 높다라고 의견을 갖고 있는 거. 왜냐면 주도주 자체가 바뀔 수 있기 때문에.\",\"time\":\"00:16\",\"confidence\":0.9},{\"target_raw\":\"국제 유가 27년에는 떨어질 가능성 높다\",\"target\":\"국제 유가\",\"target_type\":\"commodity\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"국제 유가는 26년보다는 떨어질 것으로 보는게 좀 많은 분들이 동의하는 뷰 아닙니까? 이것은 EIA의 전망이나 IA의 전망도 똑같습니다. 국제 유가는 지금이 정점이고 27년에는 상당 부분 안정화된다라는 견해를 갖고 있어요.\",\"time\":\"14:37\",\"confidence\":0.9},{\"target_raw\":\"27년 물가 상승률은 확실히 떨어진다\",\"target\":\"물가 상승률\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"물가 상승률은 27년이 되면 확실히 떨어진다라고 의견 드리겠습니다.\",\"time\":\"14:58\",\"confidence\":0.9},{\"target_raw\":\"미국 기준금리 10월 동결, 12월 추가 인상 가능성 있지만 끝일 가능성 높다\",\"target\":\"미국 기준금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"10월 미국의 기준 금리 인상은 없고 앞으로도 없을 수 있다라는 생각을 합니다. 12월에 추가 금리 인상을 단행한다 하더라도 미국 기준으로 10월에 동결하고 12월에 추가 금리 인상 한다라고 다 가정하더라도 그게 기준 금리 인상에 끝일 가능성이 굉장히 높다.\",\"time\":\"12:20\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "삼성전자",
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "삼성전자 SK 하이닉스 정말 많은 분들이 물려 계시기도 하거든요. 이때 매도해야 된다. 언제 매도해야 됩니까?",
+   "time": "00:48",
+   "confidence": 0.5
+  },
+  {
+   "target_raw": "하이퍼스켈러들의 케펙스 전망",
+   "target": "반도체 업종",
+   "target_type": "sector",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "케펙스 전망이 꺾일 때",
+   "quote": "하이퍼스켈러들의 실적 발표에서 케펙스 전망이 꺾일 때 원래는 뭐 올해 2,억 달러 투자하기로 했는데 아 우리 조금 이제 슬로우하게 할 것 같습니다. 뭐 한억 달러 투자할게요. 이제 이러면 위험합니다. 근데 그렇게 안 나오니까",
+   "time": "01:03",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "메모리 측면 스팟 가격과 고정 거래 가격 갭",
+   "target": "메모리 가격",
+   "target_type": "commodity",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "스팟 가격과 고정 거래 가격 갭이 빠르게 축소될 때",
+   "quote": "스팟 가격하고 고정 거래 가격이 지금 이제 많이 벌어져 있잖아요. 과거에는 이게 이제 서로 뚫고 내려올 때 데드 크로스 때 이제 봐야 된다고 그랬는데 요즘에는 그렇게 보면 늦을 것 같고 오히려 그 갭이 빠르게 축소될 때 좀 조심해야 될 것 같습니다. 산 가격이 고정 거래 가격을 따라서 내 이렇게 이제 갭이 붙을 때 이제 그렇게 조심해야 될 것 같고",
+   "time": "01:37",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "리드 타임이 줄면 가격 급격히 꺾일 수 있다",
+   "target": "메모리 가격",
+   "target_type": "commodity",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "리드 타임이 갑자기 줄어들 때",
+   "quote": "갑자기 쇼티지였는데 갑자기 원래 주문하면 주문 받는게 인도 받는게 한 40주였는데 갑자기 30주 25주 이런 식으로 리드 타임이 준다 그러면 이제 공급이 원활하다는 거고 그거는 가격이 급하게 꺾일 수도 있다라는 거니까 이제 그런 부분들 좀 조심해야 될 것 같습니다.",
+   "time": "02:00",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "유동성은 상당히 위기",
+   "target": "시장 유동성",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "지금 유동성은 상당히 위기라고 좀 보고 있거든요.",
+   "time": "00:02",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "비중축소의 기회는 지금",
+   "target": "주식 비중",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "저는 비중축소의 기회는 지금이라고 봅니다.",
+   "time": "00:32",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "전쟁이 끝나면 금리 내려갈 시기는 지났다",
+   "target": "기준금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "근데 아까 이제 이영수 대표님의 의견과 살짝 다른게 어떤 거냐면 전쟁이 끝나면은 금리가 내려갈 거다라는 그 시기는 지났다고 좀 보고 있습니다.",
+   "time": "00:43",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "QS 사이클 본격화 시 내년 상반기까지 기회 많다",
+   "target": "주식 시장",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "half",
+   "condition": null,
+   "quote": "QS 사이클이 본격가 된다고 할 경우에는 내년 상반기까지는 기회가 많다. 그래서 일단 뭐 지금 만약에 분할 매수해서 투자한다 그러면 내년 상반기 쯤에는 이제 이익 실현 뭐 생각하는 것도 괜찮을 것 같습니다.",
+   "time": "06:17",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "매도를 서둘러 할 필요 없다 다만 박스권 갇힐 가능성 높다",
+   "target": "삼성전자, SK하이닉스",
+   "target_type": "stock",
+   "direction": "neutral",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "저는 매도를 서둘러 하실 필요까진 없다라는 의견을 갖고 있습니다. 다만 박스권의 갇칠 가능성은 또 여전히 높다라고 의견을 갖고 있는 거. 왜냐면 주도주 자체가 바뀔 수 있기 때문에.",
+   "time": "00:16",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국제 유가 27년에는 떨어질 가능성 높다",
+   "target": "국제 유가",
+   "target_type": "commodity",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "국제 유가는 26년보다는 떨어질 것으로 보는게 좀 많은 분들이 동의하는 뷰 아닙니까? 이것은 EIA의 전망이나 IA의 전망도 똑같습니다. 국제 유가는 지금이 정점이고 27년에는 상당 부분 안정화된다라는 견해를 갖고 있어요.",
+   "time": "14:37",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "27년 물가 상승률은 확실히 떨어진다",
+   "target": "물가 상승률",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "물가 상승률은 27년이 되면 확실히 떨어진다라고 의견 드리겠습니다.",
+   "time": "14:58",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "미국 기준금리 10월 동결, 12월 추가 인상 가능성 있지만 끝일 가능성 높다",
+   "target": "미국 기준금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "10월 미국의 기준 금리 인상은 없고 앞으로도 없을 수 있다라는 생각을 합니다. 12월에 추가 금리 인상을 단행한다 하더라도 미국 기준으로 10월에 동결하고 12월에 추가 금리 인상 한다라고 다 가정하더라도 그게 기준 금리 인상에 끝일 가능성이 굉장히 높다.",
+   "time": "12:20",
+   "confidence": 0.9
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "video_id": "LOYNR8Z9J38",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 6.6,
+ "usage": {
+  "prompt_tokens": 22311,
+  "completion_tokens": 376,
+  "stage1_prompt_tokens": 14971,
+  "stage1_completion_tokens": 371
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "action",
+   "horizon": "half",
+   "condition": null,
+   "quote": "피아트가 아닌 비트코인을 지금 저축하고 계시면은 4년 후에 어 여러분 인생이 많이 달라져 있을 것 같습니다.",
+   "time": "00:27",
+   "located_time": "00:27",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "비트코인 불장 초입으로 들어가는 거 같다. 이런 얘기 하시는 분들 많죠?",
+   "time": "01:02",
+   "located_time": "01:02",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이게 비트코인 불량 초입을 알리는 전형적인 징조입니다.",
+   "time": "01:52",
+   "located_time": "01:52",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "저는이 모든게 비트코인한테 호재라고 생각합니다.",
+   "time": "02:38",
+   "located_time": "02:36",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "JP 모건에서 비트코인이 향후 10년간 연평균 10% 10% 이상항에 수익률을 낼 것으로 전망하면서 미국 주식이나 채권 금보다 어상 수익률이 더 높을 것이다.",
+   "time": "28:11",
+   "located_time": "28:08",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

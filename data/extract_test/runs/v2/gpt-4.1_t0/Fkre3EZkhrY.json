@@ -1,0 +1,93 @@
+{
+ "video_id": "Fkre3EZkhrY",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 6.0,
+ "usage": {
+  "completion_tokens": 628,
+  "prompt_tokens": 10475,
+  "total_tokens": 11103,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"비트코인\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"비트코인 가격은 지금 올라가고 있거든요. 8월부터 네. 어 이거 좀 이상하지 않나? 음. 그래서 보통 원래 우리가 알고 있던 상식대로라면 비트코인도 가격이 좀 주춤해야 되는데 어쨌든 반등을 하고 있다. 그러면이 뒤에 뭔가 다른 이유가 있나라는 얘기가 이제 요즘에 많이 나오고 있고\",\"time\":\"00:00\",\"confidence\":0.6},{\"target_raw\":\"비트코인\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"비트코인 가격은 상대적으로 뭐 선방을 하고 있다 이렇게 표현을 해 보면 그것은 국채 금리가 누르고 있음에도 불구하고 향후에 어떤 기대되는 퍼포먼스가 있는 거죠. 어떤 역할을 해 줄 것이다. 돈이 그쪽으로 몰릴 것이다 하고 저는 생각을 하고요.\",\"time\":\"04:28\",\"confidence\":0.7},{\"target_raw\":\"나스닥과 SP\",\"target\":\"나스닥과 S&P500\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"특히 이렇게 국채 금리가 높아져 있는 상황에서 저는 나스닥과 SP를 좀 많이 주목을 했는데 충분히 퍼포먼스를 내주고 있는 기업들에게만 돈이 몰리고 있는 모습인 거죠.\",\"time\":\"04:49\",\"confidence\":0.7},{\"target_raw\":\"AI 폼들만 이런 높은 국채 금리에도 불구하고 그 이상의 영업 이익률이나 매출 신장률을 가지고 있기 때문에 계속 발표하고 있기 때문에 거기에 기대를 걸고 그쪽으로만 돈이 이 몰리고 있는 모습이다.\",\"target\":\"AI 관련주\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"AI 폼들만 이런 높은 국채 금리에도 불구하고 그 이상의 영업 이익률이나 매출 신장률을 가지고 있기 때문에 계속 발표하고 있기 때문에 거기에 기대를 걸고 그쪽으로만 돈이 이 몰리고 있는 모습이다.\",\"time\":\"05:15\",\"confidence\":0.6},{\"target_raw\":\"비트코인\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"그 유동성이 나스타그로 향하고 있고 비트코인으로도 상당한 기대감을 갖고 있는 모습이다. 이렇게 먼저 정리를 하시면 어떨까요?\",\"time\":\"05:32\",\"confidence\":0.6}]}",
+ "calls": [
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "비트코인 가격은 지금 올라가고 있거든요. 8월부터 네. 어 이거 좀 이상하지 않나? 음. 그래서 보통 원래 우리가 알고 있던 상식대로라면 비트코인도 가격이 좀 주춤해야 되는데 어쨌든 반등을 하고 있다. 그러면이 뒤에 뭔가 다른 이유가 있나라는 얘기가 이제 요즘에 많이 나오고 있고",
+   "time": "00:00",
+   "confidence": 0.6
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "비트코인 가격은 상대적으로 뭐 선방을 하고 있다 이렇게 표현을 해 보면 그것은 국채 금리가 누르고 있음에도 불구하고 향후에 어떤 기대되는 퍼포먼스가 있는 거죠. 어떤 역할을 해 줄 것이다. 돈이 그쪽으로 몰릴 것이다 하고 저는 생각을 하고요.",
+   "time": "04:28",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "나스닥과 SP",
+   "target": "나스닥과 S&P500",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "특히 이렇게 국채 금리가 높아져 있는 상황에서 저는 나스닥과 SP를 좀 많이 주목을 했는데 충분히 퍼포먼스를 내주고 있는 기업들에게만 돈이 몰리고 있는 모습인 거죠.",
+   "time": "04:49",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "AI 폼들만 이런 높은 국채 금리에도 불구하고 그 이상의 영업 이익률이나 매출 신장률을 가지고 있기 때문에 계속 발표하고 있기 때문에 거기에 기대를 걸고 그쪽으로만 돈이 이 몰리고 있는 모습이다.",
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "AI 폼들만 이런 높은 국채 금리에도 불구하고 그 이상의 영업 이익률이나 매출 신장률을 가지고 있기 때문에 계속 발표하고 있기 때문에 거기에 기대를 걸고 그쪽으로만 돈이 이 몰리고 있는 모습이다.",
+   "time": "05:15",
+   "confidence": 0.6
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "그 유동성이 나스타그로 향하고 있고 비트코인으로도 상당한 기대감을 갖고 있는 모습이다. 이렇게 먼저 정리를 하시면 어떨까요?",
+   "time": "05:32",
+   "confidence": 0.6
+  }
+ ]
+}

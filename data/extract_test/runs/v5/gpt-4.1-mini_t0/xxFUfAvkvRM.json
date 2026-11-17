@@ -1,0 +1,88 @@
+{
+ "video_id": "xxFUfAvkvRM",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 5.5,
+ "usage": {
+  "completion_tokens": 326,
+  "prompt_tokens": 4883,
+  "total_tokens": 5209,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 5652,
+ "raw": "{\"calls\":[{\"quote\":\"그래서 저는 그런 부분을 거쳐내더라도 앞으로도 AI에 대한 수요는 엄청나게 커질 거라는 생각은 변함이 없어요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"AI\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"우리 입장에서는이 문제가 더 확산이 돼 가지고 결국에는 AI가 좌초되고 끝난다라는 쪽에 배팅하기보다는이 문제가 해결된 이후의 상황도 고민을 해 봐야 될 것 같은데요. 그렇게 하기 위해서는 다시 AI의 투자에 대한 모델과 인프라 쪽에 수요가 생기면서 회복될 수 있다라는 생각을 하는게 어떨까라는 생각이 듭니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"AI\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"AI가 끝난 건 아니라고 저는 생각하고요. 하지만 이것이 아무 문제가 없는 것도 아닙니다. 그래서 흔들릴 수 있다라는 그런 가정을 하시고 채비를 하셔야 되는 거 같아요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"AI\",\"target_type\":\"sector\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그래서 저는 그런 부분을 거쳐내더라도 앞으로도 AI에 대한 수요는 엄청나게 커질 거라는 생각은 변함이 없어요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "AI",
+   "target_type": "sector",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "02:06",
+   "time": "02:06",
+   "quote_match": "fuzzy",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "우리 입장에서는이 문제가 더 확산이 돼 가지고 결국에는 AI가 좌초되고 끝난다라는 쪽에 배팅하기보다는이 문제가 해결된 이후의 상황도 고민을 해 봐야 될 것 같은데요. 그렇게 하기 위해서는 다시 AI의 투자에 대한 모델과 인프라 쪽에 수요가 생기면서 회복될 수 있다라는 생각을 하는게 어떨까라는 생각이 듭니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "AI",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "05:25",
+   "time": "05:25",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "AI가 끝난 건 아니라고 저는 생각하고요. 하지만 이것이 아무 문제가 없는 것도 아닙니다. 그래서 흔들릴 수 있다라는 그런 가정을 하시고 채비를 하셔야 되는 거 같아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "AI",
+   "target_type": "sector",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "10:30",
+   "time": "10:30",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

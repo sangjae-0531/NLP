@@ -1,0 +1,57 @@
+{
+ "video_id": "kEEI9LxQxtc",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 8.2,
+ "usage": {
+  "completion_tokens": 147,
+  "prompt_tokens": 9784,
+  "total_tokens": 9931,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1024,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"AI 트렌드를 명확하게 들여다봐야 됩니다\",\"target\":\"AI 트렌드\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"AI 트렌드를 명확하게 들여다봐야 됩니다\",\"time\":\"19:12\",\"confidence\":0.9},{\"target_raw\":\"결코 인간은 멈추지 않는다\",\"target\":\"AI 발전\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"결코 인간은 멈추지 않는다\",\"time\":\"08:35\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "AI 트렌드를 명확하게 들여다봐야 됩니다",
+   "target": "AI 트렌드",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "AI 트렌드를 명확하게 들여다봐야 됩니다",
+   "time": "19:12",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "결코 인간은 멈추지 않는다",
+   "target": "AI 발전",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "결코 인간은 멈추지 않는다",
+   "time": "08:35",
+   "confidence": 0.9
+  }
+ ]
+}

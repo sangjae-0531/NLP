@@ -1,0 +1,225 @@
+{
+ "video_id": "dWrNQ6oPObo",
+ "run": "gpt-4.1-mini_t0.5",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0.5
+ },
+ "prompt_version": "v2",
+ "seconds": 17.3,
+ "usage": {
+  "completion_tokens": 1961,
+  "prompt_tokens": 26039,
+  "total_tokens": 28000,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 25856,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"HBM ASP\",\"target\":\"HBM ASP\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"만약에 제가 삼성전자고 SK 하이닉스 경영진한테 딱 하나만 물어볼 수 있다. 저는 HBM ASP 물어볼 것 같습니다. 가격 인상폭이 얼마나 됩니까? 이게 제일 중요해요.\",\"time\":\"00:28\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"HBM의 ASP가 어떻게 나오느냐? 얼마나 나와야 되는 거예요? 일단 제일 약간 보수적으로 보시는 분들도 있고 굉장히 공격적으로 보시는 분들도 있죠. 이제 하우스마다 다른데 일단 제일 보수적으로 보는 쪽은 한 50에서 60% 인상 정도로 보는 거 같습니다.\",\"time\":\"06:59\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"보수적인게 50에서 60% 올리는 거고. 자, 그러면 공격적인 사람은 얼마나 되냐? 120% 이상 봅니다.\",\"time\":\"07:27\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"그게 지금 많게 보는 쪽은 그 엔비디아 파는 인상폭 포보단 두 배 이상. 두 배 이상. 네. 그래서 100에서 150 120% 막 이렇게 이야기할 텐데 중요한 거는 지익의 양이 내년부터 크게 늘어납니다.\",\"time\":\"11:24\",\"confidence\":0.9},{\"target_raw\":\"HBM 성장률\",\"target\":\"HBM 시장 성장률\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"내년이 HBM 가격이 다시 중요해진 이유가 있어요. 왜 그러냐면 HBM 성장률이 확고 올라갑니다. 내년부터. 그러니까 최근에는 HBM 별로 관심이 적었잖아요. 작년 상반기까지만 해도 죽었다 HBM이었잖아요. 그 HBM 한동안 이야기도 안 하다가 왜 다시 HBM이냐? 왜냐면 HBM에 따라서 내년에 그 어떤 성장 폭이 달라지기 때문에\",\"time\":\"14:54\",\"confidence\":0.9},{\"target_raw\":\"HBM 성장률\",\"target\":\"HBM 시장 성장률\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"성장률이 작년에는 HBM이 100%가 넘었어요. 전년 대비해서 성장률이. 근데 올해는 성장률이 한 40에서 50%로 확 낮아졌어요.\",\"time\":\"15:16\",\"confidence\":0.9},{\"target_raw\":\"HBM 성장률\",\"target\":\"HBM 시장 성장률\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"그런데 이제 봄용 메모리 이제 올릴만큼 다 올렸죠. 이제 그러면 올릴 수 있는게 뭐 있어요? 다시 HB죠. 그렇죠.\",\"time\":\"15:33\",\"confidence\":0.9},{\"target_raw\":\"HBM 물량\",\"target\":\"HBM 수요\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"HBM이 100이라 그러면 우리가 제공해 줄 수 있는게 70밖에 안 된다. 그러니까 30은 쇼티지다라는 거고요. 특히나 이제 HBM은 더 심각하다라고 이야기했죠.\",\"time\":\"16:18\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"메모리 가격이 올랐어요. 다 그걸 가격 증가를 해 버린 거죠. 메모리 업체들이. 그죠? 그 이유가 있고\",\"time\":\"16:43\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"우리가 이제 얼마나 팔았냐? 아까 얘기하신 대로 50이야 60이야 아니면 120이야 얼마야 뭐 이런 이런 얘기를 하는 과정에서 아무래도 좀 더 높게 올려받았을 가능성이 높다라고 생각을 할 수는 있겠네요.\",\"time\":\"17:27\",\"confidence\":0.9},{\"target_raw\":\"HBM 물량\",\"target\":\"HBM 수요\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"지금 뭐 HBM이 물량이 넘칩니까? 다 쇼티지인데. 굳이 그러면 왜 이런 작은 물량에다가 대응을 하고 있냐, 삼성이. 자, 이거 판을 보고 있는 겁니다. 이제는 쪽에서 그직 쪽에 물량이 엄청 늘어나잖아요.\",\"time\":\"46:59\",\"confidence\":0.9},{\"target_raw\":\"HBM 베이스다이\",\"target\":\"HBM 베이스다이\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"삼성전자는 어쨌든 어 HBM 5 베이스다이에 2난호를 투입하겠다고 하고 이제 야심창 계획들을 세우고 있는데 하이닉스는 TSMC에 대한 의존도를 좀 줄여야 되는 숙제가 좀 있는 거고요.\",\"time\":\"46:27\",\"confidence\":0.9},{\"target_raw\":\"3나노 공정\",\"target\":\"TSMC 3나노 공정\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"TSMC 3난노로 다 통일해 줘라고 이야기한 거죠. 삼성한테. 삼성한테. 예. 우리는 파운드를 가지고 있는데 좀 섭섭하게. 그렇죠. 삼성이 그래서 고민을 했대요. 그래서 이제 그래 뭐 NBM은 그래 그렇게 할게라고 했는데 이제 그러면 앞으로 베이스 다이는 다 그냥 파운더리한테 맡기자 이렇게가 버리면 이제 삼성은 미래가 없는 거죠.\",\"time\":\"36:38\",\"confidence\":0.9},{\"target_raw\":\"3나노 공정\",\"target\":\"TSMC 3나노 공정\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"TSMC가 TSMC 3나노가 나온지가 벌써 4년 됐거든요. 2022년 말에 나왔어요. 3n노 공정이. 그런데 3난노 보통 파운드리가 한 나온지 2년 정도 되면 가격이 떨어지거든요. 근데 3노 가격은 한 번도 떨어진 적이 없어요. 계속 올라갔어요.\",\"time\":\"48:18\",\"confidence\":0.9},{\"target_raw\":\"3나노 공정\",\"target\":\"TSMC 3나노 공정\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"3난노 보통 파운드리가 한 나온지 2년 정도 되면 가격이 떨어지거든요. 근데 3노 가격은 한 번도 떨어진 적이 없어요. 계속 올라갔어요. 그리고 지금 어떻게 보면 구형 공정이잖아요. 2노나 1.8n 1.4노 투자해야 될 것 같잖아요. 근데 3노 쪽으로 투자를 더 합니다.\",\"time\":\"48:23\",\"confidence\":0.9},{\"target_raw\":\"캠팩스 투자\",\"target\":\"TSMC 캠팩스 투자\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"2028년도에 케팩스 그러니까 내년 케팩스가 한 760억 달러까지 보고 있고 지금 2028년도에 한 150억 달러까지 보고 있거든요. 그러면 왜 그렇게 갑자기 캠팩스를 많이 늘리냐? 지금 3나노가 원래 예상치 않았던 투자가 확 더더 더 더 들어간 겁니다.\",\"time\":\"48:46\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "HBM ASP",
+   "target": "HBM ASP",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "만약에 제가 삼성전자고 SK 하이닉스 경영진한테 딱 하나만 물어볼 수 있다. 저는 HBM ASP 물어볼 것 같습니다. 가격 인상폭이 얼마나 됩니까? 이게 제일 중요해요.",
+   "time": "00:28",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "HBM의 ASP가 어떻게 나오느냐? 얼마나 나와야 되는 거예요? 일단 제일 약간 보수적으로 보시는 분들도 있고 굉장히 공격적으로 보시는 분들도 있죠. 이제 하우스마다 다른데 일단 제일 보수적으로 보는 쪽은 한 50에서 60% 인상 정도로 보는 거 같습니다.",
+   "time": "06:59",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "보수적인게 50에서 60% 올리는 거고. 자, 그러면 공격적인 사람은 얼마나 되냐? 120% 이상 봅니다.",
+   "time": "07:27",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "그게 지금 많게 보는 쪽은 그 엔비디아 파는 인상폭 포보단 두 배 이상. 두 배 이상. 네. 그래서 100에서 150 120% 막 이렇게 이야기할 텐데 중요한 거는 지익의 양이 내년부터 크게 늘어납니다.",
+   "time": "11:24",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 성장률",
+   "target": "HBM 시장 성장률",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "내년이 HBM 가격이 다시 중요해진 이유가 있어요. 왜 그러냐면 HBM 성장률이 확고 올라갑니다. 내년부터. 그러니까 최근에는 HBM 별로 관심이 적었잖아요. 작년 상반기까지만 해도 죽었다 HBM이었잖아요. 그 HBM 한동안 이야기도 안 하다가 왜 다시 HBM이냐? 왜냐면 HBM에 따라서 내년에 그 어떤 성장 폭이 달라지기 때문에",
+   "time": "14:54",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 성장률",
+   "target": "HBM 시장 성장률",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "성장률이 작년에는 HBM이 100%가 넘었어요. 전년 대비해서 성장률이. 근데 올해는 성장률이 한 40에서 50%로 확 낮아졌어요.",
+   "time": "15:16",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 성장률",
+   "target": "HBM 시장 성장률",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "그런데 이제 봄용 메모리 이제 올릴만큼 다 올렸죠. 이제 그러면 올릴 수 있는게 뭐 있어요? 다시 HB죠. 그렇죠.",
+   "time": "15:33",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 물량",
+   "target": "HBM 수요",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "HBM이 100이라 그러면 우리가 제공해 줄 수 있는게 70밖에 안 된다. 그러니까 30은 쇼티지다라는 거고요. 특히나 이제 HBM은 더 심각하다라고 이야기했죠.",
+   "time": "16:18",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "메모리 가격이 올랐어요. 다 그걸 가격 증가를 해 버린 거죠. 메모리 업체들이. 그죠? 그 이유가 있고",
+   "time": "16:43",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "우리가 이제 얼마나 팔았냐? 아까 얘기하신 대로 50이야 60이야 아니면 120이야 얼마야 뭐 이런 이런 얘기를 하는 과정에서 아무래도 좀 더 높게 올려받았을 가능성이 높다라고 생각을 할 수는 있겠네요.",
+   "time": "17:27",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 물량",
+   "target": "HBM 수요",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "지금 뭐 HBM이 물량이 넘칩니까? 다 쇼티지인데. 굳이 그러면 왜 이런 작은 물량에다가 대응을 하고 있냐, 삼성이. 자, 이거 판을 보고 있는 겁니다. 이제는 쪽에서 그직 쪽에 물량이 엄청 늘어나잖아요.",
+   "time": "46:59",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 베이스다이",
+   "target": "HBM 베이스다이",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "삼성전자는 어쨌든 어 HBM 5 베이스다이에 2난호를 투입하겠다고 하고 이제 야심창 계획들을 세우고 있는데 하이닉스는 TSMC에 대한 의존도를 좀 줄여야 되는 숙제가 좀 있는 거고요.",
+   "time": "46:27",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "3나노 공정",
+   "target": "TSMC 3나노 공정",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "TSMC 3난노로 다 통일해 줘라고 이야기한 거죠. 삼성한테. 삼성한테. 예. 우리는 파운드를 가지고 있는데 좀 섭섭하게. 그렇죠. 삼성이 그래서 고민을 했대요. 그래서 이제 그래 뭐 NBM은 그래 그렇게 할게라고 했는데 이제 그러면 앞으로 베이스 다이는 다 그냥 파운더리한테 맡기자 이렇게가 버리면 이제 삼성은 미래가 없는 거죠.",
+   "time": "36:38",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "3나노 공정",
+   "target": "TSMC 3나노 공정",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "TSMC가 TSMC 3나노가 나온지가 벌써 4년 됐거든요. 2022년 말에 나왔어요. 3n노 공정이. 그런데 3난노 보통 파운드리가 한 나온지 2년 정도 되면 가격이 떨어지거든요. 근데 3노 가격은 한 번도 떨어진 적이 없어요. 계속 올라갔어요.",
+   "time": "48:18",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "3나노 공정",
+   "target": "TSMC 3나노 공정",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "3난노 보통 파운드리가 한 나온지 2년 정도 되면 가격이 떨어지거든요. 근데 3노 가격은 한 번도 떨어진 적이 없어요. 계속 올라갔어요. 그리고 지금 어떻게 보면 구형 공정이잖아요. 2노나 1.8n 1.4노 투자해야 될 것 같잖아요. 근데 3노 쪽으로 투자를 더 합니다.",
+   "time": "48:23",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "캠팩스 투자",
+   "target": "TSMC 캠팩스 투자",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "2028년도에 케팩스 그러니까 내년 케팩스가 한 760억 달러까지 보고 있고 지금 2028년도에 한 150억 달러까지 보고 있거든요. 그러면 왜 그렇게 갑자기 캠팩스를 많이 늘리냐? 지금 3나노가 원래 예상치 않았던 투자가 확 더더 더 더 들어간 겁니다.",
+   "time": "48:46",
+   "confidence": 0.9
+  }
+ ]
+}

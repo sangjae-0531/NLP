@@ -1,0 +1,82 @@
+{
+ "video_id": "S67uM3ungJo",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 7.3,
+ "usage": {
+  "prompt_tokens": 13955,
+  "completion_tokens": 282,
+  "stage1_prompt_tokens": 9701,
+  "stage1_completion_tokens": 279
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "창신 메모리가 전체 디램 시장에서 올해 2분기 12% 뭐 이렇게 옵니다.",
+   "target": "창신 메모리",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "창신 메모리가 전체 디램 시장에서 올해 2분기 12% 뭐 이렇게 옵니다.",
+   "time": "05:10",
+   "located_time": "15:08",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "중국이 넘어설 수 있다라고 가정하고 대응책을 고민하는게 맞지 않을까?",
+   "target": "중국",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "넘어설 수 있다",
+   "quote": "중국이 넘어설 수 있다라고 가정하고 대응책을 고민하는게 맞지 않을까?",
+   "time": "15:50",
+   "located_time": "00:26",
+   "direction": "none",
+   "confidence": 0.9991,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0009,
+    "none": 0.9991
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요.",
+   "target": "SK 하이닉스",
+   "target_type": "stock",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "null",
+   "quote": "SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요.",
+   "time": "05:45",
+   "located_time": "05:44",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  }
+ ]
+}

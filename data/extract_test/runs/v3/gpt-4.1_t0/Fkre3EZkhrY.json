@@ -1,0 +1,208 @@
+{
+ "video_id": "Fkre3EZkhrY",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 11.6,
+ "usage": {
+  "prompt_tokens": 22799,
+  "completion_tokens": 832,
+  "stage1_prompt_tokens": 9847,
+  "stage1_completion_tokens": 823
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "비트코인도 가격이 좀 주춤해야 되는데 어쨌든 반등을 하고 있다. 그러면이 뒤에 뭔가 다른 이유가 있나?",
+   "time": "00:07",
+   "located_time": "00:05",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "오히려 이제 비트코인에 대한 관심도도 덩달아서 더 올라가게 되고 그에 따라서 뭐 국가 차원이나 아니면 기업 차원에서도 앞으로이 비트코인에 대한 관심과 투자는 더 늘어나지 않을까라고 이제 예상을 하고 있습니다.",
+   "time": "02:40",
+   "located_time": "02:39",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "비트코인 가격은 상대적으로 뭐 선방을 하고 있다 이렇게 표현을 해 보면 그것은 국채 금리가 누르고 있음에도 불구하고 향후에 어떤 기대되는 퍼포먼스가 있는 거죠. 어떤 역할을 해 줄 것이다. 돈이 그쪽으로 몰릴 것이다 하고 저는 생각을 하고요.",
+   "time": "04:28",
+   "located_time": "04:24",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "나스닥과 SP",
+   "target": "나스닥, S&P500",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "특히 이렇게 국채 금리가 높아져 있는 상황에서 저는 나스닥과 SP를 좀 많이 주목을 했는데 충분히 퍼포먼스를 내주고 있는 기업들에게만 돈이 몰리고 있는 모습인 거죠.",
+   "time": "04:49",
+   "located_time": "04:44",
+   "direction": "up",
+   "confidence": 0.9927,
+   "probs": {
+    "up": 0.9927,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0073
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "AI 폼들",
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "오로지이 AI 폼들만 이런 높은 국채 금리에도 불구하고 그 이상의 영업 이익률이나 매출 신장률을 가지고 있기 때문에 계속 발표하고 있기 때문에 거기에 기대를 걸고 그쪽으로만 돈이 이 몰리고 있는 모습이다.",
+   "time": "05:15",
+   "located_time": "05:14",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "나스타그",
+   "target": "나스닥",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "전반적으로는 눌리고 있는데 그 유동성이 나스타그로 향하고 있고 비트코인으로도 상당한 기대감을 갖고 있는 모습이다.",
+   "time": "05:32",
+   "located_time": "05:30",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "비트코인이 어 원래 올해 6월 초, 5월 말 요때 이제 5만 달러 수준까지 내려갔었고요. 그리고 본격적으로 상승을 최근에 하기 시작한게 이제 8월 19일인데 네. 어, 명확한 두 가지의 모멘텀이 있었습니다.",
+   "time": "08:13",
+   "located_time": "08:13",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "비트코인 가격",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "실제로 그 이후에 비트코인 가격이 거의 30% 올랐습니다.",
+   "time": "10:19",
+   "located_time": "10:16",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "30년물 국채",
+   "target": "미국 30년물 국채",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "그때부터 30년물 국채는 쭉 우상향했거든요.",
+   "time": "10:25",
+   "located_time": "10:22",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

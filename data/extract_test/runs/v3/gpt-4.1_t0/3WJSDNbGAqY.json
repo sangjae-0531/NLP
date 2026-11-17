@@ -1,0 +1,145 @@
+{
+ "video_id": "3WJSDNbGAqY",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 10.3,
+ "usage": {
+  "prompt_tokens": 17251,
+  "completion_tokens": 696,
+  "stage1_prompt_tokens": 9083,
+  "stage1_completion_tokens": 690
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "세계 경제",
+   "target": "세계 경제",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "올해보다 내년은 다소 반등하는 흐름인 것은 명확한 IMF의 전망인 것 같습니다.",
+   "time": "04:40",
+   "located_time": "04:40",
+   "direction": "up",
+   "confidence": 0.9241,
+   "probs": {
+    "up": 0.9241,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0759
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "한국 경제",
+   "target": "한국 경제",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "한국 경제가 매우 견조한 흐름을 보이고 있다. 세계 경제는 분명 취악하게 흘러가고 있는데 한국 경제는 참 큰 거시 경제쪽으로는 어 호황을 기회를 보고 있다라는 것이죠.",
+   "time": "16:37",
+   "located_time": "16:37",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "주식 시장",
+   "target": "주식 시장",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "이게 세계 경제를 또 한국 경제를 또 주식 시장을 자본 시장을 어 흐름을 완전히 바꿔 놓을 수 있는 대주제이기 때문에 여러분들께 어 다시 한번 꼭 추천드리는 한번이 경제전망서 한번 읽어 보시고 27년을 한번 간해 볼 시간이 되셨으면 좋겠다라는 말씀을 다시 한번 드리는데요.",
+   "time": "17:12",
+   "located_time": "17:10",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "AI하드웨어 exporters",
+   "target": "AI 하드웨어 수출국",
+   "target_type": "sector",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "탑 4 AI하드웨어 exporters 한국이 여기 포함됩니다. 어 AI하드웨어 혹은 아까 말씀드렸던 AING 같은 표현이라고 볼 수 있어요. 그런 어 품목들을 수출하는 그런 국가들은 어 상당한 어 호재를 같이 만나니까 중동 전쟁에 충격이 없어진게 아니라 충격은 있겠지만 상방압력이 더 크게 작용하기 때문에 우리 경제도 상당한 기회를 보는 것이다라는 것이죠.",
+   "time": "20:24",
+   "located_time": "20:24",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "삼성전자",
+   "target": "삼성전자",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "삼성전자 영업 이익 발표했죠. 역대급이지 않습니까? 107조라는 어마어마한 영업 이익을 기록했고 그 영업 이익의 증가세도 매우 드라마틱하지 않습니까? 네. 이게 바로 어 AI가 불러온 돈의 영류죠.",
+   "time": "21:01",
+   "located_time": "21:01",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "반도체",
+   "target": "반도체",
+   "target_type": "sector",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "반도체가 전체 수출에서 뭐 9% 정도를 차지하던 때가 있었는데 어느덧 재작년 20% 작년 24% 올해 3분기까지의 누적치로 보면 약 42%까지 올라섰습니다. 그러니까 AI에이블링 고추의 수출이 굉장히 강하게 늘어나다 보니까 우리 수출과 수출을 어 견인하고 역시 수출에 기대한 우리 한국 경제 성장을 견인하고 있다라고 설명할 수 있겠습니다.",
+   "time": "21:45",
+   "located_time": "21:45",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

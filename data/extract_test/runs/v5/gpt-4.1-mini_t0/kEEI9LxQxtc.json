@@ -1,0 +1,88 @@
+{
+ "video_id": "kEEI9LxQxtc",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 6.4,
+ "usage": {
+  "completion_tokens": 315,
+  "prompt_tokens": 6762,
+  "total_tokens": 7077,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 8339,
+ "raw": "{\"calls\":[{\"quote\":\"돈 버는 기업들은 반도체라든가 뭐 엔비디아 대표져 있고요. 이런 기업들은 지금 신나죠. 예. 너무 신나고 계속 AI KX 계속 투자가 일어나기를 바라고 있겠죠.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"반도체\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"돈 버는 기업들은 반도체라든가 뭐 엔비디아 대표져 있고요. 이런 기업들은 지금 신나죠. 예. 너무 신나고 계속 AI KX 계속 투자가 일어나기를 바라고 있겠죠.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"엔비디아\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"돈 많이 버는 기업들이네 그 돈만 있는게 아니라 투자 자본까지 다 휩쓸고 있잖아요. 그만큼 혁명을 일으킬 에너지가 충분한 쪽에서 계속 박퀴를 굴릴 거고\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"AI 폼들\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "돈 버는 기업들은 반도체라든가 뭐 엔비디아 대표져 있고요. 이런 기업들은 지금 신나죠. 예. 너무 신나고 계속 AI KX 계속 투자가 일어나기를 바라고 있겠죠.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "반도체",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "11:00",
+   "time": "11:00",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "돈 버는 기업들은 반도체라든가 뭐 엔비디아 대표져 있고요. 이런 기업들은 지금 신나죠. 예. 너무 신나고 계속 AI KX 계속 투자가 일어나기를 바라고 있겠죠.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "엔비디아",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "11:00",
+   "time": "11:00",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "돈 많이 버는 기업들이네 그 돈만 있는게 아니라 투자 자본까지 다 휩쓸고 있잖아요. 그만큼 혁명을 일으킬 에너지가 충분한 쪽에서 계속 박퀴를 굴릴 거고",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "AI 폼들",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "12:12",
+   "time": "12:12",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

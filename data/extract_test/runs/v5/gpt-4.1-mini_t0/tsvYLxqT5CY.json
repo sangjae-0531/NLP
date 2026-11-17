@@ -1,0 +1,52 @@
+{
+ "video_id": "tsvYLxqT5CY",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 3.7,
+ "usage": {
+  "completion_tokens": 129,
+  "prompt_tokens": 5459,
+  "total_tokens": 5588,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 6302,
+ "raw": "{\"calls\":[{\"quote\":\"기본적으로 감소하는 프리 캐시 플로우에서 마이너스로까지 떨어졌다가 플러스로 올라간 흐름 이런 정도의 흐름이라고 생각하면 좋겠고 이게 장기적으로 추세적으로 강한 반등이다라고 얘기하기에는 좀 미흡한 그런 흐름이라고 생각을 해 볼 수 있겠습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"테슬라\",\"target_type\":\"stock\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "기본적으로 감소하는 프리 캐시 플로우에서 마이너스로까지 떨어졌다가 플러스로 올라간 흐름 이런 정도의 흐름이라고 생각하면 좋겠고 이게 장기적으로 추세적으로 강한 반등이다라고 얘기하기에는 좀 미흡한 그런 흐름이라고 생각을 해 볼 수 있겠습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "테슬라",
+   "target_type": "stock",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "12:25",
+   "time": "12:25",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

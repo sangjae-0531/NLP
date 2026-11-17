@@ -1,0 +1,88 @@
+{
+ "video_id": "20CfUYvXQxM",
+ "run": "gpt-5-mini_low",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07",
+  "reasoning_effort": "low"
+ },
+ "prompt_version": "v5",
+ "seconds": 15.9,
+ "usage": {
+  "completion_tokens": 1453,
+  "prompt_tokens": 8029,
+  "total_tokens": 9482,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1216,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 11295,
+ "raw": "{\"calls\":[{\"quote\":\"그래서 제가 이제 어제 이제 효에서 말씀드렸지만 CPU에 대한 투자를 하고 싶으시다면 인텔보다는 AMD가 더 나을 것 같다 이런 말씀을 드렸습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"AMD\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"저는 델은 이제 다음 실적까지는 좀 한번 보고 싶다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"델 (Dell)\",\"target_type\":\"stock\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"quarter\",\"condition\":null},{\"quote\":\"지금은 버틸 수 있는 상태를 만드시는게 중요하다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"other\",\"target_type\":\"other\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그래서 제가 이제 어제 이제 효에서 말씀드렸지만 CPU에 대한 투자를 하고 싶으시다면 인텔보다는 AMD가 더 나을 것 같다 이런 말씀을 드렸습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "AMD",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "07:21",
+   "time": "07:21",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "저는 델은 이제 다음 실적까지는 좀 한번 보고 싶다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "델 (Dell)",
+   "target_type": "stock",
+   "direction": "neutral",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "07:46",
+   "time": "07:46",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "지금은 버틸 수 있는 상태를 만드시는게 중요하다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "other",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "21:38",
+   "time": "21:38",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

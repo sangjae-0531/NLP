@@ -1,0 +1,61 @@
+{
+ "video_id": "fDQqjxfSh8Y",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 3.5,
+ "usage": {
+  "prompt_tokens": 14984,
+  "completion_tokens": 156,
+  "stage1_prompt_tokens": 12120,
+  "stage1_completion_tokens": 154
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "2056년에는 175%까지 상승할 거다. 지금 그런 전망을 내놓고 있습니다. 심각한 수준이잖아요.",
+   "time": "20:56",
+   "located_time": "20:51",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "해외 중앙 은행들이 더 이상 미국체를 타 주지 않는 그런 상황에 이르렀다. 그렇게 이제 이해를 하시면 됩니다.",
+   "time": "26:03",
+   "located_time": "26:00",
+   "direction": "none",
+   "confidence": 0.9996,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0004,
+    "neutral": 0.0,
+    "none": 0.9996
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

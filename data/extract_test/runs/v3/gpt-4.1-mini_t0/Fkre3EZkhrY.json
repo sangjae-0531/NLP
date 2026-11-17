@@ -1,0 +1,187 @@
+{
+ "video_id": "Fkre3EZkhrY",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 18.0,
+ "usage": {
+  "prompt_tokens": 21462,
+  "completion_tokens": 1189,
+  "stage1_prompt_tokens": 9847,
+  "stage1_completion_tokens": 1181
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "비트코인 가격",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "금감 내려가는데 비트코인 가격은 지금 올라가고 있거든요 8월부터 네 어 이거 좀 이상하지 않나 음 그래서 보통 원래 우리가 알고 있던 상식대로라면 비트코인도 가격이 좀 주춤해야 되는데 어쨌든 반등을 하고 있다",
+   "time": "00:00",
+   "located_time": "00:00",
+   "direction": "none",
+   "confidence": 0.9994,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0006,
+    "none": 0.9994
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "비트코인에 대한 관심과 투자",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "그에 따라서 뭐 국가 차원이나 아니면 기업 차원에서도 앞으로이 비트코인에 대한 관심과 투자는 더 늘어나지 않을까라고 이제 예상을 하고 있습니다",
+   "time": "02:45",
+   "located_time": "02:45",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "비트코인 가격",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "비트코인 가격은 상대적으로 뭐 선방을 하고 있다 이렇게 표현을 해 보면 그것은 국채 금리가 누르고 있음에도 불구하고 향후에 어떤 기대되는 퍼포먼스가 있는 거죠 어떤 역할을 해 줄 것이다 돈이 그쪽으로 몰릴 것이다 하고 저는 생각을 하고요",
+   "time": "04:28",
+   "located_time": "04:24",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "나스닥과 SP",
+   "target": "나스닥과 S&P 500",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "특히 이렇게 국채 금리가 높아져 있는 상황에서 저는 나스닥과 SP를 좀 많이 주목을 했는데 충분히 퍼포먼스를 내주고 있는 기업들에게만 돈이 몰리고 있는 모습인 거죠",
+   "time": "04:49",
+   "located_time": "04:44",
+   "direction": "up",
+   "confidence": 0.9996,
+   "probs": {
+    "up": 0.9996,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0003
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "스테이블 코인",
+   "target": "스테이블 코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "스테이블 코인을 확산시켜야 된다는 어떤 트럼프 정부의 기존은 확실한 거 같고 그러면 그 방법을 어떻게 할 것이냐 뭐이 유동성을 늘리는데 있어서는 한계가 분명히 있는 거 같고요 금리 인하라든지 뭐 이런 것들은 한계가 있는 거 같고 그러면 스테이블 코인을 늘리기 위해서는 그러면 스테이블 코인이 쓰여지는 그 새로운 수요처를 또 만들어 내야 되는데 그게 뭐냐라고 했을 때 그동안에 없던네 이제 혁심 연제 제도를 통해서 미국의 증시로 끌어당기겠다는 거죠",
+   "time": "13:20",
+   "located_time": "13:12",
+   "direction": "up",
+   "confidence": 0.9999,
+   "probs": {
+    "up": 0.9999,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0001
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "비트코인 가격",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "8월 19일 이후",
+   "quote": "8월 19일에 베센트 재무장관이 국제 바이백 얘기를 그날 처음 했고요 그리고 같은 날에 어 트럼프 대통령이 클라리티 법안이 무산됐는데 이거 이렇게 하면 안 되고 어 굉장히 중요한 법안이다 꼭 통과시켜야 된다 이런 얘기를 또 했어요 결국에 이제 8월에 그렇게 얘기했지만 9월에 무산이 최종적으로 됐죠 통과가 안 됐는데 예 그때 시장에서는 이거를 어떤 메시지로 받아들였었던 것 같아요 스테이블 코인이라는게 굉장히 중요하구나",
+   "time": "08:31",
+   "located_time": "08:31",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "스테이블 코인이 단기체 사주고 단기체로 장기체 사 주는 그니까 스테이블 코인이 절대적으로 필요해요",
+   "target": "스테이블 코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "바이백 프로그램 그 자체가 장기체를 매입해 주는데 그 자금을 어떻게 마련해 단기체를 발행해서 그럼 단기체는 어떻게 매입해 줄 것인가 스테이블 코인이 매입해 준다 그러니까 쉽게 말하면 돌려막는 거죠 스테이블 코인이 단기체 사주고 단기체로 장기체 사 주는 그니까 스테이블 코인이 절대적으로 필요해요",
+   "time": "11:05",
+   "located_time": "00:12",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "스테이블 코인",
+   "target": "스테이블 코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "스테이블 코인이 쓰여지는 그 새로운 수요처를 또 만들어 내야 되는데 그동안에 없던 혁심 연제 제도를 통해서 미국의 증시로 끌어당기겠다는 거죠 네 네 그러면 그동안에 이제 미국 증시에 접근하기 위해서는 뭐 달러를 비롯한 이제 기존의 전통 자산을 통해서만이 시장이 접근할 수 있었는데 이제 그 규제 제도를 조금 일부 면제해 줄테니까 다양한 플랫폼들을 통해서 신생 플랫폼들을 통해서 스테이블 코인으로도 투자를 해라라고 하면 이게 접근할 수 있는 어떤 문턱이 굉장히 낮아지고이 접근할 수 있는 어떤 도로의 폭이 굉장히 넓어지는 거죠",
+   "time": "13:33",
+   "located_time": "00:24",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

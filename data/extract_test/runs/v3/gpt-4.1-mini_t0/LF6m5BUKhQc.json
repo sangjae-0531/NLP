@@ -1,0 +1,334 @@
+{
+ "video_id": "LF6m5BUKhQc",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 24.8,
+ "usage": {
+  "prompt_tokens": 31920,
+  "completion_tokens": 1583,
+  "stage1_prompt_tokens": 8426,
+  "stage1_completion_tokens": 1568
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "현금 비중",
+   "target": "현금 비중",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "통 현금이 제자 1%가 넘어가지 않나 기회가 될 때마다 무언가를 사 놓거든요",
+   "time": "03:41",
+   "located_time": "03:41",
+   "direction": "down",
+   "confidence": 0.9999,
+   "probs": {
+    "up": 0.0,
+    "down": 0.9999,
+    "neutral": 0.0,
+    "none": 0.0001
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "현금성 자산, 대기 자금 이런 것들로 항상 옮겨 놓으려고 노력을 많이 하는 편인 거 같아요",
+   "time": "03:53",
+   "located_time": "03:50",
+   "direction": "up",
+   "confidence": 0.9817,
+   "probs": {
+    "up": 0.9817,
+    "down": 0.0,
+    "neutral": 0.018,
+    "none": 0.0003
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "현금성도 자산이면 괜찮다는 거예요. 아니면 내가 자산을 사기 위해서 대기하는 자금이면 괜찮다는 거예요. 근데 평소에 현금을 들고 있으면 안 된다. 이거는 왜냐면 100% 100% 가치가 떨어지기 때문이다라고 보시면 되겠습니다",
+   "time": "03:01",
+   "located_time": "03:01",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "현금은 100% 가치가 떨어진다",
+   "quote": "현금의 가치는 떨어진다라는 거는 100%예요. 100%. 근데 한번 생각해 보세요. 현금의 가치는 100% 떨어져.데 주가는 어때? 오르기도 하고 떨어지기도 하죠. 그러면 이걸 들고 있는게 맞아?",
+   "time": "02:20",
+   "located_time": "02:20",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "HS 아카데미에서는 10% 이상의 현금을 가져갑니다. 아 근데 요거를 저희는 최근에 이제 10월 전략하면서도 20% 정도까지 높혔는데 기회를 보면서 좀 현금 비중을 낮춰 가지고 뭔가를 살려고 합니다",
+   "time": "04:22",
+   "located_time": "04:24",
+   "direction": "up",
+   "confidence": 0.7971,
+   "probs": {
+    "up": 0.7971,
+    "down": 0.0009,
+    "neutral": 0.1779,
+    "none": 0.0241
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "10월 전략하면서도 20% 정도까지 높혔는데 기회를 보면서 좀 현금 비중을 낮춰 가지고 뭔가를 살려고 합니다",
+   "time": "04:33",
+   "located_time": "04:31",
+   "direction": "up",
+   "confidence": 0.9919,
+   "probs": {
+    "up": 0.9919,
+    "down": 0.0004,
+    "neutral": 0.0025,
+    "none": 0.0052
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "현금을 만약에 어 3% 정도의 이자를 받을 수 있는 현금 자산으로 옮겨 놨다. 그럼 이제 돈이 이자가 얼마나 나오냐면은 대충 계산해 보니까 월 월 기준으로 한 달에 한 25,000원 정도에 이자를 받을 수가 있더라고요",
+   "time": "04:47",
+   "located_time": "04:45",
+   "direction": "up",
+   "confidence": 0.9994,
+   "probs": {
+    "up": 0.9994,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0006
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "현금을 만약에 어 3% 정도의 이자를 받을 수 있는 현금 자산으로 옮겨 놨다. 그럼 이제 돈이 이자가 얼마나 나오냐면은 대충 계산해 보니까 월 월 기준으로 한 달에 한 25,000원 정도에 이자를 받을 수가 있더라고요",
+   "time": "04:47",
+   "located_time": "04:45",
+   "direction": "up",
+   "confidence": 0.9994,
+   "probs": {
+    "up": 0.9994,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0006
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "대기하는 동안에도 꼭 돈을 벌어야 된다라는 거고요",
+   "time": "05:40",
+   "located_time": "05:39",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "현금성 자산",
+   "target": "현금성 자산",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "연금 저축 우리 무조건 해야 된다고 얘기하고 주식주부에서도 굉장히 강조하는 여기다가도 현금성 자산으로 놔두면 이자도 받고 혜택도 받고 다 가능한 거 아닌가?",
+   "time": "05:44",
+   "located_time": "05:44",
+   "direction": "up",
+   "confidence": 0.9948,
+   "probs": {
+    "up": 0.9948,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0052
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "CD",
+   "target": "CD",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "CD만큼은 양도할 수 있다는 거야. 그러니까 이게 어떻게 되냐면은 제가 예를 들어서 은행에가 가지고 예금을 1천만 원 어치해요. 그럼 예금 증서를 받겠지. 근데 그 증서를 하늘한테 팔 수 있는 거야",
+   "time": "07:06",
+   "located_time": "07:40",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "CD 금리 액티브 ETF",
+   "target": "CD 금리 액티브 ETF",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "CD를 가지고 ETF 만든 거에 대표적인 것이 코덱스 CD 금리 액티브 ETF입니다. 이렇게 조회 보시면 나와요. 그러니까 여기에다 투자하시거나 아니면은 KOF도 있어요",
+   "time": "12:58",
+   "located_time": "12:58",
+   "direction": "none",
+   "confidence": 0.9996,
+   "probs": {
+    "up": 0.0003,
+    "down": 0.0,
+    "neutral": 0.0001,
+    "none": 0.9996
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "단기 채권 ETF",
+   "target": "단기 채권 ETF",
+   "target_type": "other",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "단기 채권 같은 걸 사실 수가 있는데 단기 채권 같은 건 예를 들자면은 코덱스 단기 채권 플러스 요런 ETF들이 있으니까 이런 ETF를 참고해 보시면 좋을 것 같습니다",
+   "time": "13:41",
+   "located_time": "13:32",
+   "direction": "up",
+   "confidence": 0.9933,
+   "probs": {
+    "up": 0.9933,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0067
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "단기 채권 ETF",
+   "target": "단기 채권 ETF",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "금리가 내려가면 단기 채권 투자 가능",
+   "quote": "요새 금리가 좀 높다고 얘기가 많이 나오잖아요. 그럼 여기서 내려가는 거에 배팅을 하면은 저 말씀하신 그 단기 채권 사는게 괜찮을까요? 어 내려간다면 내려간다는 거에 배팅하면은 단기 채권 혹은 장기 채권 ETF도 어 투자할 수 있겠죠",
+   "time": "14:37",
+   "located_time": "14:35",
+   "direction": "neutral",
+   "confidence": 0.9809,
+   "probs": {
+    "up": 0.014,
+    "down": 0.0,
+    "neutral": 0.9809,
+    "none": 0.0051
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "채권 가격",
+   "target": "채권 가격",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "금리 하락 시 채권 가격 상승, 금리 상승 시 채권 가격 하락",
+   "quote": "금리가 3%로 떨어져. 그러면은이 종이 쪽지 들고 있는 사람들이 부러워? 안 부러워? 부럽지. 그러니까 이게 가격이 올라가는 거예요. 만약에 근데 7%까지 올라가 은행 금리가 그럼이 사람이 불쌍해 보일 거잖아. 왜 5%밖에 안 주는 종이 쪽지를 들고 있냐?",
+   "time": "15:08",
+   "located_time": "15:05",
+   "direction": "neutral",
+   "confidence": 0.9545,
+   "probs": {
+    "up": 0.0083,
+    "down": 0.0002,
+    "neutral": 0.9545,
+    "none": 0.037
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  }
+ ]
+}

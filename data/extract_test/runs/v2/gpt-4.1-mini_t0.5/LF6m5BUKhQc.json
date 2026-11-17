@@ -1,0 +1,69 @@
+{
+ "video_id": "LF6m5BUKhQc",
+ "run": "gpt-4.1-mini_t0.5",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0.5
+ },
+ "prompt_version": "v2",
+ "seconds": 3.9,
+ "usage": {
+  "completion_tokens": 336,
+  "prompt_tokens": 9054,
+  "total_tokens": 9390,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"현금 비중\",\"target\":\"현금 비중\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"통 현금이 제자 1%가 넘어가지 않나 기회가 될 때마다 무언가를 사 놓거든요\",\"time\":\"03:41\",\"confidence\":0.9},{\"target_raw\":\"단기 채권 ETF\",\"target\":\"단기 채권 ETF\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"금리 하락 시\",\"quote\":\"그런데 나는 요것 좀 샀는데 요거 좀 샀는데 최근에 금리가 오르니까 얘도 조금 소질해야 되고 아주 미미하긴 하지만 그래서 만약에 진짜 난 원금 소질 하나도 없으면 좋겠고 그런 분들은요 이름 붙은 ETF를 사시는게 맞는 거 같고요 만약에 채권을 사고 싶다 그러면 요런 채권이나 아니면 다른 채권들도 있는데\",\"time\":\"13:49\",\"confidence\":0.7},{\"target_raw\":\"단기 채권 ETF\",\"target\":\"단기 채권 ETF\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"금리 하락 시\",\"quote\":\"내려간다면 내려간다는 거에 배팅하면은 단기 채권 혹은 장기 채권 ETF도 어 투자할 수 있겠죠\",\"time\":\"14:39\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "현금 비중",
+   "target": "현금 비중",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "통 현금이 제자 1%가 넘어가지 않나 기회가 될 때마다 무언가를 사 놓거든요",
+   "time": "03:41",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "단기 채권 ETF",
+   "target": "단기 채권 ETF",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "금리 하락 시",
+   "quote": "그런데 나는 요것 좀 샀는데 요거 좀 샀는데 최근에 금리가 오르니까 얘도 조금 소질해야 되고 아주 미미하긴 하지만 그래서 만약에 진짜 난 원금 소질 하나도 없으면 좋겠고 그런 분들은요 이름 붙은 ETF를 사시는게 맞는 거 같고요 만약에 채권을 사고 싶다 그러면 요런 채권이나 아니면 다른 채권들도 있는데",
+   "time": "13:49",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "단기 채권 ETF",
+   "target": "단기 채권 ETF",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "금리 하락 시",
+   "quote": "내려간다면 내려간다는 거에 배팅하면은 단기 채권 혹은 장기 채권 ETF도 어 투자할 수 있겠죠",
+   "time": "14:39",
+   "confidence": 0.9
+  }
+ ]
+}

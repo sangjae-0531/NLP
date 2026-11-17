@@ -1,0 +1,141 @@
+{
+ "video_id": "HlcCoFd6sOM",
+ "run": "gpt-4.1-mini_t0.5",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0.5
+ },
+ "prompt_version": "v2",
+ "seconds": 11.8,
+ "usage": {
+  "completion_tokens": 1315,
+  "prompt_tokens": 15450,
+  "total_tokens": 16765,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"HBM ASP\",\"target\":\"HBM ASP\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"만약에 제가 삼성전자고 SK 하이닉스 경영진한테 딱 하나만 물어볼 수 있다 그리고 이제 무조건 답을 해 준다 그러면 너 한 개 뭐 물어볼래 그러면 저는 HBM ASP 물어볼 것 같습니다 HBM 가격 인상폭이 얼마나 됩니까 이게 제일 중요해요 이번 발표에서\",\"time\":\"00:16\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"일단 제일 보수적으로 보는 쪽은 한 50에서 60% 인상 정도로 보는 거 같습니다 그래서 뭐 올해 가격 대비해서 이제 기가비트당 가격을 50에서 60% 올린다 그러니까 놀랍긴 하죠 보수적인게 50에서 60% 올리는 거고 자 그러면 공격적인 사람은 얼마나 되냐 120% 이상 봅니다\",\"time\":\"06:56\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"그럼 공격적인 사람은 얼마나 되냐 120% 이상 봅니다 아 네 대표적으로 모건 스탠리가 121% 질렀습니다 크 그러니까이 H듣거나 아니면은 그런 뭐 근거가 있으 질렀겠죠 120%는 쉽지 않은 숫자인데\",\"time\":\"07:20\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"가격 인상폭에 따라서 내년에 실적 테이블이 달라지는 거죠 시뮬레이션 자체가 달라지는 겁니다 그래서 여기에 대한 힌트가 필요한데\",\"time\":\"07:39\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"가격 인상 폭을 좀 조절 했겠죠 예 그런 것들이 다 좀 기밀스러운 부분이긴 하지만 그래도 힌트도 줘야 된다 지금 분위기에서\",\"time\":\"10:00\",\"confidence\":0.8},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"만약에 엔비디아에게 인상 폭이 50~70%면 다른 곳은 두 배 이상 인상\",\"quote\":\"만약에 HBM이 커먼서티라면 그냥 뭐 뭐 시장가로 사는 거니까 반 뭐 악유가 없는데 누구한테는 이렇게 만들어서 저렇게 해주고 누구한테는 이렇게 하면 이게 좀 이제 불만이 있을 수 있는 거고 그게 이제 굉장히 처음한 이야기가 될 것 같다라는 생각이 듭니다 맞습니다 그리고 이제 물량 할당에 따라서 또 이제 가격 하락 폭을 인상 그요 폭을 좀 조절 했겠죠\",\"time\":\"09:39\",\"confidence\":0.8},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"만약에 엔비디아에게 인상 폭이 50~70%면 다른 곳은 두 배 이상 인상\",\"quote\":\"만약에 HBM이 커먼서티라면 그냥 뭐 뭐 시장가로 사는 거니까 반 뭐 악유가 없는데 누구한테는 이렇게 만들어서 저렇게 해주고 누구한테는 이렇게 하면 이게 좀 이제 불만이 있을 수 있는 거고 그게 이제 굉장히 처음한 이야기가 될 것 같다라는 생각이 듭니다 맞습니다 그리고 이제 물량 할당에 따라서 또 이제 가격 하락 폭을 인상 그요 폭을 좀 조절 했겠죠 예 그런 것들이 다 좀 기밀스러운 부분이긴 하지만 그래도 힌트도 줘야 된다 지금 분위기에서\",\"time\":\"09:39\",\"confidence\":0.8},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM ASP\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"만약에 엔비디아에게 인상 폭이 50~70%면 다른 곳은 두 배 이상 인상\",\"quote\":\"만약에 HBM이 커먼서티라면 그냥 뭐 뭐 시장가로 사는 거니까 반 뭐 악유가 없는데 누구한테는 이렇게 만들어서 저렇게 해주고 누구한테는 이렇게 하면 이게 좀 이제 불만이 있을 수 있는 거고 그게 이제 굉장히 처음한 이야기가 될 것 같다라는 생각이 듭니다 맞습니다 그리고 이제 물량 할당에 따라서 또 이제 가격 하락 폭을 인상 그요 폭을 좀 조절 했겠죠 예 그런 것들이 다 좀 기밀스러운 부분이긴 하지만 그래도 힌트도 줘야 된다 지금 분위기에서\",\"time\":\"09:39\",\"confidence\":0.8},{\"target_raw\":\"SK하이닉스 자사주 매입 소각\",\"target\":\"SK하이닉스 자사주 매입 소각\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"short\",\"condition\":null,\"quote\":\"SK 하이닉스 같은 경우는 일단 40조원 그리고 이제 전체 지분의 3.3%를 자사주 매입 소감 발표를 했지 않습니까 그래서 외국인들이 더 환호를 했죠\",\"time\":\"25:39\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "HBM ASP",
+   "target": "HBM ASP",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "만약에 제가 삼성전자고 SK 하이닉스 경영진한테 딱 하나만 물어볼 수 있다 그리고 이제 무조건 답을 해 준다 그러면 너 한 개 뭐 물어볼래 그러면 저는 HBM ASP 물어볼 것 같습니다 HBM 가격 인상폭이 얼마나 됩니까 이게 제일 중요해요 이번 발표에서",
+   "time": "00:16",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "일단 제일 보수적으로 보는 쪽은 한 50에서 60% 인상 정도로 보는 거 같습니다 그래서 뭐 올해 가격 대비해서 이제 기가비트당 가격을 50에서 60% 올린다 그러니까 놀랍긴 하죠 보수적인게 50에서 60% 올리는 거고 자 그러면 공격적인 사람은 얼마나 되냐 120% 이상 봅니다",
+   "time": "06:56",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "그럼 공격적인 사람은 얼마나 되냐 120% 이상 봅니다 아 네 대표적으로 모건 스탠리가 121% 질렀습니다 크 그러니까이 H듣거나 아니면은 그런 뭐 근거가 있으 질렀겠죠 120%는 쉽지 않은 숫자인데",
+   "time": "07:20",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "가격 인상폭에 따라서 내년에 실적 테이블이 달라지는 거죠 시뮬레이션 자체가 달라지는 겁니다 그래서 여기에 대한 힌트가 필요한데",
+   "time": "07:39",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "가격 인상 폭을 좀 조절 했겠죠 예 그런 것들이 다 좀 기밀스러운 부분이긴 하지만 그래도 힌트도 줘야 된다 지금 분위기에서",
+   "time": "10:00",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "만약에 엔비디아에게 인상 폭이 50~70%면 다른 곳은 두 배 이상 인상",
+   "quote": "만약에 HBM이 커먼서티라면 그냥 뭐 뭐 시장가로 사는 거니까 반 뭐 악유가 없는데 누구한테는 이렇게 만들어서 저렇게 해주고 누구한테는 이렇게 하면 이게 좀 이제 불만이 있을 수 있는 거고 그게 이제 굉장히 처음한 이야기가 될 것 같다라는 생각이 듭니다 맞습니다 그리고 이제 물량 할당에 따라서 또 이제 가격 하락 폭을 인상 그요 폭을 좀 조절 했겠죠",
+   "time": "09:39",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "만약에 엔비디아에게 인상 폭이 50~70%면 다른 곳은 두 배 이상 인상",
+   "quote": "만약에 HBM이 커먼서티라면 그냥 뭐 뭐 시장가로 사는 거니까 반 뭐 악유가 없는데 누구한테는 이렇게 만들어서 저렇게 해주고 누구한테는 이렇게 하면 이게 좀 이제 불만이 있을 수 있는 거고 그게 이제 굉장히 처음한 이야기가 될 것 같다라는 생각이 듭니다 맞습니다 그리고 이제 물량 할당에 따라서 또 이제 가격 하락 폭을 인상 그요 폭을 좀 조절 했겠죠 예 그런 것들이 다 좀 기밀스러운 부분이긴 하지만 그래도 힌트도 줘야 된다 지금 분위기에서",
+   "time": "09:39",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM ASP",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "만약에 엔비디아에게 인상 폭이 50~70%면 다른 곳은 두 배 이상 인상",
+   "quote": "만약에 HBM이 커먼서티라면 그냥 뭐 뭐 시장가로 사는 거니까 반 뭐 악유가 없는데 누구한테는 이렇게 만들어서 저렇게 해주고 누구한테는 이렇게 하면 이게 좀 이제 불만이 있을 수 있는 거고 그게 이제 굉장히 처음한 이야기가 될 것 같다라는 생각이 듭니다 맞습니다 그리고 이제 물량 할당에 따라서 또 이제 가격 하락 폭을 인상 그요 폭을 좀 조절 했겠죠 예 그런 것들이 다 좀 기밀스러운 부분이긴 하지만 그래도 힌트도 줘야 된다 지금 분위기에서",
+   "time": "09:39",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "SK하이닉스 자사주 매입 소각",
+   "target": "SK하이닉스 자사주 매입 소각",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": null,
+   "quote": "SK 하이닉스 같은 경우는 일단 40조원 그리고 이제 전체 지분의 3.3%를 자사주 매입 소감 발표를 했지 않습니까 그래서 외국인들이 더 환호를 했죠",
+   "time": "25:39",
+   "confidence": 0.9
+  }
+ ]
+}

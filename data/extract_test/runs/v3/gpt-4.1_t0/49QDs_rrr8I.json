@@ -1,0 +1,124 @@
+{
+ "video_id": "49QDs_rrr8I",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 8.6,
+ "usage": {
+  "prompt_tokens": 16829,
+  "completion_tokens": 470,
+  "stage1_prompt_tokens": 9106,
+  "stage1_completion_tokens": 465
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "SP 500 나스닥 100",
+   "target": "S&P500, 나스닥100",
+   "target_type": "index",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "quote": "뭐 살지 정답이 있습니다. 바로 SP 500 나스닥 100입니다.",
+   "time": "02:39",
+   "located_time": "02:36",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "SP 500이나 나스닥 100",
+   "target": "S&P500, 나스닥100",
+   "target_type": "index",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "quote": "또 말씀드린 SM 500이나 나스닥 같은 경우에는 이게 아주 장기간 투자해야지만 빛을 보는 그런 투자 방법이잖아요.",
+   "time": "03:53",
+   "located_time": "03:53",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "SP 500",
+   "target": "S&P500",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "SP 500 같은 경우에는 우리가 기대할 수 있는 수익이 최근 이제 몇 년간 평균을 냈을 때 약 15% 정도를 연애 기대를 할 수가 있어요.",
+   "time": "06:05",
+   "located_time": "06:03",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "채권",
+   "target": "채권",
+   "target_type": "rate",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "그 솔직히 내가 생각할 때 채권을 내가 잘 안 써서 그렇지 사야 돼.",
+   "time": "07:10",
+   "located_time": "07:10",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "SOX ETF",
+   "target": "SOX ETF",
+   "target_type": "sector",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "포트폴리오 내 공격수 역할로 20% 비중 투입 시",
+   "quote": "공격수를 투입을 한다면 소스 SOX ETF를 한번 생각해 볼 수 있을 것 같아요. 얘를 투입을 20% 비중으로 넣었을 때를 가정을 하면 수익률은 한 14%까지 다시 좀 살짝 올라가고 그리고 낙폭은 38% 정도로 어 채권을 넣었을 때보다 조금 올라가지만 SPY 단독으로 있을 때보다는 조금 더 낮아지는 그런 효과가 있습니다.",
+   "time": "08:17",
+   "located_time": "08:15",
+   "direction": "none",
+   "confidence": 0.9679,
+   "probs": {
+    "up": 0.0321,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.9679
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

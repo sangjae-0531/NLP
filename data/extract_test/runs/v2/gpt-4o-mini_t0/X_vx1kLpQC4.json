@@ -1,0 +1,81 @@
+{
+ "video_id": "X_vx1kLpQC4",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 7.1,
+ "usage": {
+  "completion_tokens": 342,
+  "prompt_tokens": 8352,
+  "total_tokens": 8694,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1024,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"환율이 예를 들면 뭐 1,500원 1,600원 1700원을 향해 구조적으로 갈 수 있다\",\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"환율이 예를 들면 뭐 1,500원 1,600원 1700원을 향해 구조적으로 갈 수 있다\",\"time\":\"00:52\",\"confidence\":0.9},{\"target_raw\":\"달러 강세로 계속 이루어지는 것은 빛 못할 말씀\",\"target\":\"달러\",\"target_type\":\"fx\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"달러 강세로 계속 이루어지는 것은 빛 못할 말씀\",\"time\":\"06:54\",\"confidence\":0.9},{\"target_raw\":\"달러의 어떤 힘은 더 강해질 것이다\",\"target\":\"달러\",\"target_type\":\"fx\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"달러의 어떤 힘은 더 강해질 것이다\",\"time\":\"15:49\",\"confidence\":0.9},{\"target_raw\":\"원화 가치가 높아진 채로 떨어지지 않을 것이다\",\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"원화 가치가 높아진 채로 떨어지지 않을 것이다\",\"time\":\"07:06\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "환율이 예를 들면 뭐 1,500원 1,600원 1700원을 향해 구조적으로 갈 수 있다",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "환율이 예를 들면 뭐 1,500원 1,600원 1700원을 향해 구조적으로 갈 수 있다",
+   "time": "00:52",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "달러 강세로 계속 이루어지는 것은 빛 못할 말씀",
+   "target": "달러",
+   "target_type": "fx",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "달러 강세로 계속 이루어지는 것은 빛 못할 말씀",
+   "time": "06:54",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "달러의 어떤 힘은 더 강해질 것이다",
+   "target": "달러",
+   "target_type": "fx",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "달러의 어떤 힘은 더 강해질 것이다",
+   "time": "15:49",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "원화 가치가 높아진 채로 떨어지지 않을 것이다",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "원화 가치가 높아진 채로 떨어지지 않을 것이다",
+   "time": "07:06",
+   "confidence": 0.9
+  }
+ ]
+}

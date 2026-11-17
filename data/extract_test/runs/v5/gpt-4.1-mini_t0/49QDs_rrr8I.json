@@ -1,0 +1,106 @@
+{
+ "video_id": "49QDs_rrr8I",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 5.7,
+ "usage": {
+  "completion_tokens": 350,
+  "prompt_tokens": 6907,
+  "total_tokens": 7257,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 8944,
+ "raw": "{\"calls\":[{\"quote\":\"요렇게 했을 때는 약 15% 정도를 연애 기대를 할 수가 있어요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"SP 500\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"미국의 채권 40% 나눠서는 방법이 일반적인데요. 요렇게 했을 때는 기대 수익률이 한 10% 정도로 조금 떨어지지만 최대 낙폭도 -3% 정도로 아까 50%에 비해서는 훨씬 나은 걸 보여 줍니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"채권\",\"target_type\":\"sector\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"솔직히 내가 생각할 때 채권을 내가 잘 안 써서 그렇지 사야 돼.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"채권\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"공격수를 투입을 한다면 소스 SOX ETF를 한번 생각해 볼 수 있을 것 같아요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"필라델피아 반도체지수(SOX)\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "요렇게 했을 때는 약 15% 정도를 연애 기대를 할 수가 있어요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "SP 500",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "00:15",
+   "time": "00:15",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "미국의 채권 40% 나눠서는 방법이 일반적인데요. 요렇게 했을 때는 기대 수익률이 한 10% 정도로 조금 떨어지지만 최대 낙폭도 -3% 정도로 아까 50%에 비해서는 훨씬 나은 걸 보여 줍니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "채권",
+   "target_type": "sector",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "06:43",
+   "time": "06:43",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "솔직히 내가 생각할 때 채권을 내가 잘 안 써서 그렇지 사야 돼.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "채권",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "07:10",
+   "time": "07:10",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "공격수를 투입을 한다면 소스 SOX ETF를 한번 생각해 볼 수 있을 것 같아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "필라델피아 반도체지수(SOX)",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "08:16",
+   "time": "08:16",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

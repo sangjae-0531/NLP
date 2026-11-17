@@ -1,0 +1,103 @@
+{
+ "video_id": "FzHMUHEbuwY",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 376.8,
+ "usage": {
+  "prompt_tokens": 39025,
+  "completion_tokens": 581,
+  "stage1_prompt_tokens": 33396,
+  "stage1_completion_tokens": 577
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "고금리가 지속되면 지속될수록 빅테크의 시장 점유율은 더 올라갈 거 같아요",
+   "target": "빅테크",
+   "target_type": "sector",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "고금리가 지속되면 지속될수록 빅테크의 시장 점유율은 더 올라갈 거 같아요",
+   "time": "11:34",
+   "located_time": "00:03",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "국채 금리가 정점을 짓고 떨어질 소진에 있다라고 저는 보고 있고요. 다만 떨어진다 하더라도 5%대 국채금리 10년물 기준으로 평범한 국채 금리라고 받아들이기 시작한다",
+   "target": "국채 금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "국채 금리가 정점을 짓고 떨어질 소진에 있다라고 저는 보고 있고요. 다만 떨어진다 하더라도 5%대 국채금리 10년물 기준으로 평범한 국채 금리라고 받아들이기 시작한다",
+   "time": "29:12",
+   "located_time": "39:07",
+   "direction": "down",
+   "confidence": 0.6792,
+   "probs": {
+    "up": 0.3208,
+    "down": 0.6792,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "국채 금리가 폭발했는데 통상적으로 국채 금리가 우르면 당연히 자산 시장은 완전히 짓눌리잖아요. 통상적인 논리가 그렇고. 근데 왜 나스닥은 연일 최고치를 찍습니까?",
+   "target": "나스닥",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "국채 금리가 폭발했는데 통상적으로 국채 금리가 우르면 당연히 자산 시장은 완전히 짓눌리잖아요. 통상적인 논리가 그렇고. 근데 왜 나스닥은 연일 최고치를 찍습니까?",
+   "time": "11:01",
+   "located_time": "10:47",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "국채 금리가 이렇게 올라가면 부담스럽기 때문에 금으로도 코인으로도 쏠리기가 어렵죠. 기본적으로 안정적으로 무위험 자산에 투자했을 때 소위 5%를 벌 수 있는데 굳이 위험 자산에 몇 퍼센트 기대한다고 가겠습니까?",
+   "target": "국채 금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "국채 금리가 이렇게 올라가면 부담스럽기 때문에 금으로도 코인으로도 쏠리기가 어렵죠. 기본적으로 안정적으로 무위험 자산에 투자했을 때 소위 5%를 벌 수 있는데 굳이 위험 자산에 몇 퍼센트 기대한다고 가겠습니까?",
+   "time": "17:20",
+   "located_time": "17:20",
+   "direction": "down",
+   "confidence": 0.997,
+   "probs": {
+    "up": 0.0,
+    "down": 0.997,
+    "neutral": 0.0006,
+    "none": 0.0025
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  }
+ ]
+}

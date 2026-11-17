@@ -1,0 +1,82 @@
+{
+ "video_id": "xxFUfAvkvRM",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 5.2,
+ "usage": {
+  "prompt_tokens": 10174,
+  "completion_tokens": 330,
+  "stage1_prompt_tokens": 5771,
+  "stage1_completion_tokens": 327
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "AI",
+   "target": "AI 관련 주식 및 산업",
+   "target_type": "sector",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "앞으로도 AI에 대한 수요는 엄청나게 커질 거라는 생각은 변함이 없어요.",
+   "time": "02:08",
+   "located_time": "02:08",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "AI",
+   "target": "AI 관련 주식 및 산업",
+   "target_type": "sector",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "AI가 좌초되고 끝난다라는 쪽에 배팅하기보다는이 문제가 해결된 이후의 상황도 고민을 해 봐야 될 것 같은데요. 어 그렇게 하기 위해서는 다시 AI의 투자에 대한 어 모델과 인프라 쪽에 어 수요가 생기면서 회복될 수 있다라는 생각을 하는게 어떨까라는 생각이 어 듭니다.",
+   "time": "05:31",
+   "located_time": "05:28",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "AI",
+   "target": "AI 관련 주식 및 산업",
+   "target_type": "sector",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "흔들릴 수 있다라는 그런 가정을 하시고 채비를 하셔야 되는 거 같아요.이 문제가 끝나고 아예 다 망했다. 거블이 2026년 10월 달에 터졌어라고 끝나지는 않는다는 그런 생각은 하시되 흔들릴 수 있다라는 점을 감안하셔 가지고 투자 판단하시면 좋을 것 같습니다.",
+   "time": "10:36",
+   "located_time": "10:34",
+   "direction": "neutral",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 1.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  }
+ ]
+}

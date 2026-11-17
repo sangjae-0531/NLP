@@ -1,0 +1,229 @@
+{
+ "video_id": "HlcCoFd6sOM",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 14.9,
+ "usage": {
+  "prompt_tokens": 30605,
+  "completion_tokens": 833,
+  "stage1_prompt_tokens": 14822,
+  "stage1_completion_tokens": 823
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "AI",
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "침투율이 40~50% 언저리 갈 때",
+   "quote": "중요한 거는 이제 침투율이 40%에서 50% 언저리 갈 때는 투자하면 안 됩니다. 끝물이에요. 끝물.",
+   "time": "04:16",
+   "located_time": "04:16",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "유료 서비스 지금 킬러 어플리케이션으로 제일 주목받는게 에이전틱 AI잖아요",
+   "target": "에이전트 AI 관련주",
+   "target_type": "sector",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "그런 쪽에서 또 템배거 자리 나올 겁니다.",
+   "time": "05:04",
+   "located_time": "05:04",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "삼성전자 하이넥스",
+   "target": "삼성전자, SK하이닉스",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "삼성전자 하이넥스 실적 발표가 있습니다. 이제 이번 주에 어 숫자보다 컨 나오는 말이 중요하다.",
+   "time": "05:43",
+   "located_time": "05:43",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "HBM",
+   "target": "HBM",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "이게 이제 그러면 그 엔비디아한테 인상하는 가격 폭이랑 어 그러니까 그러니까 ATBM을 가져가는 데들이 좀 있잖아요. 네. 맞습니다.",
+   "time": "09:09",
+   "located_time": "09:09",
+   "direction": "none",
+   "confidence": 0.9948,
+   "probs": {
+    "up": 0.0052,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.9948
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "HBM",
+   "target": "HBM",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "내년",
+   "quote": "내년이 HBM 가격이 다시 중요해진 이유가 있어요. 왜 그러냐면 HBM 성장률이 확 올라갑니다. 내년부터.",
+   "time": "14:43",
+   "located_time": "14:43",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "PC용 디램 그 메모리 출화량",
+   "target": "PC용 디램",
+   "target_type": "commodity",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "내년",
+   "quote": "아마 많게는 PC용 디램 그 메모리 출화량을 20%까지 낮춰야 될 것 같다.",
+   "time": "21:18",
+   "located_time": "21:13",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "PC든 스마트폰이든",
+   "target": "PC, 스마트폰",
+   "target_type": "sector",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": null,
+   "quote": "소비자의 입장에서는 PC든 스마트폰이든 당분간 안 바꾸는게 좋겠다.",
+   "time": "21:47",
+   "located_time": "21:47",
+   "direction": "down",
+   "confidence": 0.9993,
+   "probs": {
+    "up": 0.0,
+    "down": 0.9993,
+    "neutral": 0.0001,
+    "none": 0.0006
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "AI 시대",
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "지금 AI 쪽에 더 관심 많이 갖는게 중요하겠다 이런 생각도 좀 드네요.",
+   "time": "22:12",
+   "located_time": "22:11",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "SK 하이닉스",
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "솔리다임 IPO 감행 여부",
+   "quote": "지금 분위기에서 과연 IPO를 감행할 거냐. 아니면 어 분위기 보고 일단 이번에는 드롭할 거냐. 이게 이제 그 단기적으로 보면 SK닉스 주가에 매우 예. 매우 중요한 이슈가 될 거 같고",
+   "time": "26:17",
+   "located_time": "26:17",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "TSMC",
+   "target": "TSMC",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "멀티플 리팅 성공하는 회사가 TSMC죠. 그렇죠. 2010년대 PR 10열배 받다가 지금 이제 30배 이상 봤죠. 예. 그게 멀티플 리레이팅 된 건데",
+   "time": "26:55",
+   "located_time": "26:53",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

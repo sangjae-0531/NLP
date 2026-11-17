@@ -1,0 +1,124 @@
+{
+ "video_id": "3WJSDNbGAqY",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 10.1,
+ "usage": {
+  "prompt_tokens": 16017,
+  "completion_tokens": 678,
+  "stage1_prompt_tokens": 9083,
+  "stage1_completion_tokens": 673
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "한국 경제 성장률",
+   "target": "한국 경제 성장률",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "한국 경제 성장률은요 지난 4월에서 7월 수정 조정할 때 1.9에서 2.6으로 상향 조정하더니 또 7월에서 10월 1분기 동안 역시 또 한번 3.3%로 2.6에서 3.3으로 큰 폭으로 상향 조정합니다",
+   "time": "15:47",
+   "located_time": "15:45",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "한국 경제 성장률",
+   "target": "한국 경제 성장률",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "27년 경제마저도 종전에는 1.9 2.1 뭐 이렇게 지지부진할 거야라고 봤던 세계 경제 흐름과는 달리 2.1에서 2.5로 어 지난 4월에서 7월 동안 상향 조정하더니 이번에 또 2.5에서 2.8%로 또 매우 강하게 상향 조정했다",
+   "time": "16:13",
+   "located_time": "16:13",
+   "direction": "up",
+   "confidence": 0.9046,
+   "probs": {
+    "up": 0.9046,
+    "down": 0.0,
+    "neutral": 0.0001,
+    "none": 0.0953
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "삼성전자 영업 이익",
+   "target": "삼성전자 영업 이익",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "삼성전자 영업 이익 발표했죠 역대급이지 않습니까 107조라는 어마어마한 영업 이익을 기록했고 그 영업 이익의 증가세도 매우 드라마틱하지 않습니까 네 이게 바로 어 AI가 불러온 돈의 영류죠",
+   "time": "21:01",
+   "located_time": "21:01",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "반도체 수출 비중",
+   "target": "반도체 수출 비중",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "반도체가 전체 수출에서 뭐 9% 정도를 차지하던 때가 있었는데 어느덧 재작년 20% 작년 24% 올해 3분기까지의 누적치로 보면 약 42%까지 올라섰습니다 그러니까 AI에이블링 고추의 수출이 굉장히 강하게 늘어나다 보니까 우리 수출과 수출을 어 견인하고 역시 수출에 기대한 우리 한국 경제 성장을 견인하고 있다라고 설명할 수 있겠습니다",
+   "time": "21:48",
+   "located_time": "21:45",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "AI 하드웨어 수출",
+   "target": "AI 하드웨어 수출",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "탑 4 AI하드웨어 exporters 한국이 여기 포함됩니다 어 AI하드웨어 혹은 아까 말씀드렸던 AING 같은 표현이라고 볼 수 있어요 그런 어 품목들을 수출하는 그런 국가들은 어 상당한 어 호재를 같이 만나니까 중동 전쟁에 충격이 없어진게 아니라 충격은 있겠지만 상방압력이 더 크게 작용하기 때문에 우리 경제도 상당한 기회를 보는 것이다라는 것이죠",
+   "time": "20:24",
+   "located_time": "20:24",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  }
+ ]
+}

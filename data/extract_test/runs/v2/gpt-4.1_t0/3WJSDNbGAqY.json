@@ -1,0 +1,57 @@
+{
+ "video_id": "3WJSDNbGAqY",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 4.7,
+ "usage": {
+  "completion_tokens": 443,
+  "prompt_tokens": 9711,
+  "total_tokens": 10154,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1280,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"한국 경제 성장률\",\"target\":\"한국 경제 성장률\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"한국 경제 성장률은요. 지난 4월에서 7월 수정 조정할 때 1.9에서 2.6으로 상향 조정하더니 또 7월에서 10월 1분기 동안 역시 또 한번 3.3%로 2.6에서 3.3으로 큰 폭으로 상향 조정합니다. 0.7% 7% 포인트 상향 조정은 실로 어마어마한 조정이라고 말씀드리고요. 심지어 27년 경제마저도 종전에는 1.9 2.1 뭐 이렇게 지지부진할 거야라고 봤던 세계 경제 흐름과는 달리 2.1에서 2.5로 어 지난 4월에서 7월 동안 상향 조정하더니 이번에 또 2.5에서 2.8%로 또 매우 강하게 상향 조정했다. 그만큼 한국 경제가 매우 견조한 흐름을 보이고 있다.\",\"time\":\"15:43\",\"confidence\":0.5},{\"target_raw\":\"반도체 수출\",\"target\":\"반도체 수출\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"반도체가 전체 수출에서 뭐 9% 정도를 차지하던 때가 있었는데 어느덧 재작년 20% 작년 24% 올해 3분기까지의 누적치로 보면 약 42%까지 올라섰습니다. 그러니까 AI에이블링 고추의 수출이 굉장히 강하게 늘어나다 보니까 우리 수출과 수출을 어 견인하고 역시 수출에 기대한 우리 한국 경제 성장을 견인하고 있다라고 설명할 수 있겠습니다.\",\"time\":\"21:45\",\"confidence\":0.6}]}",
+ "calls": [
+  {
+   "target_raw": "한국 경제 성장률",
+   "target": "한국 경제 성장률",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "한국 경제 성장률은요. 지난 4월에서 7월 수정 조정할 때 1.9에서 2.6으로 상향 조정하더니 또 7월에서 10월 1분기 동안 역시 또 한번 3.3%로 2.6에서 3.3으로 큰 폭으로 상향 조정합니다. 0.7% 7% 포인트 상향 조정은 실로 어마어마한 조정이라고 말씀드리고요. 심지어 27년 경제마저도 종전에는 1.9 2.1 뭐 이렇게 지지부진할 거야라고 봤던 세계 경제 흐름과는 달리 2.1에서 2.5로 어 지난 4월에서 7월 동안 상향 조정하더니 이번에 또 2.5에서 2.8%로 또 매우 강하게 상향 조정했다. 그만큼 한국 경제가 매우 견조한 흐름을 보이고 있다.",
+   "time": "15:43",
+   "confidence": 0.5
+  },
+  {
+   "target_raw": "반도체 수출",
+   "target": "반도체 수출",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "반도체가 전체 수출에서 뭐 9% 정도를 차지하던 때가 있었는데 어느덧 재작년 20% 작년 24% 올해 3분기까지의 누적치로 보면 약 42%까지 올라섰습니다. 그러니까 AI에이블링 고추의 수출이 굉장히 강하게 늘어나다 보니까 우리 수출과 수출을 어 견인하고 역시 수출에 기대한 우리 한국 경제 성장을 견인하고 있다라고 설명할 수 있겠습니다.",
+   "time": "21:45",
+   "confidence": 0.6
+  }
+ ]
+}

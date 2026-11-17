@@ -1,0 +1,18 @@
+{
+ "video_id": "kEEI9LxQxtc",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 0.9,
+ "usage": {
+  "prompt_tokens": 9156,
+  "completion_tokens": 5,
+  "stage1_prompt_tokens": 9156,
+  "stage1_completion_tokens": 5
+ },
+ "finish_reason": "stop",
+ "calls": []
+}

@@ -1,0 +1,69 @@
+{
+ "video_id": "UTOJ4uLE4h4",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 4.8,
+ "usage": {
+  "completion_tokens": 281,
+  "prompt_tokens": 10428,
+  "total_tokens": 10709,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"한국은행이 필요 없어질 수도\",\"target\":\"한국은행\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"저는 뭐 아주 좀 강하게 말씀드리면 한국은행이 필요 없어진다. 이렇게 쓸게요.\",\"time\":\"13:14\",\"confidence\":0.9},{\"target_raw\":\"미국 AI 주식 특히 이제 반도체 섹터가 거의 한 2, 30% 상승했습니다네\",\"target\":\"미국 AI 반도체 섹터\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null,\"quote\":\"최근에 아마 제가 알기로 미국 AI 주식 특히 이제 반도체 섹터가 거의 한 2, 30% 상승했습니다네\",\"time\":\"17:01\",\"confidence\":0.8},{\"target_raw\":\"삼성전자 하이닉스밖에 없었어요\",\"target\":\"삼성전자, SK하이닉스\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null,\"quote\":\"코스피에서 보면 올라가는 종목이 거의 삼성전자 하이닉스밖에 없었어요.\",\"time\":\"17:19\",\"confidence\":0.7}]}",
+ "calls": [
+  {
+   "target_raw": "한국은행이 필요 없어질 수도",
+   "target": "한국은행",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "저는 뭐 아주 좀 강하게 말씀드리면 한국은행이 필요 없어진다. 이렇게 쓸게요.",
+   "time": "13:14",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "미국 AI 주식 특히 이제 반도체 섹터가 거의 한 2, 30% 상승했습니다네",
+   "target": "미국 AI 반도체 섹터",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "최근에 아마 제가 알기로 미국 AI 주식 특히 이제 반도체 섹터가 거의 한 2, 30% 상승했습니다네",
+   "time": "17:01",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "삼성전자 하이닉스밖에 없었어요",
+   "target": "삼성전자, SK하이닉스",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "코스피에서 보면 올라가는 종목이 거의 삼성전자 하이닉스밖에 없었어요.",
+   "time": "17:19",
+   "confidence": 0.7
+  }
+ ]
+}

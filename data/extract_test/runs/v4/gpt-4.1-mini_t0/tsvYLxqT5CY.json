@@ -1,0 +1,68 @@
+{
+ "video_id": "tsvYLxqT5CY",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v4",
+ "seconds": 4.8,
+ "usage": {
+  "completion_tokens": 225,
+  "prompt_tokens": 5160,
+  "total_tokens": 5385,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1280,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 6302,
+ "raw": "{\"calls\":[{\"quote\":\"메타의 아 잉여 현금 흐름이 쪼그라들다 못해 마이너스로 천원됐다.이 이 부분이 우리 삼성전자나 SK 하이닉스 입장에서는 좀 뼈 아프게 느껴지는 그런 실적 발표가 아니었을까\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"stock\",\"target\":\"삼성전자\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"메타의 아 잉여 현금 흐름이 쪼그라들다 못해 마이너스로 천원됐다.이 이 부분이 우리 삼성전자나 SK 하이닉스 입장에서는 좀 뼈 아프게 느껴지는 그런 실적 발표가 아니었을까\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"stock\",\"target\":\"SK하이닉스\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "메타의 아 잉여 현금 흐름이 쪼그라들다 못해 마이너스로 천원됐다.이 이 부분이 우리 삼성전자나 SK 하이닉스 입장에서는 좀 뼈 아프게 느껴지는 그런 실적 발표가 아니었을까",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "stock",
+   "target": "삼성전자",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "15:16",
+   "time": "15:16",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "메타의 아 잉여 현금 흐름이 쪼그라들다 못해 마이너스로 천원됐다.이 이 부분이 우리 삼성전자나 SK 하이닉스 입장에서는 좀 뼈 아프게 느껴지는 그런 실적 발표가 아니었을까",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "stock",
+   "target": "SK하이닉스",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "15:16",
+   "time": "15:16",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  }
+ ]
+}

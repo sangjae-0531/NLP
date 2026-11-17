@@ -1,0 +1,70 @@
+{
+ "video_id": "S67uM3ungJo",
+ "run": "gpt-5-mini_low",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07",
+  "reasoning_effort": "low"
+ },
+ "prompt_version": "v5",
+ "seconds": 11.7,
+ "usage": {
+  "completion_tokens": 1144,
+  "prompt_tokens": 7174,
+  "total_tokens": 8318,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 960,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1664,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 9039,
+ "raw": "{\"calls\":[{\"quote\":\"전 시간 문제라고 봐요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"창신 메모리\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그다음에 이따 궤도에 올라서면 저는 SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요.\\n더 빨리 안 가면.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"SK하이닉스\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "전 시간 문제라고 봐요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "창신 메모리",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "05:39",
+   "time": "05:39",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그다음에 이따 궤도에 올라서면 저는 SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요.\n더 빨리 안 가면.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "05:41",
+   "time": "05:41",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "video_id": "B42x1t5SD3k",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 16.5,
+ "usage": {
+  "completion_tokens": 390,
+  "prompt_tokens": 9418,
+  "total_tokens": 9808,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"삼성전자\",\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"short\",\"condition\":\"유동성이 마르면 분할 매도\",\"quote\":\"지금 유동성은 상당히 위기라고 좀 보고 있거든요. 그래서 비중을 좀 축소해 두는게 지금 맞지 않았나라고 보고 있습니다.\",\"time\":\"05:18\",\"confidence\":0.9},{\"target_raw\":\"SK 하이닉스\",\"target\":\"SK 하이닉스\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"short\",\"condition\":\"유동성이 마르면 분할 매도\",\"quote\":\"지금 유동성은 상당히 위기라고 좀 보고 있거든요. 그래서 비중을 좀 축소해 두는게 지금 맞지 않았나라고 보고 있습니다.\",\"time\":\"05:18\",\"confidence\":0.9},{\"target_raw\":\"금리\",\"target\":\"기준금리\",\"target_type\":\"rate\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"전쟁이 끝나면 금리가 내려갈 거다라는 그 시기는 지났다고 좀 보고 있습니다.\",\"quote\":\"전쟁이 끝나면은 금리가 내려갈 거다라는 그 시기는 지났다고 좀 보고 있습니다.\",\"time\":\"04:45\",\"confidence\":0.7},{\"target_raw\":\"국제 유가\",\"target\":\"국제 유가\",\"target_type\":\"commodity\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":\"2027년에는 국제 유가 상승률이 0%가 된다\",\"quote\":\"27년이 되면 확실히 떨어진다라고 의견 드리겠습니다. 왜 그러냐면 이건 산수입니다.\",\"time\":\"14:02\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "삼성전자",
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": "유동성이 마르면 분할 매도",
+   "quote": "지금 유동성은 상당히 위기라고 좀 보고 있거든요. 그래서 비중을 좀 축소해 두는게 지금 맞지 않았나라고 보고 있습니다.",
+   "time": "05:18",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "SK 하이닉스",
+   "target": "SK 하이닉스",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": "유동성이 마르면 분할 매도",
+   "quote": "지금 유동성은 상당히 위기라고 좀 보고 있거든요. 그래서 비중을 좀 축소해 두는게 지금 맞지 않았나라고 보고 있습니다.",
+   "time": "05:18",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "전쟁이 끝나면 금리가 내려갈 거다라는 그 시기는 지났다고 좀 보고 있습니다.",
+   "quote": "전쟁이 끝나면은 금리가 내려갈 거다라는 그 시기는 지났다고 좀 보고 있습니다.",
+   "time": "04:45",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "국제 유가",
+   "target": "국제 유가",
+   "target_type": "commodity",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "2027년에는 국제 유가 상승률이 0%가 된다",
+   "quote": "27년이 되면 확실히 떨어진다라고 의견 드리겠습니다. 왜 그러냐면 이건 산수입니다.",
+   "time": "14:02",
+   "confidence": 0.9
+  }
+ ]
+}

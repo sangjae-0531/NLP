@@ -1,0 +1,88 @@
+{
+ "video_id": "LOYNR8Z9J38",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 5.2,
+ "usage": {
+  "completion_tokens": 266,
+  "prompt_tokens": 10606,
+  "total_tokens": 10872,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 15283,
+ "raw": "{\"calls\":[{\"quote\":\"JP 모건에서 비트코인이 향후 10년간 연평균 10% 10% 이상항에 수익률을 낼 것으로 전망하면서 미국 주식이나 채권 금보다 어상 수익률이 더 높을 것이다.\",\"is_forward\":true,\"is_own_view\":false,\"is_price_view\":true,\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"비트코인은 투기나 투자 대상이 아닌 거 같아요. 비축과 저축의 대상입니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"플리아트가 아닌 비트코인을 지금 저축하고 계시면은 4년 후에 여러분 인생이 많이 달라져 있을 것 같습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"long\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "JP 모건에서 비트코인이 향후 10년간 연평균 10% 10% 이상항에 수익률을 낼 것으로 전망하면서 미국 주식이나 채권 금보다 어상 수익률이 더 높을 것이다.",
+   "is_forward": true,
+   "is_own_view": false,
+   "is_price_view": true,
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "28:11",
+   "time": "28:11",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "비트코인은 투기나 투자 대상이 아닌 거 같아요. 비축과 저축의 대상입니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "00:02",
+   "time": "00:02",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "플리아트가 아닌 비트코인을 지금 저축하고 계시면은 4년 후에 여러분 인생이 많이 달라져 있을 것 같습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "31:09",
+   "time": "31:09",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "video_id": "tsvYLxqT5CY",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 6.8,
+ "usage": {
+  "completion_tokens": 158,
+  "prompt_tokens": 7374,
+  "total_tokens": 7532,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"메타\",\"target\":\"메타\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"마이너스 잉여 현금 흐름으로 전환됐다\",\"quote\":\"잉여 현금 흐름이 쪼그라들다 못해 마이너스로 천원됐다\",\"time\":\"15:20\",\"confidence\":0.9},{\"target_raw\":\"테슬라\",\"target\":\"테슬라\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"어닝 서프라이즈\",\"quote\":\"어닝 서프라이즈 맞습니다\",\"time\":\"10:27\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "메타",
+   "target": "메타",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "마이너스 잉여 현금 흐름으로 전환됐다",
+   "quote": "잉여 현금 흐름이 쪼그라들다 못해 마이너스로 천원됐다",
+   "time": "15:20",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "어닝 서프라이즈",
+   "quote": "어닝 서프라이즈 맞습니다",
+   "time": "10:27",
+   "confidence": 0.9
+  }
+ ]
+}

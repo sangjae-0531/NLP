@@ -1,0 +1,45 @@
+{
+ "video_id": "xxFUfAvkvRM",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 2.2,
+ "usage": {
+  "completion_tokens": 162,
+  "prompt_tokens": 6399,
+  "total_tokens": 6561,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"AI\",\"target\":\"AI 관련주\",\"target_type\":\"sector\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"AI가 끝난 건 아니라고 저는 생각하고요. 하지만 이것이 아무 문제가 없는 것도 아닙니다. 그래서 흔들릴 수 있다라는 그런 가정을 하시고 채비를 하셔야 되는 거 같아요.이 문제가 끝나고 아예 다 망했다. 거블이 2026년 10월 달에 터졌어라고 끝나지는 않는다는 그런 생각은 하시되 흔들릴 수 있다라는 점을 감안하셔 가지고 투자 판단하시면 좋을 것 같습니다.\",\"time\":\"10:28\",\"confidence\":0.5}]}",
+ "calls": [
+  {
+   "target_raw": "AI",
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "AI가 끝난 건 아니라고 저는 생각하고요. 하지만 이것이 아무 문제가 없는 것도 아닙니다. 그래서 흔들릴 수 있다라는 그런 가정을 하시고 채비를 하셔야 되는 거 같아요.이 문제가 끝나고 아예 다 망했다. 거블이 2026년 10월 달에 터졌어라고 끝나지는 않는다는 그런 생각은 하시되 흔들릴 수 있다라는 점을 감안하셔 가지고 투자 판단하시면 좋을 것 같습니다.",
+   "time": "10:28",
+   "confidence": 0.5
+  }
+ ]
+}

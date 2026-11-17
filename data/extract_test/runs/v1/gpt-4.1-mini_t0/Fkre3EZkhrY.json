@@ -1,0 +1,81 @@
+{
+ "video_id": "Fkre3EZkhrY",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v1",
+ "seconds": 10.4,
+ "usage": {
+  "completion_tokens": 652,
+  "prompt_tokens": 10125,
+  "total_tokens": 10777,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"비트코인 가격\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"금감 내려가는데 비트코인 가격은 지금 올라가고 있거든요 8월부터 네 어 이거 좀 이상하지 않나? 음 그래서 보통 원래 우리가 알고 있던 상식대로라면 비트코인도 가격이 좀 주춤해야 되는데 어쨌든 반등을 하고 있다\",\"time\":\"00:00\",\"confidence\":0.9},{\"target_raw\":\"나스닥과 SP\",\"target\":\"나스닥과 S&P500\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"특히 이렇게 국채 금리가 높아져 있는 상황에서 저는 나스닥과 SP를 좀 많이 주목을 했는데 충분히 퍼포먼스를 내주고 있는 기업들에게만 돈이 몰리고 있는 모습인 거죠 오로지이 AI 폼들만 이런 높은 국채 금리에도 불구하고 그 이상의 영업 이익률이나 매출 신장률을 가지고 있기 때문에 계속 발표하고 있기 때문에 거기에 기대를 걸고 그쪽으로만 돈이 이 몰리고 있는 모습이다\",\"time\":\"04:46\",\"confidence\":0.9},{\"target_raw\":\"비트코인 가격\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"8월 19일 이후\",\"quote\":\"8월에 그렇게 얘기했지만 9월에 무산이 최종적으로 됐죠 통과가 안 됐는데 예 그때 시장에서는 이거를 어떤 메시지로 받아들였었던 것 같아요 스테이블 코인이라는게 굉장히 중요하구나 얘기를 좀 받아들였던 거 같아요 근데 실제로 그 이후에 비트코인 가격이 거의 30% 올랐습니다\",\"time\":\"08:23\",\"confidence\":0.95},{\"target_raw\":\"스테이블 코인\",\"target\":\"스테이블 코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"스테이블 코인을 확산시켜야 된다는 어떤 트럼프 정부의 기존은 확실한 거 같고 그러면 그 방법을 어떻게 할 것이냐 뭐이 유동성을 늘리는데 있어서는 한계가 분명히 있는 거 같고요 금리 인하라든지 뭐 이런 것들은 한계가 있는 거 같고 그러면 스테이블 코인을 늘리기 위해서는 그러면 스테이블 코인이 쓰여지는 그 새로운 수요처를 또 만들어 내야 되는데 그게 뭐냐라고 했을 때 그동안에 없던네 이제 혁심 연제 제도를 통해서 미국의 증시로 끌어당기겠다는 거죠\",\"time\":\"13:12\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "비트코인 가격",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "금감 내려가는데 비트코인 가격은 지금 올라가고 있거든요 8월부터 네 어 이거 좀 이상하지 않나? 음 그래서 보통 원래 우리가 알고 있던 상식대로라면 비트코인도 가격이 좀 주춤해야 되는데 어쨌든 반등을 하고 있다",
+   "time": "00:00",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "나스닥과 SP",
+   "target": "나스닥과 S&P500",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "특히 이렇게 국채 금리가 높아져 있는 상황에서 저는 나스닥과 SP를 좀 많이 주목을 했는데 충분히 퍼포먼스를 내주고 있는 기업들에게만 돈이 몰리고 있는 모습인 거죠 오로지이 AI 폼들만 이런 높은 국채 금리에도 불구하고 그 이상의 영업 이익률이나 매출 신장률을 가지고 있기 때문에 계속 발표하고 있기 때문에 거기에 기대를 걸고 그쪽으로만 돈이 이 몰리고 있는 모습이다",
+   "time": "04:46",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "비트코인 가격",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "8월 19일 이후",
+   "quote": "8월에 그렇게 얘기했지만 9월에 무산이 최종적으로 됐죠 통과가 안 됐는데 예 그때 시장에서는 이거를 어떤 메시지로 받아들였었던 것 같아요 스테이블 코인이라는게 굉장히 중요하구나 얘기를 좀 받아들였던 거 같아요 근데 실제로 그 이후에 비트코인 가격이 거의 30% 올랐습니다",
+   "time": "08:23",
+   "confidence": 0.95
+  },
+  {
+   "target_raw": "스테이블 코인",
+   "target": "스테이블 코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "스테이블 코인을 확산시켜야 된다는 어떤 트럼프 정부의 기존은 확실한 거 같고 그러면 그 방법을 어떻게 할 것이냐 뭐이 유동성을 늘리는데 있어서는 한계가 분명히 있는 거 같고요 금리 인하라든지 뭐 이런 것들은 한계가 있는 거 같고 그러면 스테이블 코인을 늘리기 위해서는 그러면 스테이블 코인이 쓰여지는 그 새로운 수요처를 또 만들어 내야 되는데 그게 뭐냐라고 했을 때 그동안에 없던네 이제 혁심 연제 제도를 통해서 미국의 증시로 끌어당기겠다는 거죠",
+   "time": "13:12",
+   "confidence": 0.9
+  }
+ ]
+}

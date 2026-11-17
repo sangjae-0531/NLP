@@ -1,0 +1,82 @@
+{
+ "video_id": "LOYNR8Z9J38",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 5.9,
+ "usage": {
+  "prompt_tokens": 19168,
+  "completion_tokens": 276,
+  "stage1_prompt_tokens": 14971,
+  "stage1_completion_tokens": 273
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "비트코인을 지금 저축하고 계시면은 4년 후에 어 여러분 인생이 많이 달라져 있을 것 같습니다",
+   "time": "00:27",
+   "located_time": "00:27",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "JP 모건에서 비트코인이 향후 10년간 연평균 10% 10% 이상항에 수익률을 낼 것으로 전망하면서 미국 주식이나 채권 금보다 어상 수익률이 더 높을 것이다",
+   "time": "28:08",
+   "located_time": "28:08",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "quote": "비트코인을 갖다가 저축하셔야 되고 상품 허회 시대가 진짜로 열린 거 같아요 플리아트가 아닌 비트코인을 지금 저축하고 계시면은 4년 후에 어 여러분 인생이 많이 달라져 있을 것 같습니다",
+   "time": "31:04",
+   "located_time": "31:04",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  }
+ ]
+}

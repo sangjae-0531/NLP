@@ -1,0 +1,145 @@
+{
+ "video_id": "1vRprxmeA6Q",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 10.5,
+ "usage": {
+  "prompt_tokens": 32629,
+  "completion_tokens": 1063,
+  "stage1_prompt_tokens": 22469,
+  "stage1_completion_tokens": 1057
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "사람들이 다 열강하면서 주가가 쫙 올라가게 되고 미래가 올 것처럼 얘기를 했었죠. 그런 다음에 결국엔 어떤 일이 일어났죠? FSD가 결국엔 이제 UN슈퍼바이드 FSD라고 하는 거. 그니까 사람이 아예 손 놓고 앞에도 안 보고 감독도 안 해도 되는 FSD가 이제 나오고 있단 말이에요. 그래서 엄청나게 이제 결국엔 딜레이가 되니까 하입이 결국엔 빠질 수밖에 없었던 거예요. 하입이 쭉 빠져서 결국엔 주가가 뭐 반에 반토마까지 가게 되었고 올라갔었을 때는 지금 주가 기준으로 이제 400불까지도 올라갔었거든요. 그렇게 이제 올라갔다가 다시 쭉 빠져서 100불 때까지도 빠졌었고 그런 다음에 이제 그 어려운 시간을 다 겪고 겪어서 지금 어떻게 보면은 꾸준히 FSD가 발전을 해 온 거죠. 그죠속까지 계속 가고 있는 거고 요번 9월 달에 이제 드디어 사이버캡이라고 하는 스티어링과 이제 페달 박스가 아예 없는 그니까 운전자가 아예 없는 un슈퍼바이드 FSD로 운전이 되는 그런 차가 대중이 지금 현재 사용할 수 있어요. 지금 어 이호석 대표님이 텍사스 어스틴에 가셔 가지고서는 그 테슬라 로보택시 앱을 다운받으시면은 호출하셔서 돈을 내고 바로 타 보실 수 있습니다. 그니까 더 이상 미래가 아니에요. 이미 지금 이미 와 있는 거죠.",
+   "time": "13:14",
+   "located_time": "12:50",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "스페이스 X와 합병하게 된다면",
+   "quote": "결국엔 스페이스 X랑 만약에 테슬라가 진짜 합병하게 된다라고 한다면은 그때부터는 사실 뭐 회사 이름은 뭘로 갈지 모르겠지만 그때 이제 주가가 높은 놈 이름을 따라갈 가능성이 [웃음]",
+   "time": "34:06",
+   "located_time": "34:05",
+   "direction": "none",
+   "confidence": 0.9924,
+   "probs": {
+    "up": 0.0076,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.9924
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "엔비디아",
+   "target": "엔비디아",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "생산성은 쟤네들이 지금 좋아지고 있거든. 엔비디아가 좋아지고 있고 오픈 AI가 좋아지고 [웃음] 있거든. 왜냐면 얘네들은 GPU 싸게 할 수 있으니까 이게 오늘 이야기할 버티컬 인티그레이션 연결되는 거 같은데",
+   "time": "11:15",
+   "located_time": "11:12",
+   "direction": "up",
+   "confidence": 0.9957,
+   "probs": {
+    "up": 0.9957,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0043
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "삼성전자",
+   "target": "삼성전자",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "삼성전자만 해도 이렇게 건물을 옮겨 다니면서 이렇게 아마 제가 만드는 걸로 알고 있는데 근데 그거를 모든 건물을 하나에다 짓겠다라는 걸 이게 약간 기가 팩토리를 반도체 버전으로 하겠다 뭐 이런 느낌이네요. 그죠? 그렇죠.",
+   "time": "27:20",
+   "located_time": "27:16",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "마이크론",
+   "target": "마이크론",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "내가 그냥 봤는데 마이크론도 그렇고 하이닉스도 그렇고 삼성전도 그렇고이이 미래가 이게 뭐 어마어마한데 쟤님 왜 저러고 있냐 증소를 뭐 더하고 막 이래도 모자를 방국에 내가 해야지 이렇게 해 버리면서 돈을 더 당겨서라도 하고 이런 그 소위 말하는 원래 있었던 레거이 있는 회사들한테 메디가 와 가지고 그냥이야 이러는 느낌이네요.",
+   "time": "30:48",
+   "located_time": "30:46",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "하이닉스",
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "내가 그냥 봤는데 마이크론도 그렇고 하이닉스도 그렇고 삼성전도 그렇고이이 미래가 이게 뭐 어마어마한데 쟤님 왜 저러고 있냐 증소를 뭐 더하고 막 이래도 모자를 방국에 내가 해야지 이렇게 해 버리면서 돈을 더 당겨서라도 하고 이런 그 소위 말하는 원래 있었던 레거이 있는 회사들한테 메디가 와 가지고 그냥이야 이러는 느낌이네요.",
+   "time": "30:48",
+   "located_time": "30:46",
+   "direction": "up",
+   "confidence": 0.9999,
+   "probs": {
+    "up": 0.9999,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0001
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  }
+ ]
+}

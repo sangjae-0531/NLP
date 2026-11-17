@@ -1,0 +1,117 @@
+{
+ "video_id": "UTOJ4uLE4h4",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v1",
+ "seconds": 15.2,
+ "usage": {
+  "completion_tokens": 1118,
+  "prompt_tokens": 10078,
+  "total_tokens": 11196,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"한국은행\",\"target\":\"한국은행\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"아주 좀 강하게 말씀드리면 한국은행이 필요 없어진다. 금리 결정을 하면 뭐 합니까? 우리나라는 달러를 쓰고 있는데 미국의 금리 결정에 따라서 우리나라가 좌지 유지되는 거.\",\"time\":\"00:24\",\"confidence\":0.95},{\"target_raw\":\"달러 스테이블 코인\",\"target\":\"달러 스테이블 코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"달러 스테이블 코인이 확산할 것은 거의 정해져 있는 것이다. 아마 공감하실 겁니다.\",\"time\":\"00:47\",\"confidence\":0.9},{\"target_raw\":\"원화 스테이블 코인\",\"target\":\"원화 스테이블 코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"원화 스테이블 코인도 얘기가 나오는 것이죠. 그래서 원화 스테이블 코인을 한국에서 쓸 수 있지만 이게 약간 꿈 같은 얘기기지만 우리나라의 좀 우호적인 해외 국가에서도 우리말을 한글을 수출하듯이 이제 원화를 수출할 수 있는 뭐 그런 계기도 만들고 그런 행위를 통해서 달러 스테이블 코인의 어떤 좀 전방위적인 공습을 우리 자체로도 뭔가 좀 이렇게 막는 어떤 계기를 만들어야 되지 않나 그런 생각\",\"time\":\"04:38\",\"confidence\":0.85},{\"target_raw\":\"한국 주식 시장\",\"target\":\"한국 주식 시장\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"우리나라 기업들이 과연 한국의 주식 시장에 대해서 매력적으로 생각을 할까? 그런 측면에서도 저는 굉장히이 제도가 만약에 자리 잡게 되면 좀 두고 봐야 되겠습니다만 우리나라 산업에 굉장히 큰 타격을 가져오지 않을까?\",\"time\":\"18:49\",\"confidence\":0.9},{\"target_raw\":\"한국 기업들\",\"target\":\"한국 기업\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"결국에는 한국의 세수를 내야 되는 기업들이 굳이 한국에서 내지 않고 미국으로 다 이전하게 되는 거죠. 돈은 한국에서 버는데 거기에 대한 자본세나 아니면 자본 관련된 비용들은 다 미국에서 내게 되는 거죠. 그렇게 되면 우리나라 기업들이 하나 둘씩 이제 미국으로 떠나게 되고 통화의 종류도 달러로 이제 점점점 늘어나게 되면 과연 우리나라가 설자리가 있을까?\",\"time\":\"19:10\",\"confidence\":0.9},{\"target_raw\":\"달러\",\"target\":\"달러\",\"target_type\":\"fx\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"우리나라는 원화를 잃게 되고 달러를 의존하게 된다. 그러면 우리나라는 우리나라의 경기 상황과 우리나라는 우리나라의 물가 상황 또 부동산 상황 이런 것을 봐가면서 적절한 금리 결정을 해야 되는 거죠. 우리의 물가 상황과 경기와 부동산과 금융불안 여부를 진단하면서 적절한 금리를 채택해 나가는게 한국은행 금통위의 역할인 거죠. 근데 금리 결정을 하면 뭐 합니까? 우리나라는 달러를 쓰고 있는데요. 그니까 원화 가치를 결정짓는게 금리 결정인데 원화를 아무도 안 쓰고 달러를 쓰고 있으면 한국은행의 통화정책 자체가 무의해지는 거죠.\",\"time\":\"14:24\",\"confidence\":0.95},{\"target_raw\":\"미국 금리 결정\",\"target\":\"미국 금리 결정\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"반대로 생각해 보면 미국의 금리 결정에 따라서 우리나라가 좌지 유지되는 거예요. 우리나라는 예를 들면 금리를 제로화하면 안 되는데 예를 들어서 물가 상황이 너무 폭등하는 중이어서 금리를 제로워하면 안 되는데 미국은 미국 경제를 생각해서 제로워화하는데 우리나라 같이 휘둘리는 거고 반대로 우리는 5.5%의 5%의 기준 금리를 받아들일 만한 그런 경기 상황이 아닌데 미국 경제만 막 이렇게 어 미국 예외주의스럽게 막 날아가요. 그러니까 미국 경제가 호조하고 견조하고 이러니까 금리도 높게 채택해 나가요. 근데 우리는 그 금리를 받아들일 만한 경제 여건이 아닌데 사정이 아닌데 그러면 미국의 금리 결정에 따라서 마치 우리나라 한 주처럼 하나의 주처럼 같이 작동된다는 거죠.\",\"time\":\"14:53\",\"confidence\":0.95}]}",
+ "calls": [
+  {
+   "target_raw": "한국은행",
+   "target": "한국은행",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "아주 좀 강하게 말씀드리면 한국은행이 필요 없어진다. 금리 결정을 하면 뭐 합니까? 우리나라는 달러를 쓰고 있는데 미국의 금리 결정에 따라서 우리나라가 좌지 유지되는 거.",
+   "time": "00:24",
+   "confidence": 0.95
+  },
+  {
+   "target_raw": "달러 스테이블 코인",
+   "target": "달러 스테이블 코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "달러 스테이블 코인이 확산할 것은 거의 정해져 있는 것이다. 아마 공감하실 겁니다.",
+   "time": "00:47",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "원화 스테이블 코인",
+   "target": "원화 스테이블 코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "원화 스테이블 코인도 얘기가 나오는 것이죠. 그래서 원화 스테이블 코인을 한국에서 쓸 수 있지만 이게 약간 꿈 같은 얘기기지만 우리나라의 좀 우호적인 해외 국가에서도 우리말을 한글을 수출하듯이 이제 원화를 수출할 수 있는 뭐 그런 계기도 만들고 그런 행위를 통해서 달러 스테이블 코인의 어떤 좀 전방위적인 공습을 우리 자체로도 뭔가 좀 이렇게 막는 어떤 계기를 만들어야 되지 않나 그런 생각",
+   "time": "04:38",
+   "confidence": 0.85
+  },
+  {
+   "target_raw": "한국 주식 시장",
+   "target": "한국 주식 시장",
+   "target_type": "other",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "우리나라 기업들이 과연 한국의 주식 시장에 대해서 매력적으로 생각을 할까? 그런 측면에서도 저는 굉장히이 제도가 만약에 자리 잡게 되면 좀 두고 봐야 되겠습니다만 우리나라 산업에 굉장히 큰 타격을 가져오지 않을까?",
+   "time": "18:49",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "한국 기업들",
+   "target": "한국 기업",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "결국에는 한국의 세수를 내야 되는 기업들이 굳이 한국에서 내지 않고 미국으로 다 이전하게 되는 거죠. 돈은 한국에서 버는데 거기에 대한 자본세나 아니면 자본 관련된 비용들은 다 미국에서 내게 되는 거죠. 그렇게 되면 우리나라 기업들이 하나 둘씩 이제 미국으로 떠나게 되고 통화의 종류도 달러로 이제 점점점 늘어나게 되면 과연 우리나라가 설자리가 있을까?",
+   "time": "19:10",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "달러",
+   "target": "달러",
+   "target_type": "fx",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "우리나라는 원화를 잃게 되고 달러를 의존하게 된다. 그러면 우리나라는 우리나라의 경기 상황과 우리나라는 우리나라의 물가 상황 또 부동산 상황 이런 것을 봐가면서 적절한 금리 결정을 해야 되는 거죠. 우리의 물가 상황과 경기와 부동산과 금융불안 여부를 진단하면서 적절한 금리를 채택해 나가는게 한국은행 금통위의 역할인 거죠. 근데 금리 결정을 하면 뭐 합니까? 우리나라는 달러를 쓰고 있는데요. 그니까 원화 가치를 결정짓는게 금리 결정인데 원화를 아무도 안 쓰고 달러를 쓰고 있으면 한국은행의 통화정책 자체가 무의해지는 거죠.",
+   "time": "14:24",
+   "confidence": 0.95
+  },
+  {
+   "target_raw": "미국 금리 결정",
+   "target": "미국 금리 결정",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "반대로 생각해 보면 미국의 금리 결정에 따라서 우리나라가 좌지 유지되는 거예요. 우리나라는 예를 들면 금리를 제로화하면 안 되는데 예를 들어서 물가 상황이 너무 폭등하는 중이어서 금리를 제로워하면 안 되는데 미국은 미국 경제를 생각해서 제로워화하는데 우리나라 같이 휘둘리는 거고 반대로 우리는 5.5%의 5%의 기준 금리를 받아들일 만한 그런 경기 상황이 아닌데 미국 경제만 막 이렇게 어 미국 예외주의스럽게 막 날아가요. 그러니까 미국 경제가 호조하고 견조하고 이러니까 금리도 높게 채택해 나가요. 근데 우리는 그 금리를 받아들일 만한 경제 여건이 아닌데 사정이 아닌데 그러면 미국의 금리 결정에 따라서 마치 우리나라 한 주처럼 하나의 주처럼 같이 작동된다는 거죠.",
+   "time": "14:53",
+   "confidence": 0.95
+  }
+ ]
+}

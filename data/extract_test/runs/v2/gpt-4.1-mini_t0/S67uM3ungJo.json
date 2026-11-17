@@ -1,0 +1,69 @@
+{
+ "video_id": "S67uM3ungJo",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 6.2,
+ "usage": {
+  "completion_tokens": 476,
+  "prompt_tokens": 10329,
+  "total_tokens": 10805,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"창신 메모리\",\"target\":\"창신 메모리\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"창신 메모리가 전체 디램 시장에서 올해 2분기 12% 뭐 이렇게 옵니다. 그만큼 우리나라의 시장 점유율이 디램 시장 점유율이 3전직스 앞에서 24년 1분기 75% 25년 1분기 70% 26년 2분기 63% 제 팩트만 여러분께 보여 드립니다.이 숫자를 잊을 수가 없어요. 제가 너무 충격적이어서요. 그러니까 이런 과정에서 아직도 뭐 중국이 넘어설 수 없다라고 가정하기보다 넘어설 수 있다. 음라고 가정하고 대응책을 고민하는게 맞지 않을까?\",\"time\":\"15:03\",\"confidence\":0.9},{\"target_raw\":\"SK 하이닉스\",\"target\":\"SK 하이닉스\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"더 빨리 안 가면\",\"quote\":\"이따 궤도에 올라서면 저는 SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요. 더 빨리 안 가면. 그래서 시간 문제라고 저는 봐요.\",\"time\":\"15:44\",\"confidence\":0.9},{\"target_raw\":\"크립토 시장\",\"target\":\"크립토 시장\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"그런 의미에서 우리가 또 빼놓지 않고 봐야 될 영역이 크립토 시장입니다. 근데 지금의 크립토 시장의 특히 미국 시장 중심으로 굉장히 급격한 변화가 있는데 SEC의 행방 특히 토큰화된 주식 거래가 가능하게 만드는 이런 제도적 장치를 도입하는 것 이게 실제 어떤 변화를 가져올 거라고 생각하시는지 좀 궁금해집니다.\",\"time\":\"19:53\",\"confidence\":0.7}]}",
+ "calls": [
+  {
+   "target_raw": "창신 메모리",
+   "target": "창신 메모리",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "창신 메모리가 전체 디램 시장에서 올해 2분기 12% 뭐 이렇게 옵니다. 그만큼 우리나라의 시장 점유율이 디램 시장 점유율이 3전직스 앞에서 24년 1분기 75% 25년 1분기 70% 26년 2분기 63% 제 팩트만 여러분께 보여 드립니다.이 숫자를 잊을 수가 없어요. 제가 너무 충격적이어서요. 그러니까 이런 과정에서 아직도 뭐 중국이 넘어설 수 없다라고 가정하기보다 넘어설 수 있다. 음라고 가정하고 대응책을 고민하는게 맞지 않을까?",
+   "time": "15:03",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "SK 하이닉스",
+   "target": "SK 하이닉스",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "더 빨리 안 가면",
+   "quote": "이따 궤도에 올라서면 저는 SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요. 더 빨리 안 가면. 그래서 시간 문제라고 저는 봐요.",
+   "time": "15:44",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "크립토 시장",
+   "target": "크립토 시장",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "그런 의미에서 우리가 또 빼놓지 않고 봐야 될 영역이 크립토 시장입니다. 근데 지금의 크립토 시장의 특히 미국 시장 중심으로 굉장히 급격한 변화가 있는데 SEC의 행방 특히 토큰화된 주식 거래가 가능하게 만드는 이런 제도적 장치를 도입하는 것 이게 실제 어떤 변화를 가져올 거라고 생각하시는지 좀 궁금해집니다.",
+   "time": "19:53",
+   "confidence": 0.7
+  }
+ ]
+}

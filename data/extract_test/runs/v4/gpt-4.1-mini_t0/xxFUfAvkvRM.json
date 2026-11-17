@@ -1,0 +1,68 @@
+{
+ "video_id": "xxFUfAvkvRM",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v4",
+ "seconds": 2.4,
+ "usage": {
+  "completion_tokens": 164,
+  "prompt_tokens": 4584,
+  "total_tokens": 4748,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 5652,
+ "raw": "{\"calls\":[{\"quote\":\"앞으로도 AI에 대한 수요는 엄청나게 커질 거라는 생각은 변함이 없어요.\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"sector\",\"target\":\"AI 관련주\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"AI가 끝난 건 아니라고 저는 생각하고요. 하지만 이것이 아무 문제가 없는 것도 아닙니다. 그래서 흔들릴 수 있다라는 그런 가정을 하시고 채비를 하셔야 되는 거 같아요.\",\"is_forward\":true,\"is_own_view\":true,\"target_type\":\"sector\",\"target\":\"AI 관련주\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "앞으로도 AI에 대한 수요는 엄청나게 커질 거라는 생각은 변함이 없어요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "sector",
+   "target": "AI 관련주",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "02:08",
+   "time": "02:08",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "AI가 끝난 건 아니라고 저는 생각하고요. 하지만 이것이 아무 문제가 없는 것도 아닙니다. 그래서 흔들릴 수 있다라는 그런 가정을 하시고 채비를 하셔야 되는 거 같아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "target_type": "sector",
+   "target": "AI 관련주",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "10:30",
+   "time": "10:30",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

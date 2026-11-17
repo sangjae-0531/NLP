@@ -1,0 +1,69 @@
+{
+ "video_id": "49QDs_rrr8I",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 16.6,
+ "usage": {
+  "completion_tokens": 239,
+  "prompt_tokens": 9734,
+  "total_tokens": 9973,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1024,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"SP 500\",\"target\":\"S&P 500\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"우리가 기대할 수 있는 수익이 최근 이제 몇 년간 평균을 냈을 때 약 15% 정도를 연애 기대를 할 수가 있어요.\",\"time\":\"06:11\",\"confidence\":0.9},{\"target_raw\":\"나스닥 100\",\"target\":\"나스닥 100\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"그것만 사면 되는 건가요? 근데 완전 진짜 그것만 사도 되는 거야? 진짜이기는 한데.\",\"time\":\"02:46\",\"confidence\":0.9},{\"target_raw\":\"채권\",\"target\":\"미국 채권\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"채권 금리가 많이 올랐잖아요.\",\"time\":\"07:07\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "SP 500",
+   "target": "S&P 500",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "우리가 기대할 수 있는 수익이 최근 이제 몇 년간 평균을 냈을 때 약 15% 정도를 연애 기대를 할 수가 있어요.",
+   "time": "06:11",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "나스닥 100",
+   "target": "나스닥 100",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "그것만 사면 되는 건가요? 근데 완전 진짜 그것만 사도 되는 거야? 진짜이기는 한데.",
+   "time": "02:46",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "채권",
+   "target": "미국 채권",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "채권 금리가 많이 올랐잖아요.",
+   "time": "07:07",
+   "confidence": 0.9
+  }
+ ]
+}

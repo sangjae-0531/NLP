@@ -1,0 +1,44 @@
+{
+ "video_id": "k4Lj4HIwMDo",
+ "run": "gpt-5-mini",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07"
+ },
+ "prompt_version": "v2",
+ "seconds": 15.7,
+ "usage": {
+  "completion_tokens": 1905,
+  "prompt_tokens": 25326,
+  "total_tokens": 27231,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1792,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 25216,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"테슬라 주가\",\"target\":\"테슬라 (주가)\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"사이버캡 등 모빌리티 혁신이 가시화될 때\",\"quote\":\">> 가시화가 될 때 테슬라 주가가 많이 오를 거라고 생각하는 게\",\"time\":\"40:34\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "테슬라 주가",
+   "target": "테슬라 (주가)",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "사이버캡 등 모빌리티 혁신이 가시화될 때",
+   "quote": ">> 가시화가 될 때 테슬라 주가가 많이 오를 거라고 생각하는 게",
+   "time": "40:34",
+   "confidence": 0.9
+  }
+ ]
+}

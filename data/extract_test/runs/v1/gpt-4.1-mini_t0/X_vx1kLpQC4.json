@@ -1,0 +1,69 @@
+{
+ "video_id": "X_vx1kLpQC4",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v1",
+ "seconds": 8.2,
+ "usage": {
+  "completion_tokens": 574,
+  "prompt_tokens": 8002,
+  "total_tokens": 8576,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"원화 가치\",\"target\":\"원화\",\"target_type\":\"fx\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":\"앞으로 1,500원 1,600원 1700원을 향해 구조적으로 갈 수 있다\",\"quote\":\"원화 가치가 이례적으로 높은 것이다. 그니까 1,300원대가 그러면 앞으로는 어 환율이 예를 들면 뭐 1,500원 1,600원 1700원을 향해 구조적으로 갈 수 있다. 그만큼 달러가 더 많이 유통되면서 달러의 선호나 달러의 가치가 강해질 것이다. 이렇게 말씀을 주신 거잖아요.\",\"time\":\"00:41\",\"confidence\":0.9},{\"target_raw\":\"달러 스테이블 코인\",\"target\":\"달러 스테이블 코인\",\"target_type\":\"crypto\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"달러 스테이블 코인이 아니었다면 달러의 더 강세화가 약이 될 수도 있었을 것을 상대적으로 약세화를 유도하는 장치로서 역할되는게 아닌가라고 보고 있어요. 그게 트럼프 대통령의 생각과 정확히 매칭하죠. 왜냐면 어 관세 전쟁과 이제 스테이블 코인 전쟁이 같이 만나는게 관세 전쟁 펼쳤으면 결국 그다음 해야 될게 미국으로 제조 기지를 옮기는 것이고 그럼 미국에서 생산해서 제품을 수출하기 좋은 조건을 만들어 줘야 되거든요. 더 많은 기업들이 미국에서 생산을 유도하게 하려면 그러려면 트럼프 생 생각대로 똑같죠. 달러 약세화가 유리해지는 것이고 달러 스테이블 코인은 달러 약세화를 유도하는 장치가 되는 거죠.\",\"time\":\"11:16\",\"confidence\":0.9},{\"target_raw\":\"달러 스테이블 코인\",\"target\":\"달러 스테이블 코인\",\"target_type\":\"crypto\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"환율과 스테이블 코인의 관계는 저는 오히려 약세화를 견인하는 장치다. 물론 다른 요인들이 어 소위 강달러 유노모를 만든다고 보는 사람이에요. 그니까 그 부분에 오해는 없으셨으면 좋겠고 전망과이 스테이블 코인과 환율의 관계는 좀 다른 틀로 이해하시면 좋겠다. 저는 요렇게 견해를 갖고 있습니다.\",\"time\":\"12:20\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "원화 가치",
+   "target": "원화",
+   "target_type": "fx",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "앞으로 1,500원 1,600원 1700원을 향해 구조적으로 갈 수 있다",
+   "quote": "원화 가치가 이례적으로 높은 것이다. 그니까 1,300원대가 그러면 앞으로는 어 환율이 예를 들면 뭐 1,500원 1,600원 1700원을 향해 구조적으로 갈 수 있다. 그만큼 달러가 더 많이 유통되면서 달러의 선호나 달러의 가치가 강해질 것이다. 이렇게 말씀을 주신 거잖아요.",
+   "time": "00:41",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "달러 스테이블 코인",
+   "target": "달러 스테이블 코인",
+   "target_type": "crypto",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "달러 스테이블 코인이 아니었다면 달러의 더 강세화가 약이 될 수도 있었을 것을 상대적으로 약세화를 유도하는 장치로서 역할되는게 아닌가라고 보고 있어요. 그게 트럼프 대통령의 생각과 정확히 매칭하죠. 왜냐면 어 관세 전쟁과 이제 스테이블 코인 전쟁이 같이 만나는게 관세 전쟁 펼쳤으면 결국 그다음 해야 될게 미국으로 제조 기지를 옮기는 것이고 그럼 미국에서 생산해서 제품을 수출하기 좋은 조건을 만들어 줘야 되거든요. 더 많은 기업들이 미국에서 생산을 유도하게 하려면 그러려면 트럼프 생 생각대로 똑같죠. 달러 약세화가 유리해지는 것이고 달러 스테이블 코인은 달러 약세화를 유도하는 장치가 되는 거죠.",
+   "time": "11:16",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "달러 스테이블 코인",
+   "target": "달러 스테이블 코인",
+   "target_type": "crypto",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "환율과 스테이블 코인의 관계는 저는 오히려 약세화를 견인하는 장치다. 물론 다른 요인들이 어 소위 강달러 유노모를 만든다고 보는 사람이에요. 그니까 그 부분에 오해는 없으셨으면 좋겠고 전망과이 스테이블 코인과 환율의 관계는 좀 다른 틀로 이해하시면 좋겠다. 저는 요렇게 견해를 갖고 있습니다.",
+   "time": "12:20",
+   "confidence": 0.9
+  }
+ ]
+}

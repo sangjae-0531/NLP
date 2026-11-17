@@ -1,0 +1,57 @@
+{
+ "video_id": "k4Lj4HIwMDo",
+ "run": "gpt-4.1-mini_t0.5",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0.5
+ },
+ "prompt_version": "v2",
+ "seconds": 3.7,
+ "usage": {
+  "completion_tokens": 296,
+  "prompt_tokens": 25327,
+  "total_tokens": 25623,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"테슬라 주가\",\"target\":\"테슬라\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"저는 이런 생각의 전환이 가시화가 될 때 테슬라 주가가 많이 오를 거라고 생각하는 게 지금 이거는 엄청 싸게 만든다고 했잖아요. 네. 근데 많이 만들 수 있는 준비도 다 돼 있는 거고. 네. 근데 만약에 이게 3만 불씩 벌 수 있다라고 생각해 보면은 아니 여러분이 안 사시겠어요?\",\"time\":\"40:30\",\"confidence\":0.9},{\"target_raw\":\"사이버캡 로봇 택시\",\"target\":\"사이버캡 로봇 택시\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"사이버캡 로봇 택시가 실제로 돌아다니면서 어 이제 택시 역할을 하면서 돈을 버는 거잖아요. 네. 근데 돈을 얼마나 벌 수 있을 걸로 생각하느냐 어, 저희가 얘기하기로는 1년이면은 차값을 뽑는다 이렇게 얘기하고 있어요.\",\"time\":\"39:55\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "테슬라 주가",
+   "target": "테슬라",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "저는 이런 생각의 전환이 가시화가 될 때 테슬라 주가가 많이 오를 거라고 생각하는 게 지금 이거는 엄청 싸게 만든다고 했잖아요. 네. 근데 많이 만들 수 있는 준비도 다 돼 있는 거고. 네. 근데 만약에 이게 3만 불씩 벌 수 있다라고 생각해 보면은 아니 여러분이 안 사시겠어요?",
+   "time": "40:30",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "사이버캡 로봇 택시",
+   "target": "사이버캡 로봇 택시",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "사이버캡 로봇 택시가 실제로 돌아다니면서 어 이제 택시 역할을 하면서 돈을 버는 거잖아요. 네. 근데 돈을 얼마나 벌 수 있을 걸로 생각하느냐 어, 저희가 얘기하기로는 1년이면은 차값을 뽑는다 이렇게 얘기하고 있어요.",
+   "time": "39:55",
+   "confidence": 0.9
+  }
+ ]
+}

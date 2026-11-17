@@ -1,0 +1,292 @@
+{
+ "video_id": "k4Lj4HIwMDo",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 390.6,
+ "usage": {
+  "prompt_tokens": 44557,
+  "completion_tokens": 1688,
+  "stage1_prompt_tokens": 24699,
+  "stage1_completion_tokens": 1675
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "테슬라 세미",
+   "target": "테슬라 세미",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "테슬라 세미 트럭 그러니까 어 대형 이런 물류 트럭에 대해서도 생산 게시를 알렸거든요 그래서 이런 것들이 미래 모빌리티를 어떻게 재정해 하는가를 좀 보여 드리고 싶어요",
+   "time": "07:59",
+   "located_time": "07:56",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라 세미",
+   "target": "테슬라 세미",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "테슬라 세미가 이제 5만대 양산 체계를 완성을 했습니다 디젤 차량은 어떤가 환경적으로 이제 어 많이 해악을 미친다고 우리 지구 환경에 생각이 들잖아요 근데 저희가 트럭 물류를 어마어마하게 있고 미국 같은 경우에는 특히나 이제 그 트레일러 이송이 굉장히 보편화돼 있기 때문에 일런 머스크 입장에서는 아니 내가 전기차를 하는 기업을 갖고 있는데 이런 대량 물류 수송 장치를 이렇게 환경을 오염하는 그런 차량으로 보고 지켜볼 수만 없겠다라는 생각을 분명히 했던 거 같아요 그래서 테슬라 샘이라는 차량도 이제 선보인지 좀 됐죠 근데 이제 진정으로 이제 5만대도 양산 체계를 갖추고 아마도 이제 납품이 개시될 것 같습니다",
+   "time": "14:01",
+   "located_time": "14:01",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "테슬라 세미",
+   "target": "테슬라 세미",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "테슬라 세미 같은 경우엔 지부금 500마일을 넘게 갈 수 있다 이렇게 얘기를 하고 있어요 그래서 8시간 동안 완전히 주행을 하고 여기서 보신 것처럼 그 휴식하는 30분 동안에 60% 정도를 충전을 할 수 있으니까 어 남은 또 이제 3세시간이죠 8시간 하고 나서 30분 쉬고 이제 11시간까지 운행이 가능하니까 남은 3세시간을 충분히 운행하고도 남는다는 거죠 그래서 아 이게 물류 혁신에 굉장히 어 기여를 할 걸로 지금 기대가 되고 있습니다",
+   "time": "17:38",
+   "located_time": "17:36",
+   "direction": "up",
+   "confidence": 0.9121,
+   "probs": {
+    "up": 0.9121,
+    "down": 0.0,
+    "neutral": 0.013,
+    "none": 0.0749
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "테슬라 세미",
+   "target": "테슬라 세미",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "테슬라 세미를 샀을 때 우리 회사가 이득을 볼 수 있다는 약간 어 그런 계산이 벌써 다 됐다 말씀드렸던 펩시코 같은 경우 당연히 미국에서 엄청난 물류를 하고 있는 기업이고 음 월마트라든지 이런 기업들도 지금 주문이 들어가고 있거든요 그래서 차량 운행을 하는 그런 그 물류 기업들은 이런 테슬라 세미를 굉장히 염두해 두고 있다 이렇게 좀 생각이 듭니다",
+   "time": "18:10",
+   "located_time": "18:29",
+   "direction": "none",
+   "confidence": 0.9753,
+   "probs": {
+    "up": 0.0139,
+    "down": 0.0,
+    "neutral": 0.0108,
+    "none": 0.9753
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "사이버캡의 대량 생산 그리고 보급에 굉장히 노력을 기울이고 있다 이렇게 생각이 듭니다 사실은 이제 과거에도 뭔가 소유하지 않고 공유한다 이런 개념들은 굉장히 많았는데 이게 이제 자동차까지 그 영역 개념이 확장될 수 있다라는 생각을 할 수 있는 거 같습니다",
+   "time": "31:18",
+   "located_time": "31:15",
+   "direction": "none",
+   "confidence": 0.844,
+   "probs": {
+    "up": 0.0094,
+    "down": 0.0,
+    "neutral": 0.1467,
+    "none": 0.844
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "사이버캡이 실제로 어떤 어 시장에서의 안정성이 좀 입증이 되고 규제 기관도 주 단위로 어 허용을 하기 시작하면은 빨리 보급을 할 수 있을 것 같아요 그렇게 되면 사실 사이버캡의 어 중요한 어떤 어 기술 발전의 배경에는 데이터 축적이라는게 중요한 작용을 하거든요 그래서 많은 사이버캡을 풀어서 데이터 축적을 통해서 자율주행 기술 안정화를 좀 도모를 할 수 있겠죠",
+   "time": "25:28",
+   "located_time": "25:28",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "사이버캡을 어떻게든 빨리 많은 양을 보급하고 싶은데 이제 그 허들에 좀 맞닥들여 잊혀 있다 이렇게 좀 보여지고 그런 의미에서 이제 자율주행 그 시대가 열리고 나면이 로보택시 아니면 사이버캡의 형태의 차량들을 우리가 많이 접할 수 있게 되겠다 이렇게 생각이 듭니다",
+   "time": "25:53",
+   "located_time": "25:51",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "사이버캡이 어 자율 중 로봇시가 돼서 얘를 풀어놨더니지가 알아서 돈을 벌어오네 그러면 이제 그게 그거야 말로 이제 돈 버는 AI가 되는 거잖아요 그게 이제 언제 오느냐 얼마나 이제 많이 풀리느냐가 관건인 거 같습니다",
+   "time": "26:22",
+   "located_time": "26:19",
+   "direction": "neutral",
+   "confidence": 0.9992,
+   "probs": {
+    "up": 0.0007,
+    "down": 0.0,
+    "neutral": 0.9992,
+    "none": 0.0001
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "사이버캡 로봇 택시가 실제로 돌아다니면서 어 이제 택시 역할을 하면서 돈을 버는 거잖아요 네 근데 돈을 얼마나 벌 수 있을 걸로 생각하느냐",
+   "time": "39:41",
+   "located_time": "39:38",
+   "direction": "none",
+   "confidence": 0.9806,
+   "probs": {
+    "up": 0.0085,
+    "down": 0.0,
+    "neutral": 0.0109,
+    "none": 0.9806
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "저희가 이제 2030년 정도면이 운행 비용이 0.4불 마일당 0.4불 불 정도까지 떨어질 걸로 예상을 하고 있거든요 그래서 마일당 0.4불의 그런 사이클로 봤을 때 어 연간 그 택시 로봇 택시 한 대가 3만 불 정도는 벌어줄 수 있을 것이다 이렇게 예상을 하고 있거든요",
+   "time": "40:10",
+   "located_time": "40:06",
+   "direction": "none",
+   "confidence": 0.9974,
+   "probs": {
+    "up": 0.0025,
+    "down": 0.0,
+    "neutral": 0.0002,
+    "none": 0.9974
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "1년이면은 차값을 뽑는다 이렇게 얘기하고 있어요 아 1년이면",
+   "time": "39:59",
+   "located_time": "39:55",
+   "direction": "none",
+   "confidence": 0.731,
+   "probs": {
+    "up": 0.2689,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.731
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "사이버캡",
+   "target": "사이버캡",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "3만 달러 이하 이렇게 얘기를 하고 있으니까 실제 3만 달러면은 4 4,500만 되는 거죠 차량 원가는 그거보다 훨씬 낮아야겠죠 그래서 2만달러 정도의 생산이 될 건데",
+   "time": "38:08",
+   "located_time": "38:12",
+   "direction": "none",
+   "confidence": 0.9999,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0001,
+    "none": 0.9999
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "원/달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "최근에 원/달러 환율이 계속 오르고 있는데 이 추세가 지속된다면 앞으로 원화 약세가 더 심화될 가능성이 높습니다",
+   "time": "00:00",
+   "located_time": "00:00",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  }
+ ]
+}

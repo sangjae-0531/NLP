@@ -1,0 +1,57 @@
+{
+ "video_id": "tsvYLxqT5CY",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 3.5,
+ "usage": {
+  "completion_tokens": 199,
+  "prompt_tokens": 7374,
+  "total_tokens": 7573,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"메타\",\"target\":\"메타\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"지금의 가격이 아직도 투자할 만하다. 적정한 가치를 가지고 있고 적정 레이블에 있다. 여러 비교 대상하고 함께 보셔도 양호한 어떤 흐름을 보이고 있다라는 것을 확인하실 수 있죠.\",\"time\":\"08:44\",\"confidence\":0.8},{\"target_raw\":\"테슬라\",\"target\":\"테슬라\",\"target_type\":\"stock\",\"direction\":\"none\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"테슬라 같은 경우 다른 그런 기업들보다 상대적으로 고평가되어 있는게 아닌가라는 지적도 여기 확인할 수 있습니다.이 부분 살펴보시길 바라고요.\",\"time\":\"14:05\",\"confidence\":0.5}]}",
+ "calls": [
+  {
+   "target_raw": "메타",
+   "target": "메타",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "지금의 가격이 아직도 투자할 만하다. 적정한 가치를 가지고 있고 적정 레이블에 있다. 여러 비교 대상하고 함께 보셔도 양호한 어떤 흐름을 보이고 있다라는 것을 확인하실 수 있죠.",
+   "time": "08:44",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "테슬라",
+   "target": "테슬라",
+   "target_type": "stock",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "테슬라 같은 경우 다른 그런 기업들보다 상대적으로 고평가되어 있는게 아닌가라는 지적도 여기 확인할 수 있습니다.이 부분 살펴보시길 바라고요.",
+   "time": "14:05",
+   "confidence": 0.5
+  }
+ ]
+}

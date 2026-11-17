@@ -1,0 +1,57 @@
+{
+ "video_id": "3WJSDNbGAqY",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 5.5,
+ "usage": {
+  "completion_tokens": 269,
+  "prompt_tokens": 9711,
+  "total_tokens": 9980,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 9600,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"한국 경제 성장률은 3.3%로 상향 조정됐다\",\"target\":\"한국 경제 성장률\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"한국 경제 성장률은요. 지난 4월에서 7월 수정 조정할 때 1.9에서 2.6으로 상향 조정하더니 또 7월에서 10월 1분기 동안 역시 또 한번 3.3%로 2.6에서 3.3으로 큰 폭으로 상향 조정합니다.\",\"time\":\"16:00\",\"confidence\":0.9},{\"target_raw\":\"내년 경제는 다소 회복되는 추세다\",\"target\":\"세계 경제\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"내년은 다소 회복되는 추세인 건 맞지만 여전히 세계 경제 저성장 고착화된 흐름에서 벗어나지는 못하고 있다라는 것이 현재를 진단해 보고 어 내년을 간음해 보는 세계 경제 흐름인 것으로 생각해 주시면 좋겠습니다.\",\"time\":\"03:46\",\"confidence\":0.8}]}",
+ "calls": [
+  {
+   "target_raw": "한국 경제 성장률은 3.3%로 상향 조정됐다",
+   "target": "한국 경제 성장률",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "한국 경제 성장률은요. 지난 4월에서 7월 수정 조정할 때 1.9에서 2.6으로 상향 조정하더니 또 7월에서 10월 1분기 동안 역시 또 한번 3.3%로 2.6에서 3.3으로 큰 폭으로 상향 조정합니다.",
+   "time": "16:00",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "내년 경제는 다소 회복되는 추세다",
+   "target": "세계 경제",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "내년은 다소 회복되는 추세인 건 맞지만 여전히 세계 경제 저성장 고착화된 흐름에서 벗어나지는 못하고 있다라는 것이 현재를 진단해 보고 어 내년을 간음해 보는 세계 경제 흐름인 것으로 생각해 주시면 좋겠습니다.",
+   "time": "03:46",
+   "confidence": 0.8
+  }
+ ]
+}

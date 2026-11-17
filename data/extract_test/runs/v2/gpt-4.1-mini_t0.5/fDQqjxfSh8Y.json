@@ -1,0 +1,141 @@
+{
+ "video_id": "fDQqjxfSh8Y",
+ "run": "gpt-4.1-mini_t0.5",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0.5
+ },
+ "prompt_version": "v2",
+ "seconds": 8.6,
+ "usage": {
+  "completion_tokens": 971,
+  "prompt_tokens": 12748,
+  "total_tokens": 13719,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"미국 GDP\",\"target\":\"미국 GDP\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"2025년 말에 미국 GDP 기준으로 55배 정도 1960년 대비 이제 55배 뛰었다 이렇게 이제 보시면 되고\",\"time\":\"02:35\",\"confidence\":0.9},{\"target_raw\":\"미국 국민들의 순자산 가치\",\"target\":\"미국 국민들의 순자산 가치\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"미국 국민들의 순자상 가치는 86배 정도 띄었다.\",\"time\":\"02:47\",\"confidence\":0.9},{\"target_raw\":\"연준이 돈을 푼다\",\"target\":\"미국 기준금리\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"연준이 사 줄 거야. 어 돈 풀 거야. 이건 계속될 거야 하면서 버블이 생겼거든요.요 당시에.\",\"time\":\"05:44\",\"confidence\":0.8},{\"target_raw\":\"원화 발행\",\"target\":\"원화\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"우리나라에서 그 중앙은행에서 한국 은행에서 원화를 발행을 많이 하게 됩니다.이 달러 가치를 원화 가치를 약세 너무 강세가 되면 안 되니까\",\"time\":\"09:44\",\"confidence\":0.7},{\"target_raw\":\"미국 총부채\",\"target\":\"미국 총부채\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"빨간색이 미국의 총부채 얼마 전에 40 그 달러가 달러 넘었잖아요. 그래서 총 부채고\",\"time\":\"15:38\",\"confidence\":0.9},{\"target_raw\":\"미국 재정 적자\",\"target\":\"미국 재정 적자\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null,\"quote\":\"팬데믹 때는 거의 역사 3조 달러 부 이제 적 재정 적적자가 일어났었고요. 이거는 뭐 그럴 수 있다 쳐도 문제는 25년도에도 1조 8,억 달러의 적자가 있었고 지금 이제 요게 똑같은 걸로 보이지만이 2026년에 지금 막 나왔어요. 숫자가 막 나와 가지고 거의 2조 달러 적자를 보고 있다. 그래서 계속해서 이제 심각하다.이 적자 재정적자 상황이 심각하다고 CBO라고\",\"time\":\"20:00\",\"confidence\":0.9},{\"target_raw\":\"미국 정부 부채 비율\",\"target\":\"미국 정부 부채 비율\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"미국 정부의 부채 비율도 요거 많이 보셨을 텐데 GDP 대비 정부 부채 비율이 지금 100% 넘었 네. 넘어 넘었고이 2056년에는 175%까지 상승할 거다. 지금 그런 전망을 내놓고 있습니다. 심각한 수준이잖아요.\",\"time\":\"20:46\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"국채 금리\",\"target_type\":\"rate\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"국채 50년을 이제 처음 우리나라에 찍었을 때 그때 투자를 했었는데 1조 1,억 발행할 때 금리가 1.574였습니다. 저는 아직도 그게 기억이 나거든요.\",\"time\":\"17:32\",\"confidence\":0.9},{\"target_raw\":\"미국 국채 발행 잔액\",\"target\":\"미국 국채 발행 잔액\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"미국 국채 발행량이 이제 218조 달러가 넘어갔잖아요. 28조 넘어가. 네. 이렇게 확 늘다 보니까 보유 비중이 중국이 3% 일본이 4% 정도밖에 되지 않습니다.\",\"time\":\"25:09\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "미국 GDP",
+   "target": "미국 GDP",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "2025년 말에 미국 GDP 기준으로 55배 정도 1960년 대비 이제 55배 뛰었다 이렇게 이제 보시면 되고",
+   "time": "02:35",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "미국 국민들의 순자산 가치",
+   "target": "미국 국민들의 순자산 가치",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "미국 국민들의 순자상 가치는 86배 정도 띄었다.",
+   "time": "02:47",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "연준이 돈을 푼다",
+   "target": "미국 기준금리",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "연준이 사 줄 거야. 어 돈 풀 거야. 이건 계속될 거야 하면서 버블이 생겼거든요.요 당시에.",
+   "time": "05:44",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "원화 발행",
+   "target": "원화",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "우리나라에서 그 중앙은행에서 한국 은행에서 원화를 발행을 많이 하게 됩니다.이 달러 가치를 원화 가치를 약세 너무 강세가 되면 안 되니까",
+   "time": "09:44",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "미국 총부채",
+   "target": "미국 총부채",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "빨간색이 미국의 총부채 얼마 전에 40 그 달러가 달러 넘었잖아요. 그래서 총 부채고",
+   "time": "15:38",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "미국 재정 적자",
+   "target": "미국 재정 적자",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "팬데믹 때는 거의 역사 3조 달러 부 이제 적 재정 적적자가 일어났었고요. 이거는 뭐 그럴 수 있다 쳐도 문제는 25년도에도 1조 8,억 달러의 적자가 있었고 지금 이제 요게 똑같은 걸로 보이지만이 2026년에 지금 막 나왔어요. 숫자가 막 나와 가지고 거의 2조 달러 적자를 보고 있다. 그래서 계속해서 이제 심각하다.이 적자 재정적자 상황이 심각하다고 CBO라고",
+   "time": "20:00",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "미국 정부 부채 비율",
+   "target": "미국 정부 부채 비율",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "미국 정부의 부채 비율도 요거 많이 보셨을 텐데 GDP 대비 정부 부채 비율이 지금 100% 넘었 네. 넘어 넘었고이 2056년에는 175%까지 상승할 거다. 지금 그런 전망을 내놓고 있습니다. 심각한 수준이잖아요.",
+   "time": "20:46",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "국채 금리",
+   "target_type": "rate",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "국채 50년을 이제 처음 우리나라에 찍었을 때 그때 투자를 했었는데 1조 1,억 발행할 때 금리가 1.574였습니다. 저는 아직도 그게 기억이 나거든요.",
+   "time": "17:32",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "미국 국채 발행 잔액",
+   "target": "미국 국채 발행 잔액",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "미국 국채 발행량이 이제 218조 달러가 넘어갔잖아요. 28조 넘어가. 네. 이렇게 확 늘다 보니까 보유 비중이 중국이 3% 일본이 4% 정도밖에 되지 않습니다.",
+   "time": "25:09",
+   "confidence": 0.9
+  }
+ ]
+}

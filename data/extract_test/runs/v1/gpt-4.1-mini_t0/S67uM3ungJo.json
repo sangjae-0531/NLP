@@ -1,0 +1,93 @@
+{
+ "video_id": "S67uM3ungJo",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v1",
+ "seconds": 8.9,
+ "usage": {
+  "completion_tokens": 640,
+  "prompt_tokens": 9979,
+  "total_tokens": 10619,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"창신 메모리\",\"target\":\"창신 메모리\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"어, 일단 저도 창신 메모리의 움직임 네. 어 굉장히 열심히 우리가 예의 주시야 된다고 보고 있고 어느새 창신 메모리가 전체 디램 시장에서 어 불가 3년 전까지만 해도 시장 점유율을 0%였는데 어느새 2% 5% 어 올해 2분기 12% 뭐 이렇게 옵니다.\",\"time\":\"15:00\",\"confidence\":0.95},{\"target_raw\":\"SK 하이닉스\",\"target\":\"SK하이닉스\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"더 빨리 안 가면\",\"quote\":\"그다음에 이따 궤도에 올라서면 저는 SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요. 더 빨리 안 가면. 네. 네. 그래서 시간 문제라고 저는 봐요.\",\"time\":\"15:41\",\"confidence\":0.9},{\"target_raw\":\"중국\",\"target\":\"중국\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"중국에 대해서 감정을 내려놓고 아주 객관적으로 알아야 돼요. 미국에 2만 명이 있고 중국에 8만 명이 있어요. 근데 그 2만 명 중에 만 명이 다 중국에서 학부를 내한 애들이 미국 국적으로 바꾼 애들이에요. 그냥 시간 문제 모든 게\",\"time\":\"00:02\",\"confidence\":0.9},{\"target_raw\":\"중국 반도체\",\"target\":\"중국 반도체\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"지난번에 창시 메모리 뭐 지금 HBM 하냐 안 하냐 되게 지금 주목하고 있잖아요. 전 시간 문제라고 봐요.\",\"time\":\"15:28\",\"confidence\":0.85},{\"target_raw\":\"크립토 시장\",\"target\":\"암호화폐 시장\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"그런 의미에서 우리가 또 빼놓지 않고 봐야 될 영역이 크립토 시장입니다. 근데 지금의 크립토 시장의 특히 미국 시장 중심으로 굉장히 급격한 변화가 있는데 SEC의 행방 특히 토큰화된 주식 거래가 가능하게 만드는 이런 제도적 장치를 도입하는 것 이게 실제 어떤 변화를 가져올 거라고 생각하시는지 좀 궁금해집니다.\",\"time\":\"19:53\",\"confidence\":0.7}]}",
+ "calls": [
+  {
+   "target_raw": "창신 메모리",
+   "target": "창신 메모리",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "어, 일단 저도 창신 메모리의 움직임 네. 어 굉장히 열심히 우리가 예의 주시야 된다고 보고 있고 어느새 창신 메모리가 전체 디램 시장에서 어 불가 3년 전까지만 해도 시장 점유율을 0%였는데 어느새 2% 5% 어 올해 2분기 12% 뭐 이렇게 옵니다.",
+   "time": "15:00",
+   "confidence": 0.95
+  },
+  {
+   "target_raw": "SK 하이닉스",
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "더 빨리 안 가면",
+   "quote": "그다음에 이따 궤도에 올라서면 저는 SK 하이닉스가 지금이 시점이 더 가지 않은 이상은 SK 하이닉스 잘못하 위험할 수 있다고 봐요. 더 빨리 안 가면. 네. 네. 그래서 시간 문제라고 저는 봐요.",
+   "time": "15:41",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "중국",
+   "target": "중국",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "중국에 대해서 감정을 내려놓고 아주 객관적으로 알아야 돼요. 미국에 2만 명이 있고 중국에 8만 명이 있어요. 근데 그 2만 명 중에 만 명이 다 중국에서 학부를 내한 애들이 미국 국적으로 바꾼 애들이에요. 그냥 시간 문제 모든 게",
+   "time": "00:02",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "중국 반도체",
+   "target": "중국 반도체",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "지난번에 창시 메모리 뭐 지금 HBM 하냐 안 하냐 되게 지금 주목하고 있잖아요. 전 시간 문제라고 봐요.",
+   "time": "15:28",
+   "confidence": 0.85
+  },
+  {
+   "target_raw": "크립토 시장",
+   "target": "암호화폐 시장",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "그런 의미에서 우리가 또 빼놓지 않고 봐야 될 영역이 크립토 시장입니다. 근데 지금의 크립토 시장의 특히 미국 시장 중심으로 굉장히 급격한 변화가 있는데 SEC의 행방 특히 토큰화된 주식 거래가 가능하게 만드는 이런 제도적 장치를 도입하는 것 이게 실제 어떤 변화를 가져올 거라고 생각하시는지 좀 궁금해집니다.",
+   "time": "19:53",
+   "confidence": 0.7
+  }
+ ]
+}

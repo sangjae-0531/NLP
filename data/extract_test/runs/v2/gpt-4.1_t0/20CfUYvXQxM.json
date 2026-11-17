@@ -1,0 +1,81 @@
+{
+ "video_id": "20CfUYvXQxM",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 5.8,
+ "usage": {
+  "completion_tokens": 536,
+  "prompt_tokens": 11377,
+  "total_tokens": 11913,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"인텔보다는 AMD가 더 나을 것 같다\",\"target\":\"AMD\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":\"CPU에 투자하고 싶다면\",\"quote\":\"그래서 제가 이제 어제 이제 효에서 말씀드렸지만 CPU에 대한 투자를 하고 싶으시다면 인텔보다는 AMD가 더 나을 것 같다 이런 말씀을 드렸습니다.\",\"time\":\"07:24\",\"confidence\":0.8},{\"target_raw\":\"델은 이제 다음 실적까지는 좀 한번 보고 싶다 어라는 생각을 갖고 있습니다\",\"target\":\"델\",\"target_type\":\"stock\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"quarter\",\"condition\":\"다음 실적 발표 전까지\",\"quote\":\"저도 이제 계속 관심을 갖고 말씀드렸던 종목인데 어 한 600불 정도 수준에서 목표가 1차 목표가를 말씀드리고 다음 실적을 좀 보자라고 말씀드렸는데 어제 이제 델도 역시 PC 쪽에서 굉장히 부진하다라는 이야기가 나오면서 10% 정도 조정을 받았는데 저는 델은 이제 다음 실적까지는 좀 한번 보고 싶다 어라는 생각을 갖고 있습니다.\",\"time\":\"07:30\",\"confidence\":0.7},{\"target_raw\":\"이 정도의 가격이면은 충분히 들고 가도 된다라는 생각을 가지고 있습니다\",\"target\":\"델\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":\"현재 가격 기준\",\"quote\":\"저는이 정도의 가격이면은 충분히 들고 가도 된다라는 생각을 가지고 있습니다. 실사 AI가 멈추거나 힘들어진다 하더라도 그런 생각을 가지고 있고요.\",\"time\":\"08:08\",\"confidence\":0.7},{\"target_raw\":\"지금은 버틸 수 있는 상태를 만드시는게 중요하다\",\"target\":\"AI 관련주\",\"target_type\":\"sector\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"quarter\",\"condition\":\"공급망 병목이 해소될 때까지\",\"quote\":\"지금은 버틸 수 있는 상태를 만드시는게 중요하다. 이런 말씀을 좀 드리고 싶습니다. 저도 이제 뭐 AI에 대해서 굉장히 긍정적인 생각을 가지고 있고 그렇긴 하지만 지금은 버틸 수 있는 상태를 만드시는게 중요합니다. 왜냐면 시간이 걸리기 때문에요.\",\"time\":\"21:38\",\"confidence\":0.6}]}",
+ "calls": [
+  {
+   "target_raw": "인텔보다는 AMD가 더 나을 것 같다",
+   "target": "AMD",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "CPU에 투자하고 싶다면",
+   "quote": "그래서 제가 이제 어제 이제 효에서 말씀드렸지만 CPU에 대한 투자를 하고 싶으시다면 인텔보다는 AMD가 더 나을 것 같다 이런 말씀을 드렸습니다.",
+   "time": "07:24",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "델은 이제 다음 실적까지는 좀 한번 보고 싶다 어라는 생각을 갖고 있습니다",
+   "target": "델",
+   "target_type": "stock",
+   "direction": "neutral",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": "다음 실적 발표 전까지",
+   "quote": "저도 이제 계속 관심을 갖고 말씀드렸던 종목인데 어 한 600불 정도 수준에서 목표가 1차 목표가를 말씀드리고 다음 실적을 좀 보자라고 말씀드렸는데 어제 이제 델도 역시 PC 쪽에서 굉장히 부진하다라는 이야기가 나오면서 10% 정도 조정을 받았는데 저는 델은 이제 다음 실적까지는 좀 한번 보고 싶다 어라는 생각을 갖고 있습니다.",
+   "time": "07:30",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "이 정도의 가격이면은 충분히 들고 가도 된다라는 생각을 가지고 있습니다",
+   "target": "델",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "현재 가격 기준",
+   "quote": "저는이 정도의 가격이면은 충분히 들고 가도 된다라는 생각을 가지고 있습니다. 실사 AI가 멈추거나 힘들어진다 하더라도 그런 생각을 가지고 있고요.",
+   "time": "08:08",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "지금은 버틸 수 있는 상태를 만드시는게 중요하다",
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "direction": "neutral",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": "공급망 병목이 해소될 때까지",
+   "quote": "지금은 버틸 수 있는 상태를 만드시는게 중요하다. 이런 말씀을 좀 드리고 싶습니다. 저도 이제 뭐 AI에 대해서 굉장히 긍정적인 생각을 가지고 있고 그렇긴 하지만 지금은 버틸 수 있는 상태를 만드시는게 중요합니다. 왜냐면 시간이 걸리기 때문에요.",
+   "time": "21:38",
+   "confidence": 0.6
+  }
+ ]
+}

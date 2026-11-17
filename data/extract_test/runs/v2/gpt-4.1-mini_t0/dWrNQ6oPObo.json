@@ -1,0 +1,81 @@
+{
+ "video_id": "dWrNQ6oPObo",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 5.4,
+ "usage": {
+  "completion_tokens": 382,
+  "prompt_tokens": 26039,
+  "total_tokens": 26421,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 25856,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"HBM ASP\",\"target\":\"HBM ASP\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"만약에 제가 삼성전자고 SK 하이닉스 경영진한테 딱 하나만 물어볼 수 있다. 저는 HBM ASP 물어볼 것 같습니다. 가격 인상폭이 얼마나 됩니까? 이게 제일 중요해요.\",\"time\":\"00:28\",\"confidence\":0.9},{\"target_raw\":\"HBM ASP\",\"target\":\"HBM ASP\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"일단 제일 약간 보수적으로 보시는 분들도 있고 굉장히 공격적으로 보시는 분들도 있죠. 이제 하우스마다 다른데 일단 제일 보수적으로 보는 쪽은 한 50에서 60% 인상 정도로 보는 거 같습니다. 그래서 뭐 올해 가격 대비해서 이제 기가비트당 가격을 50에서 60% 올린다.\",\"time\":\"07:00\",\"confidence\":0.9},{\"target_raw\":\"HBM ASP\",\"target\":\"HBM ASP\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"그러면 공격적인 사람은 얼마나 되냐? 120% 이상 봅니다.\",\"time\":\"07:29\",\"confidence\":0.9},{\"target_raw\":\"원/달러 환율\",\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"환율은 쉽게 내려가긴 어려울 것 같고요\",\"time\":\"00:00\",\"confidence\":0.5}]}",
+ "calls": [
+  {
+   "target_raw": "HBM ASP",
+   "target": "HBM ASP",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "만약에 제가 삼성전자고 SK 하이닉스 경영진한테 딱 하나만 물어볼 수 있다. 저는 HBM ASP 물어볼 것 같습니다. 가격 인상폭이 얼마나 됩니까? 이게 제일 중요해요.",
+   "time": "00:28",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM ASP",
+   "target": "HBM ASP",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "일단 제일 약간 보수적으로 보시는 분들도 있고 굉장히 공격적으로 보시는 분들도 있죠. 이제 하우스마다 다른데 일단 제일 보수적으로 보는 쪽은 한 50에서 60% 인상 정도로 보는 거 같습니다. 그래서 뭐 올해 가격 대비해서 이제 기가비트당 가격을 50에서 60% 올린다.",
+   "time": "07:00",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM ASP",
+   "target": "HBM ASP",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "그러면 공격적인 사람은 얼마나 되냐? 120% 이상 봅니다.",
+   "time": "07:29",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "원/달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "환율은 쉽게 내려가긴 어려울 것 같고요",
+   "time": "00:00",
+   "confidence": 0.5
+  }
+ ]
+}

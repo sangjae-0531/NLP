@@ -1,0 +1,187 @@
+{
+ "video_id": "UTOJ4uLE4h4",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 12.0,
+ "usage": {
+  "prompt_tokens": 21600,
+  "completion_tokens": 838,
+  "stage1_prompt_tokens": 9800,
+  "stage1_completion_tokens": 830
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "달러 스테이블 코인",
+   "target": "달러 스테이블코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "스테이블 코인이 확산할 것은 거의 정해져 있는 것이다. 아마 공감하실 겁니다.",
+   "time": "00:52",
+   "located_time": "00:50",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "달러",
+   "target": "달러",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "달러로 휩쓸려고 할 수밖에 없어요. 우리나라도 그 지금 보면 그 미국 주식 투자자들도 워낙 많지만이 달러에 대한 거부감은 별로 없는 거 같아요. 한국인들조차도. 그렇게 되면 그동안에 이제 달러를 구하기가 어려워서 달러의 접근성이 떨어져서이 달러를 취급하지 못했던 한국인들이 스테이블 코인을 어 통해서 다양하게 이제 유입이 될 거거든요.",
+   "time": "03:56",
+   "located_time": "03:56",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "원화 스테이블 코인",
+   "target": "원화 스테이블코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "그중에서 이제 하나가 원화 스테이블 코인도 얘기가 나오는 것이죠. 그래서 원화 스테이블 코인을 한국에서 쓸 수 있지만 이게 약간 꿈 같은 얘기기지만 우리나라의 좀 우호적인 해외 국가에서도 우리말을 한글을 수출하듯이 이제 원화를 수출할 수 있는 뭐 그런 계기도 만들고 그런 행위를 통해서 달러 스테이블 코인의 어떤 좀 전방위적인 공습을 우리 자체로도 뭔가 좀 이렇게 막는 어떤 계기를 만들어야 되지 않나 그런 생각",
+   "time": "04:38",
+   "located_time": "04:36",
+   "direction": "up",
+   "confidence": 0.9219,
+   "probs": {
+    "up": 0.9219,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0781
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "미국 주식",
+   "target": "미국 주식",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "9월 이후에 아마 제가 알기로 미국 AI 주식 특히 이제 반도체 섹터가 거의 한 2, 30% 상승했습니다네 같은 기간 동안에 같은 반도체임에도 불구하고 하이닉스 삼성전자는 그만큼 안 나왔거든요.",
+   "time": "17:04",
+   "located_time": "17:01",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "코스피",
+   "target": "코스피",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "지금 코스피에서 보면 올라가는 종목이 거의 삼성전자 하이닉스밖에 없었어요. 최근에. 나머지는 거기도 이제 양극화가 있는 거죠. 코스피도 나스닥의 양극화가 있었듯이",
+   "time": "17:16",
+   "located_time": "17:16",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "미국",
+   "target": "미국 주식시장",
+   "target_type": "index",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "미국에 투자했더니 20% 30% 올라가네. 그럼 그거 보고 사람들이 뭐 하겠어요? 돈을 미국으로 보내겠죠.",
+   "time": "17:38",
+   "located_time": "17:36",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "하이닉스",
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "같은 기간 동안에 같은 반도체임에도 불구하고 하이닉스 삼성전자는 그만큼 안 나왔거든요.",
+   "time": "17:12",
+   "located_time": "17:10",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "삼성전자",
+   "target": "삼성전자",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "같은 기간 동안에 같은 반도체임에도 불구하고 하이닉스 삼성전자는 그만큼 안 나왔거든요.",
+   "time": "17:12",
+   "located_time": "17:10",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

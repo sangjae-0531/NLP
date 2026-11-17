@@ -1,0 +1,187 @@
+{
+ "video_id": "X_vx1kLpQC4",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 14.5,
+ "usage": {
+  "prompt_tokens": 19249,
+  "completion_tokens": 860,
+  "stage1_prompt_tokens": 7724,
+  "stage1_completion_tokens": 852
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "원화 가치",
+   "target": "원화 가치",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "원화 가치가 이례적으로 높은 것이다. 그니까 1,300원대가 그러면 앞으로는 어 환율이 예를 들면 뭐 1,500원 1,600원 1700원을 향해 구조적으로 갈 수 있다. 그만큼 달러가 더 많이 유통되면서 달러의 선호나 달러의 가치가 강해질 것이다.",
+   "time": "00:41",
+   "located_time": "00:45",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "원화",
+   "target": "원화",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "장기적으로 봤을 때 저도 뭐 원화뿐만 아니라 전 세계 어떤 화폐 약세는 면치 못할 것이다.",
+   "time": "06:16",
+   "located_time": "06:16",
+   "direction": "down",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 1.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "달러",
+   "target": "달러",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "저도 이제 우리 채널을 통해서 여러 차례 의견을 공유했기 때문에 뭐 똑같은 말씀 드리는 것입니다만 단어 가치가 높아진 채로 떨어지지 않을 것이다. 그러니까 소위 강달러 뉴노멀 현상에 대해서는 저도 그렇게 생각을 합니다.",
+   "time": "06:55",
+   "located_time": "06:55",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "원/달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "역사적인 원달러 환율의 평균치가 한 1,50원 정도 되거든요. 그래서 1,50원 정도로 뭐 일시 일순간에 어떤 일이 벌어져서 이렇게 떨어질 수는 있지만 1,50원이 균형이 될 수는 없다. 소위 1,300원 1,350원의 균형으로 어 지금 올라서 있다. 강달라 유노몰이다.",
+   "time": "07:14",
+   "located_time": "07:18",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "원/달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "환율을 전망할 때 정점을 이제 550원에서 1300 초반대로 내려갈 것이다.이 11월까지를 겨냥해서 이렇게 의견을 드려왔었어요.",
+   "time": "07:44",
+   "located_time": "07:44",
+   "direction": "down",
+   "confidence": 0.904,
+   "probs": {
+    "up": 0.0,
+    "down": 0.904,
+    "neutral": 0.0007,
+    "none": 0.0953
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "달러 스테이블 코인",
+   "target": "달러 스테이블 코인",
+   "target_type": "crypto",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "달러 스테이블 코인이 환율과의 관계는 저는 오히려 약세화를 견인하는 장치다.",
+   "time": "12:22",
+   "located_time": "11:12",
+   "direction": "down",
+   "confidence": 0.6222,
+   "probs": {
+    "up": 0.3774,
+    "down": 0.6222,
+    "neutral": 0.0003,
+    "none": 0.0002
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "달러",
+   "target": "달러",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "미국의 다른 우리나라를 비롯한 화폐들의 약세는 피지 못할 것이고 달러는 더 많이 퍼트려질게 될 것이고 그에 따라서 달러의 어떤 힘은 더 강해질 것이다.",
+   "time": "15:37",
+   "located_time": "15:37",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "달러",
+   "target": "달러",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "달러를 많이 풀어서 많이 퍼트리고 싶은 거잖아요. 경기 부흥시키고 그다음에 외국에 나가 있는 기업들 온쇼시키고 그런 것들을 하고 싶은 건데이 지금이 스테이블 코인이 확산된다는 거는 어떻게 보면은 새로운 수요를 또 만들어 낸다는 거거든요. 원래 없던 달러의 어떤 없던 수요를 만들어 내서 달러를 많이 풀겠다라는 관점에서는 사실은 결국에는 트럼프 정부가 생각하는 어 목표에는 동일한 얘기인 거 같고요.",
+   "time": "14:54",
+   "located_time": "14:57",
+   "direction": "up",
+   "confidence": 0.9929,
+   "probs": {
+    "up": 0.9929,
+    "down": 0.0007,
+    "neutral": 0.0036,
+    "none": 0.0028
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  }
+ ]
+}

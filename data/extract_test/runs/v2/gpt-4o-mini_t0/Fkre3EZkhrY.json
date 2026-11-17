@@ -1,0 +1,69 @@
+{
+ "video_id": "Fkre3EZkhrY",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 13.2,
+ "usage": {
+  "completion_tokens": 301,
+  "prompt_tokens": 10475,
+  "total_tokens": 10776,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"비트코인\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"비트코인 가격은 지금 올라가고 있거든요. 8월부터 보통 원래 우리가 알고 있던 상식대로라면 비트코인도 가격이 좀 주춤해야 되는데 어쨌든 반등을 하고 있다.\",\"time\":\"00:30\",\"confidence\":0.9},{\"target_raw\":\"비트코인\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"비트코인 가격은 상대적으로 뭐 선방을 하고 있다 이렇게 표현을 해 보면 그것은 국채 금리가 누르고 있음에도 불구하고 향후에 어떤 기대되는 퍼포먼스가 있는 거죠. 어떤 역할을 해 줄 것이다. 돈이 그쪽으로 몰릴 것이다 하고 저는 생각을 하고요.\",\"time\":\"04:44\",\"confidence\":0.9},{\"target_raw\":\"비트코인\",\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"비트코인 가격이 거의 30% 올랐습니다.\",\"time\":\"10:20\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "비트코인 가격은 지금 올라가고 있거든요. 8월부터 보통 원래 우리가 알고 있던 상식대로라면 비트코인도 가격이 좀 주춤해야 되는데 어쨌든 반등을 하고 있다.",
+   "time": "00:30",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "비트코인 가격은 상대적으로 뭐 선방을 하고 있다 이렇게 표현을 해 보면 그것은 국채 금리가 누르고 있음에도 불구하고 향후에 어떤 기대되는 퍼포먼스가 있는 거죠. 어떤 역할을 해 줄 것이다. 돈이 그쪽으로 몰릴 것이다 하고 저는 생각을 하고요.",
+   "time": "04:44",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "비트코인",
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "비트코인 가격이 거의 30% 올랐습니다.",
+   "time": "10:20",
+   "confidence": 0.9
+  }
+ ]
+}

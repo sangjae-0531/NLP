@@ -1,0 +1,346 @@
+{
+ "video_id": "FzHMUHEbuwY",
+ "run": "gpt-5-mini_low",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07",
+  "reasoning_effort": "low"
+ },
+ "prompt_version": "v6a",
+ "seconds": 40.1,
+ "usage": {
+  "completion_tokens": 3360,
+  "prompt_tokens": 22746,
+  "total_tokens": 26106,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 960,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 22746,
+  "completion_tokens": 3360
+ },
+ "finish_reason": "stop",
+ "input_chars": 35304,
+ "raw": "{\n  \"outline\": [\n    {\n      \"anchor\": \"하이퍼스케일러랑 돈을 나눠 가는게 제가 볼 땐 되게 큰 요인인 것 같아요.\",\n      \"topic\": \"국채금리 상승 원인 요약(물가·부채·하이퍼스케일러 자금수요)\",\n      \"targets\": [\n        \"국채금리\",\n        \"빅테크(하이퍼스케일러)\"\n      ],\n      \"whose\": \"own\"\n    },\n    {\n      \"anchor\": \"지금은 60불대면 안정이지라고 생각하지만 갑자기 40불대 이렇게 갈 수도 있는 거예요.\",\n      \"topic\": \"국제유가(유가 변동성) 설명\",\n      \"targets\": [\n        \"국제 유가\"\n      ],\n      \"whose\": \"own\"\n    },\n    {\n      \"anchor\": \"국채 금리가 정점을 짓고 떨어질 소진에 있다라고 저는 보고 있고요.\",\n      \"topic\": \"국채 금리 향방(정점·하락 가능성) 주장\",\n      \"targets\": [\n        \"국채금리\"\n      ],\n      \"whose\": \"own\"\n    },\n    {\n      \"anchor\": \"근데이 고금리가 지속되면 지속될수록 빅테크의 시장 점유율은 더 올라갈 거 같아요.\",\n      \"topic\": \"고금리 환경에서 빅테크 우위(점유율 상승)\",\n      \"targets\": [\n        \"빅테크\",\n        \"나스닥\"\n      ],\n      \"whose\": \"own\"\n    },\n    {\n      \"anchor\": \"주식을 정리하고 더 안전해 보이는 빅테크 주식으로 넘겨오면서 주가 지수는 최고치를 기록하는게\",\n      \"topic\": \"포트폴리오 재배치 제안(안전해보이는 빅테크로 이동)\",\n      \"targets\": [\n        \"빅테크\",\n        \"주식(개별주식)\"\n      ],\n      \"whose\": \"own\"\n    },\n    {\n      \"anchor\": \"제가 볼 때 미국에 물가 못 잡는 것도 한 몇 년 된 얘기인 거 같고 그리고 전쟁도 마찬가지인 것 같고 부채 문제도 어제 오늘 일이 아닌데\",\n      \"topic\": \"물가·부채의 지속성 및 금리 영향 논의\",\n      \"targets\": [\n        \"국채금리\"\n      ],\n      \"whose\": \"mixed\"\n    },\n    {\n      \"anchor\": \"연준의 매입세가 극도로 작아졌습니다. 근래 중에 가장 작아졌어요. 80%가 거의 비연준이에요.\",\n      \"topic\": \"국채 매수 주체 변화(비연준 비중 확대) 설명\",\n      \"targets\": [\n        \"국채금리\"\n      ],\n      \"whose\": \"own\"\n    },\n    {\n      \"anchor\": \"국채 금리가 폭발했는데 통상적으로 국채 금리가 우르면 당연히 자산 시장은 완전히 짓눌논리잖아요.\",\n      \"topic\": \"국채금리 상승의 통상적 자산 영향(주가 하락) 논의\",\n      \"targets\": [\n        \"주식시장\",\n        \"나스닥\"\n      ],\n      \"whose\": \"none\"\n    },\n    {\n      \"anchor\": \"AI라는 새로운 기술 그리고 저금리를 내주고 있는 과정이라고 생각하고 저는 긴축의 시대가 자발적인 긴축이라기보다는 타이적인 긴축의 시대로 들어가고 있.\",\n      \"topic\": \"금리·통화·재정 구조와 긴축 여부 논쟁\",\n      \"targets\": [\n        \"금리\"\n      ],\n      \"whose\": \"mixed\"\n    },\n    {\n      \"anchor\": \"환율과 국채 금리가 비슷한 흐름처럼 환율도 제가 그동안 전망을 말씀드렸던게 강달러 뉴노멀이지만 그렇하지만 환율이 1,550원을 찍고 1,300원을 향해 내려온다.\",\n      \"topic\": \"환율(원/달러) 전망\",\n      \"targets\": [\n        \"원/달러\"\n      ],\n      \"whose\": \"own\"\n    },\n    {\n      \"anchor\": \"제가 생각하기에는 지금은 재정지배 현상으로서 저는 보고 있습니다.\",\n      \"topic\": \"재정지배(피스컬 도미넌스) 주장\",\n      \"targets\": [\n        \"국채금리\",\n        \"재정(정책)\"\n      ],\n      \"whose\": \"own\"\n    },\n    {\n      \"anchor\": \"AI 속도 조절론이 부상에 있습니다. 큰 틀에서 AI 속도 조절론을 어떻게 바라보고 계신지\",\n      \"topic\": \"AI 속도조절론 토론(안보·경쟁·검증)\",\n      \"targets\": [\n        \"AI 관련주\",\n        \"테크 섹터\"\n      ],\n      \"whose\": \"mixed\"\n    }\n  ],\n  \"calls\": [\n    {\n      \"quote\": \"국채 금리가 정점을 짓고 떨어질 소진에 있다라고 저는 보고 있고요.\",\n      \"is_forward\": true,\n      \"is_own_view\": true,\n      \"is_price_view\": true,\n      \"target\": \"국채금리\",\n      \"target_type\": \"rate\",\n      \"direction\": \"down\",\n      \"call_type\": \"forecast\",\n      \"horizon\": \"unspecified\",\n      \"condition\": null\n    },\n    {\n      \"quote\": \"다만 떨어진다 하더라도 5%대 국채금리 10년물 기준으로 평범한 국채 금리라고 받아들이기 시작한다.\",\n      \"is_forward\": true,\n      \"is_own_view\": true,\n      \"is_price_view\": true,\n      \"target\": \"국채금리\",\n      \"target_type\": \"rate\",\n      \"direction\": \"neutral\",\n      \"call_type\": \"forecast\",\n      \"horizon\": \"unspecified\",\n      \"condition\": null\n    },\n    {\n      \"quote\": \"오히려이 고금리가 지속되면 지속될수록 빅테크의 시장 점유율은 더 올라갈 거 같아요.\",\n      \"is_forward\": true,\n      \"is_own_view\": true,\n      \"is_price_view\": false,\n      \"target\": \"빅테크\",\n      \"target_type\": \"sector\",\n      \"direction\": \"up\",\n      \"call_type\": \"forecast\",\n      \"horizon\": \"unspecified\",\n      \"condition\": null\n    },\n    {\n      \"quote\": \"주식을 정리하고 더 안전해 보이는 빅테크 주식으로 넘겨오면서 주가 지수는 최고치를 기록하는게 어찌 보면 되게 안 맞는 말인 거 같잖아요.\",\n      \"is_forward\": true,\n      \"is_own_view\": true,\n      \"is_price_view\": true,\n      \"target\": \"빅테크\",\n      \"target_type\": \"sector\",\n      \"direction\": \"up\",\n      \"call_type\": \"action\",\n      \"horizon\": \"unspecified\",\n      \"condition\": null\n    },\n    {\n      \"quote\": \"지금은 60불대면 안정이지라고 생각하지만 갑자기 40불대 이렇게 갈 수도 있는 거예요.\",\n      \"is_forward\": true,\n      \"is_own_view\": true,\n      \"is_price_view\": true,\n      \"target\": \"국제 유가\",\n      \"target_type\": \"commodity\",\n      \"direction\": \"down\",\n      \"call_type\": \"forecast\",\n      \"horizon\": \"half\",\n      \"condition\": null\n    },\n    {\n      \"quote\": \"금리가 빠르게 내려오기는 어렵다라고 저는 생각하고 있는데 여기서 변수는 물가인 것 같아요.\",\n      \"is_forward\": true,\n      \"is_own_view\": true,\n      \"is_price_view\": true,\n      \"target\": \"국채금리\",\n      \"target_type\": \"rate\",\n      \"direction\": \"neutral\",\n      \"call_type\": \"forecast\",\n      \"horizon\": \"quarter\",\n      \"condition\": null\n    },\n    {\n      \"quote\": \"환율과 국채 금리가 비슷한 흐름처럼 환율도 제가 그동안 전망을 말씀드렸던게 강달러 뉴노멀이지만 그렇하지만 환율이 1,550원을 찍고 1,300원을 향해 내려온다.\",\n      \"is_forward\": true,\n      \"is_own_view\": true,\n      \"is_price_view\": true,\n      \"target\": \"원/달러\",\n      \"target_type\": \"fx\",\n      \"direction\": \"down\",\n      \"call_type\": \"forecast\",\n      \"horizon\": \"quarter\",\n      \"condition\": null\n    },\n    {\n      \"quote\": \"국채 금리가 이렇게 누르고일 때 있을 때는 다른 자산으로론 돈이 집중되기가 어렵겠다. 근데 오로지 한 영역만 그니까 주식 시장도 아니에요. 사실은 주식 시장 안에서도 방금 말씀하셨던 그 AI 영역에서만 AI 밸류체인 안에서만 말 그대로 국채 금리를 훨씬 뛰어넘는 수익성 증가율을 보여주고 있거든요.\",\n      \"is_forward\": true,\n      \"is_own_view\": true,\n      \"is_price_view\": true,\n      \"target\": \"주식(테크·AI 관련주)\",\n      \"target_type\": \"sector\",\n      \"direction\": \"up\",\n      \"call_type\": \"forecast\",\n      \"horizon\": \"unspecified\",\n      \"condition\": null\n    },\n    {\n      \"quote\": \"저는 금리가 올라간 이유가 첫 번째는 물가고 부채고 세 번째는 이제 돈을 나눠 갖게 되는요 자금 시장의 구조의 변화인데 부채도 그렇고 돈을 나눠 갖는 구조도 그렇고 내년에도 그렇게 크게 달라질 거 같지 않아요.\",\n      \"is_forward\": true,\n      \"is_own_view\": true,\n      \"is_price_view\": true,\n      \"target\": \"국채금리\",\n      \"target_type\": \"rate\",\n      \"direction\": \"neutral\",\n      \"call_type\": \"forecast\",\n      \"horizon\": \"quarter\",\n      \"condition\": null\n    },\n    {\n      \"quote\": \"제가 보기에 통화긴축은 맞아요. 통화정책만 보면 긴축적으로 스탠스가 바뀐 건 맞지만 재정정책 관점에서는 전혀 긴축에는 안 중에도 없다. 이게 지금 재정지배 현상으로서 저는 보고 있습니다.\",\n      \"is_forward\": true,\n      \"is_own_view\": true,\n      \"is_price_view\": false,\n      \"target\": \"재정(정책)\",\n      \"target_type\": \"other\",\n      \"direction\": \"neutral\",\n      \"call_type\": \"forecast\",\n      \"horizon\": \"unspecified\",\n      \"condition\": null\n    }\n  ]\n}",
+ "outline": [
+  {
+   "anchor": "하이퍼스케일러랑 돈을 나눠 가는게 제가 볼 땐 되게 큰 요인인 것 같아요.",
+   "topic": "국채금리 상승 원인 요약(물가·부채·하이퍼스케일러 자금수요)",
+   "targets": [
+    "국채금리",
+    "빅테크(하이퍼스케일러)"
+   ],
+   "whose": "own",
+   "anchor_time": "00:00",
+   "anchor_match": "exact"
+  },
+  {
+   "anchor": "지금은 60불대면 안정이지라고 생각하지만 갑자기 40불대 이렇게 갈 수도 있는 거예요.",
+   "topic": "국제유가(유가 변동성) 설명",
+   "targets": [
+    "국제 유가"
+   ],
+   "whose": "own",
+   "anchor_time": "00:19",
+   "anchor_match": "exact"
+  },
+  {
+   "anchor": "국채 금리가 정점을 짓고 떨어질 소진에 있다라고 저는 보고 있고요.",
+   "topic": "국채 금리 향방(정점·하락 가능성) 주장",
+   "targets": [
+    "국채금리"
+   ],
+   "whose": "own",
+   "anchor_time": "00:25",
+   "anchor_match": "exact"
+  },
+  {
+   "anchor": "근데이 고금리가 지속되면 지속될수록 빅테크의 시장 점유율은 더 올라갈 거 같아요.",
+   "topic": "고금리 환경에서 빅테크 우위(점유율 상승)",
+   "targets": [
+    "빅테크",
+    "나스닥"
+   ],
+   "whose": "own",
+   "anchor_time": "00:04",
+   "anchor_match": "fuzzy"
+  },
+  {
+   "anchor": "주식을 정리하고 더 안전해 보이는 빅테크 주식으로 넘겨오면서 주가 지수는 최고치를 기록하는게",
+   "topic": "포트폴리오 재배치 제안(안전해보이는 빅테크로 이동)",
+   "targets": [
+    "빅테크",
+    "주식(개별주식)"
+   ],
+   "whose": "own",
+   "anchor_time": "15:29",
+   "anchor_match": "fuzzy"
+  },
+  {
+   "anchor": "제가 볼 때 미국에 물가 못 잡는 것도 한 몇 년 된 얘기인 거 같고 그리고 전쟁도 마찬가지인 것 같고 부채 문제도 어제 오늘 일이 아닌데",
+   "topic": "물가·부채의 지속성 및 금리 영향 논의",
+   "targets": [
+    "국채금리"
+   ],
+   "whose": "mixed",
+   "anchor_time": "04:07",
+   "anchor_match": "exact"
+  },
+  {
+   "anchor": "연준의 매입세가 극도로 작아졌습니다. 근래 중에 가장 작아졌어요. 80%가 거의 비연준이에요.",
+   "topic": "국채 매수 주체 변화(비연준 비중 확대) 설명",
+   "targets": [
+    "국채금리"
+   ],
+   "whose": "own",
+   "anchor_time": "09:44",
+   "anchor_match": "exact"
+  },
+  {
+   "anchor": "국채 금리가 폭발했는데 통상적으로 국채 금리가 우르면 당연히 자산 시장은 완전히 짓눌논리잖아요.",
+   "topic": "국채금리 상승의 통상적 자산 영향(주가 하락) 논의",
+   "targets": [
+    "주식시장",
+    "나스닥"
+   ],
+   "whose": "none",
+   "anchor_time": "10:49",
+   "anchor_match": "exact"
+  },
+  {
+   "anchor": "AI라는 새로운 기술 그리고 저금리를 내주고 있는 과정이라고 생각하고 저는 긴축의 시대가 자발적인 긴축이라기보다는 타이적인 긴축의 시대로 들어가고 있.",
+   "topic": "금리·통화·재정 구조와 긴축 여부 논쟁",
+   "targets": [
+    "금리"
+   ],
+   "whose": "mixed",
+   "anchor_time": "00:36",
+   "anchor_match": "exact"
+  },
+  {
+   "anchor": "환율과 국채 금리가 비슷한 흐름처럼 환율도 제가 그동안 전망을 말씀드렸던게 강달러 뉴노멀이지만 그렇하지만 환율이 1,550원을 찍고 1,300원을 향해 내려온다.",
+   "topic": "환율(원/달러) 전망",
+   "targets": [
+    "원/달러"
+   ],
+   "whose": "own",
+   "anchor_time": "36:37",
+   "anchor_match": "fuzzy"
+  },
+  {
+   "anchor": "제가 생각하기에는 지금은 재정지배 현상으로서 저는 보고 있습니다.",
+   "topic": "재정지배(피스컬 도미넌스) 주장",
+   "targets": [
+    "국채금리",
+    "재정(정책)"
+   ],
+   "whose": "own",
+   "anchor_time": "00:57",
+   "anchor_match": "fuzzy"
+  },
+  {
+   "anchor": "AI 속도 조절론이 부상에 있습니다. 큰 틀에서 AI 속도 조절론을 어떻게 바라보고 계신지",
+   "topic": "AI 속도조절론 토론(안보·경쟁·검증)",
+   "targets": [
+    "AI 관련주",
+    "테크 섹터"
+   ],
+   "whose": "mixed",
+   "anchor_time": "60:51",
+   "anchor_match": "exact"
+  }
+ ],
+ "calls": [
+  {
+   "quote": "국채 금리가 정점을 짓고 떨어질 소진에 있다라고 저는 보고 있고요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "국채금리",
+   "target_type": "rate",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:25",
+   "time": "00:25",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "다만 떨어진다 하더라도 5%대 국채금리 10년물 기준으로 평범한 국채 금리라고 받아들이기 시작한다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "국채금리",
+   "target_type": "rate",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:29",
+   "time": "00:29",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "오히려이 고금리가 지속되면 지속될수록 빅테크의 시장 점유율은 더 올라갈 거 같아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "빅테크",
+   "target_type": "sector",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:04",
+   "time": "00:04",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "주식을 정리하고 더 안전해 보이는 빅테크 주식으로 넘겨오면서 주가 지수는 최고치를 기록하는게 어찌 보면 되게 안 맞는 말인 거 같잖아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "빅테크",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "15:29",
+   "time": "15:29",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "지금은 60불대면 안정이지라고 생각하지만 갑자기 40불대 이렇게 갈 수도 있는 거예요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "국제 유가",
+   "target_type": "commodity",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "half",
+   "condition": null,
+   "located_time": "00:19",
+   "time": "00:19",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "금리가 빠르게 내려오기는 어렵다라고 저는 생각하고 있는데 여기서 변수는 물가인 것 같아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "국채금리",
+   "target_type": "rate",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "29:42",
+   "time": "29:42",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "환율과 국채 금리가 비슷한 흐름처럼 환율도 제가 그동안 전망을 말씀드렸던게 강달러 뉴노멀이지만 그렇하지만 환율이 1,550원을 찍고 1,300원을 향해 내려온다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "원/달러",
+   "target_type": "fx",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "36:37",
+   "time": "36:37",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "국채 금리가 이렇게 누르고일 때 있을 때는 다른 자산으로론 돈이 집중되기가 어렵겠다. 근데 오로지 한 영역만 그니까 주식 시장도 아니에요. 사실은 주식 시장 안에서도 방금 말씀하셨던 그 AI 영역에서만 AI 밸류체인 안에서만 말 그대로 국채 금리를 훨씬 뛰어넘는 수익성 증가율을 보여주고 있거든요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "주식(테크·AI 관련주)",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "17:38",
+   "time": "17:38",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "저는 금리가 올라간 이유가 첫 번째는 물가고 부채고 세 번째는 이제 돈을 나눠 갖게 되는요 자금 시장의 구조의 변화인데 부채도 그렇고 돈을 나눠 갖는 구조도 그렇고 내년에도 그렇게 크게 달라질 거 같지 않아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "국채금리",
+   "target_type": "rate",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "29:23",
+   "time": "29:23",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "제가 보기에 통화긴축은 맞아요. 통화정책만 보면 긴축적으로 스탠스가 바뀐 건 맞지만 재정정책 관점에서는 전혀 긴축에는 안 중에도 없다. 이게 지금 재정지배 현상으로서 저는 보고 있습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "재정(정책)",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:48",
+   "time": "00:48",
+   "quote_match": "fuzzy",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

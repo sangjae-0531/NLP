@@ -1,0 +1,201 @@
+{
+ "video_id": "FzHMUHEbuwY",
+ "run": "gpt-4.1-mini_t0.5",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0.5
+ },
+ "prompt_version": "v2",
+ "seconds": 17.1,
+ "usage": {
+  "completion_tokens": 1709,
+  "prompt_tokens": 34024,
+  "total_tokens": 35733,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 33792,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"국채 금리 10년물\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"국채 금리가 정점을 짓고 떨어질 소진에 있다라고 저는 보고 있고요 다만 떨어진다 하더라도 5%대 국채금리 10년물 기준으로 평범한 국채 금리라고 받아들이기 시작한다\",\"time\":\"00:27\",\"confidence\":0.9},{\"target_raw\":\"나스닥\",\"target\":\"나스닥\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"근데 왜 나스닥은 연일 최고치를 찍습니까 하는 질문을 많이들 하고 계세요 지금 나스닥 같은 경우에는 어쨌거나 빅테크들이 지금 당장 이익이 꺾이는 것도 아니고 성장률도 좋고 이익도 잘 나오고 그런 상황입니다\",\"time\":\"11:03\",\"confidence\":0.9},{\"target_raw\":\"빅테크\",\"target\":\"빅테크주\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"오히려 고금리가 지속되면 지속될수록 작은 기업들이 충격을 받으면서 빅테크의 시장 점유율은 더 올라갈 거 같아요\",\"time\":\"11:34\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"국채 금리가 폭발했는데 통상적으로 국채 금리가 우르면 자산 시장은 완전히 짓눌논리잖아요 통상적인 논리가 그렇고 근데 왜 나스닥은 연일 최고치를 찍습니까\",\"time\":\"10:52\",\"confidence\":0.8},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"국제 유가가 75불까지 내려가면\",\"quote\":\"만약에 국제 휴가가 오늘 뭐 90몇 불인데 또 뭐 종전하고 뭐 일주일 안에 뭐 어쩌고 저쩌고 요즘도 얘기를 하잖아요 그래서 갑자기 뭐 한 75불까지만 내려가도 미국의 기준 금리 인상에 대한 전망은 상당 부분 후퇴할 테고 미국의 금리도 엄청 낮아지진 않아도 아 한 숨 돌렸다 이러면서 뭐 앞에 다시 4자를 볼 수 있고 이런 정도의 흐름은 저도 가능할 거라고 생각하거든요\",\"time\":\"29:55\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"중동 전쟁이 완화된다면\",\"quote\":\"저의 의견은 중동 전쟁이 이미 공포감의 정점은 찍고 완화된다에 초점을 두고 있습니다 그래서 국채 금리가 정점을 짓고 떨어질 소진이 있다라고 저는 보고 있고요\",\"time\":\"39:07\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"국채 금리가 정점을 짓고 떨어질 소진이 있다라고 저는 보고 있고요 다만 떨어진다 하더라도 5%대 국채 금리 10년물 기준으로 그것을 평범한 기준 금리 국채 금리라고 받아들이기 시작한다\",\"time\":\"39:07\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"국채 금리가 높은 수준을 유지할 수밖에 없어요 실제 그렇습니다 그래서 부채도 그렇고요 근데 또 한 가지 요인이 지정학적 불안과 물가라고 한다면 문제는 뭐 지정학적 긴장감만 해소되면 상당 부분 또 하방 요인으로 작용하니까 국채 금리는 뭐 떨어지는 흐름이 될 수 있다\",\"time\":\"45:26\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"중동 전쟁 완화 및 국제 유가 안정화\",\"quote\":\"저의 의견은 중동 전쟁이 공포감의 정점 찍고 완화되고 지정학적 긴장감 완화되면 국제 유가도 하방 요인으로 작용하니까 국채 금리는 떨어지는 흐름이 될 수 있다\",\"time\":\"45:26\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"우리가 길게 보면 리만 브라더스 붕괴 이후에 10년에서 15년 동안 경험하던 저금리의 시대는 가고 있다고 사실 생각해요\",\"time\":\"46:47\",\"confidence\":0.9},{\"target_raw\":\"국채 금리\",\"target\":\"미국 10년 국채금리\",\"target_type\":\"rate\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null,\"quote\":\"긴축의 시대가 자발적인 긴축이라기보다는 타이적인 긴축의 시대로 들어가고 있다\",\"time\":\"48:23\",\"confidence\":0.9},{\"target_raw\":\"원/달러 환율\",\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"none\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"환율도 제가 그동안 전망을 말씀드렸던게 강달러 뉴노멀이지만 그렇지만 환율이 1,550원을 찍고 1,300원을 향해 내려온다 1100원대를 향해 내려오지 않는다 강달러 유노멀리지만 환율이 정점을 찍고 안정화될 수 있다\",\"time\":\"36:40\",\"confidence\":0.7},{\"target_raw\":\"빅테크\",\"target\":\"빅테크주\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"빅테크들이 지금 당장 이익이 꺾이는 것도 아니고 성장률도 좋고 이익도 잘 나오고 그런 상황입니다 그리고 금리가 올라가는 거의 타격을 빅테크가 받느냐 그건 아닌 거 같아요 오히려 고금리가 지속되면 지속될수록 작은 기업들이 충격을 받으면서 빅테크의 시장 점유율은 더 올라갈 거 같아요\",\"time\":\"11:18\",\"confidence\":0.9},{\"target_raw\":\"나스닥\",\"target\":\"나스닥\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"국채 금리가 폭발했는데 통상적으로 국채 금리가 우르면 당연히 자산 시장은 완전히 짓눌논리잖아요 통상적인 논리가 그렇고 근데 왜 나스닥은 연일 최고치를 찍습니까 하는 질문을 많이들 하고 계세요\",\"time\":\"10:52\",\"confidence\":0.8}]}",
+ "calls": [
+  {
+   "target_raw": "국채 금리 10년물",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "국채 금리가 정점을 짓고 떨어질 소진에 있다라고 저는 보고 있고요 다만 떨어진다 하더라도 5%대 국채금리 10년물 기준으로 평범한 국채 금리라고 받아들이기 시작한다",
+   "time": "00:27",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "나스닥",
+   "target": "나스닥",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "근데 왜 나스닥은 연일 최고치를 찍습니까 하는 질문을 많이들 하고 계세요 지금 나스닥 같은 경우에는 어쨌거나 빅테크들이 지금 당장 이익이 꺾이는 것도 아니고 성장률도 좋고 이익도 잘 나오고 그런 상황입니다",
+   "time": "11:03",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "빅테크",
+   "target": "빅테크주",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "오히려 고금리가 지속되면 지속될수록 작은 기업들이 충격을 받으면서 빅테크의 시장 점유율은 더 올라갈 거 같아요",
+   "time": "11:34",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "국채 금리가 폭발했는데 통상적으로 국채 금리가 우르면 자산 시장은 완전히 짓눌논리잖아요 통상적인 논리가 그렇고 근데 왜 나스닥은 연일 최고치를 찍습니까",
+   "time": "10:52",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "국제 유가가 75불까지 내려가면",
+   "quote": "만약에 국제 휴가가 오늘 뭐 90몇 불인데 또 뭐 종전하고 뭐 일주일 안에 뭐 어쩌고 저쩌고 요즘도 얘기를 하잖아요 그래서 갑자기 뭐 한 75불까지만 내려가도 미국의 기준 금리 인상에 대한 전망은 상당 부분 후퇴할 테고 미국의 금리도 엄청 낮아지진 않아도 아 한 숨 돌렸다 이러면서 뭐 앞에 다시 4자를 볼 수 있고 이런 정도의 흐름은 저도 가능할 거라고 생각하거든요",
+   "time": "29:55",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "중동 전쟁이 완화된다면",
+   "quote": "저의 의견은 중동 전쟁이 이미 공포감의 정점은 찍고 완화된다에 초점을 두고 있습니다 그래서 국채 금리가 정점을 짓고 떨어질 소진이 있다라고 저는 보고 있고요",
+   "time": "39:07",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "국채 금리가 정점을 짓고 떨어질 소진이 있다라고 저는 보고 있고요 다만 떨어진다 하더라도 5%대 국채 금리 10년물 기준으로 그것을 평범한 기준 금리 국채 금리라고 받아들이기 시작한다",
+   "time": "39:07",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "국채 금리가 높은 수준을 유지할 수밖에 없어요 실제 그렇습니다 그래서 부채도 그렇고요 근데 또 한 가지 요인이 지정학적 불안과 물가라고 한다면 문제는 뭐 지정학적 긴장감만 해소되면 상당 부분 또 하방 요인으로 작용하니까 국채 금리는 뭐 떨어지는 흐름이 될 수 있다",
+   "time": "45:26",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "중동 전쟁 완화 및 국제 유가 안정화",
+   "quote": "저의 의견은 중동 전쟁이 공포감의 정점 찍고 완화되고 지정학적 긴장감 완화되면 국제 유가도 하방 요인으로 작용하니까 국채 금리는 떨어지는 흐름이 될 수 있다",
+   "time": "45:26",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "우리가 길게 보면 리만 브라더스 붕괴 이후에 10년에서 15년 동안 경험하던 저금리의 시대는 가고 있다고 사실 생각해요",
+   "time": "46:47",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "국채 금리",
+   "target": "미국 10년 국채금리",
+   "target_type": "rate",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "긴축의 시대가 자발적인 긴축이라기보다는 타이적인 긴축의 시대로 들어가고 있다",
+   "time": "48:23",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "원/달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "환율도 제가 그동안 전망을 말씀드렸던게 강달러 뉴노멀이지만 그렇지만 환율이 1,550원을 찍고 1,300원을 향해 내려온다 1100원대를 향해 내려오지 않는다 강달러 유노멀리지만 환율이 정점을 찍고 안정화될 수 있다",
+   "time": "36:40",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "빅테크",
+   "target": "빅테크주",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "빅테크들이 지금 당장 이익이 꺾이는 것도 아니고 성장률도 좋고 이익도 잘 나오고 그런 상황입니다 그리고 금리가 올라가는 거의 타격을 빅테크가 받느냐 그건 아닌 거 같아요 오히려 고금리가 지속되면 지속될수록 작은 기업들이 충격을 받으면서 빅테크의 시장 점유율은 더 올라갈 거 같아요",
+   "time": "11:18",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "나스닥",
+   "target": "나스닥",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "국채 금리가 폭발했는데 통상적으로 국채 금리가 우르면 당연히 자산 시장은 완전히 짓눌논리잖아요 통상적인 논리가 그렇고 근데 왜 나스닥은 연일 최고치를 찍습니까 하는 질문을 많이들 하고 계세요",
+   "time": "10:52",
+   "confidence": 0.8
+  }
+ ]
+}

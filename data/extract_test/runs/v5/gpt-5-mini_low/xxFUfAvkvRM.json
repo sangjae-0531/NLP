@@ -1,0 +1,88 @@
+{
+ "video_id": "xxFUfAvkvRM",
+ "run": "gpt-5-mini_low",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07",
+  "reasoning_effort": "low"
+ },
+ "prompt_version": "v5",
+ "seconds": 13.7,
+ "usage": {
+  "completion_tokens": 1214,
+  "prompt_tokens": 4882,
+  "total_tokens": 6096,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 960,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 5652,
+ "raw": "{\"calls\":[{\"quote\":\"AI에 대한 수요는 엄청나게 커질 거라는 생각은 변함이 없어요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"AI\",\"target_type\":\"sector\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그렇게 하기 위해서는 다시 AI의 투자에 대한 모델과 인프라 쪽에 수요가 생기면서 회복될 수 있다라는 생각을 하는게 어떨까라는 생각이 듭니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"AI 인프라\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"흔들릴 수 있다라는 점을 감안하셔 가지고 투자 판단하시면 좋을 것 같습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"AI\",\"target_type\":\"sector\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "AI에 대한 수요는 엄청나게 커질 거라는 생각은 변함이 없어요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "AI",
+   "target_type": "sector",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "02:09",
+   "time": "02:09",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "그렇게 하기 위해서는 다시 AI의 투자에 대한 모델과 인프라 쪽에 수요가 생기면서 회복될 수 있다라는 생각을 하는게 어떨까라는 생각이 듭니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "AI 인프라",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "05:37",
+   "time": "05:37",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "흔들릴 수 있다라는 점을 감안하셔 가지고 투자 판단하시면 좋을 것 같습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "AI",
+   "target_type": "sector",
+   "direction": "neutral",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "10:50",
+   "time": "10:50",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

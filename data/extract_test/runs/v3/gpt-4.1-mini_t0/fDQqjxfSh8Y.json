@@ -1,0 +1,187 @@
+{
+ "video_id": "fDQqjxfSh8Y",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 17.1,
+ "usage": {
+  "prompt_tokens": 23987,
+  "completion_tokens": 1310,
+  "stage1_prompt_tokens": 12120,
+  "stage1_completion_tokens": 1302
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "갚게 되는 거는 누가 갚게 되냐? 미래 대세가 이제 갚게 된다 그래서 이거는 어쩔 수 없이이 달러의 화폐 질서는 부채를 발행해서 계속 불러갈 수밖에 없는 구조다 보니까 미래 세대의 불을 계속해서 이제 현재 세대를 당겨서 갈 수밖에 없는 구조다 요렇게 보시면 될 거 같아요",
+   "time": "18:02",
+   "located_time": "00:10",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "quote": "미국 정부의 부채 비율도 요거 많이 보셨을 텐데 GDP 대비 정부 부채 비율이 지금 100% 넘었 네 넘어 넘었고이 2056년에는 175%까지 상승할 거다 지금 그런 전망을 내놓고 있습니다 심각한 수준이잖아요",
+   "time": "20:46",
+   "located_time": "20:44",
+   "direction": "none",
+   "confidence": 0.9974,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0025,
+    "neutral": 0.0002,
+    "none": 0.9974
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "지속 불가능한 재정 구조를 가지고 있다 경고다",
+   "time": "20:37",
+   "located_time": "20:37",
+   "direction": "down",
+   "confidence": 0.5,
+   "probs": {
+    "up": 0.0,
+    "down": 0.5,
+    "neutral": 0.0,
+    "none": 0.5
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "미국 국채 발행에 대한 순이자 지출이 사실 미국도 국방비 지출 엄청 많이 하는 나라인데 2024년에 이미 국방비를 이제 초과를 했고요 그 메디케어도 같 메디케어에도 이제 지출을 굉장히 많이 하고 있는데 2024년에 같이 요거보다도 더 많이 순이자 지출로 비용이 나가고 있다 이게 굉장히 이제 심각한 상황인 거죠",
+   "time": "22:27",
+   "located_time": "22:27",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "이렇게 해서 부채를 엄청나게 찍어 되면 부채를 찍어서 국채를 발행해서 소비하는 건 지금 현재 세대가 소비를 하게 되는 건데 갚게 되는 거는 누가 갚게 되냐? 미래 대세가 이제 갚게 된다 그래서 이거는 어쩔 수 없이이 달러의 화폐 질서는 부채를 발행해서 계속 불러갈 수밖에 없는 구조다 보니까 미래 세대의 불을 계속해서 이제 현재 세대를 당겨서 갈 수밖에 없는 구조다 요렇게 보시면 될 거 같아요",
+   "time": "17:53",
+   "located_time": "17:51",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "미국 국채를 누가 살 거냐에 대한 질문을 할 수밖에 없고 그러면 원래 이제 금융 이기에 제가 하나 또 질문을 드리면 금융 이기에 미국체를 가장 많이 산 주체는 누구였을까요? 금융위기 이후에 네 중국 아닌가요? 어 많은 분들이 이제 중국을 얘기를 하시는데 연준이 예 연준이 사실은 국채 매입을 가장 많이 했고요 그리고 그다음이 이제 이런 말씀 주신 해외 중앙은행들이 이제 국채 매수를 했고 미국 내 그 연기금들 그다음으로 많이 샀습니다",
+   "time": "23:01",
+   "located_time": "23:01",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "중국이 2016년부터 뭐 팔고 있다 그런 얘기를 굉장히 많이 했는데 요거가 보시면 제가 이걸 2010년 하고 2026년을 비교를 했습니다 미국 국채를 누가 보유를 했는지 보유하은 규모를 좀 가져왔는데 보유 보시면은 이때는 미국 국채 발행 잔액이 9조 달러였습니다 구조달러 중에 이제 중국이 한 12% 그리고 일본이 한 10% 정도 들고 있었던 거예요 근데 일본이나 중국이 많이 팔지 않았습니다 우리가 뭐 중국 팔았네 안 팔았네 뭐 더 샀네 이런 얘기를 했지만 사실 규모로 따지면 거의 변화가 없는 거예요 근데 미국 국채 발행량이 이제 218조 달러가 넘어갔잖아요 28조 넘어가 네 이렇게 확 늘다 보니까 보유 비중이 중국이 3% 일본이 4% 정도밖에 되지 않습니다이 나머지를 아까 이제 연준이 채우고 있고 그다음에 미국의 연기금들이 주로 이제이 부분을 채우고 있었고요",
+   "time": "24:20",
+   "located_time": "24:20",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "미국 국채",
+   "target": "미국 국채",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "더 이상은 내가 못 속겠다 내 뻔할 뻔자 너네들 뭐 이런 상황인데 안 사고 싶다 이런 겁니다 네 그렇죠 그래서 이제 보시면은 이제 2010년에는 전체 해외 중앙은행들이 보유했던게 거의 네 50% 이게 꾸준하게 늘어나는 것도 보면은 1970년에 닉슨 쇼크가 있은 이후로 그때부터 시작해 가지고 이게 시작된 거고 어 외국인들이 더 많이 빌려주고 하다 보니까 이런 구조가 일어났었는데 점점점 그게 이제 줄어들다 보니까 이거는 이제 반대로 이제 연준이 사 줄 수밖에 없는 그런 상황이 된 그런 상황이 된 거죠",
+   "time": "26:11",
+   "located_time": "26:14",
+   "direction": "down",
+   "confidence": 0.4999,
+   "probs": {
+    "up": 0.0,
+    "down": 0.4999,
+    "neutral": 0.0001,
+    "none": 0.4999
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

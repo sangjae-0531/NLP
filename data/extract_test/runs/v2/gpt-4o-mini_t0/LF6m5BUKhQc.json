@@ -1,0 +1,57 @@
+{
+ "video_id": "LF6m5BUKhQc",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 16.0,
+ "usage": {
+  "completion_tokens": 203,
+  "prompt_tokens": 9054,
+  "total_tokens": 9257,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1024,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"주식\",\"target\":\"주식\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"short\",\"condition\":\"기회를 보면서 좀 현금 비중을 낮춰 가지고 뭔가를 살려고 합니다\",\"quote\":\"기회를 보면서 좀 현금 비중을 낮춰 가지고 뭔가를 살려고 합니다라고 했다가 어 상황이 안 좋은 거 같아서 그냥 20%는 가져 갈게요\",\"time\":\"04:40\",\"confidence\":0.8},{\"target_raw\":\"단기 채권\",\"target\":\"단기 채권\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"금리가 내려간다면\",\"quote\":\"내려간다면 내려간다는 거에 배팅하면은 단기 채권 혹은 장기 채권 ETF도 어 투자할 수 있겠죠\",\"time\":\"14:50\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "주식",
+   "target": "주식",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": "기회를 보면서 좀 현금 비중을 낮춰 가지고 뭔가를 살려고 합니다",
+   "quote": "기회를 보면서 좀 현금 비중을 낮춰 가지고 뭔가를 살려고 합니다라고 했다가 어 상황이 안 좋은 거 같아서 그냥 20%는 가져 갈게요",
+   "time": "04:40",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "단기 채권",
+   "target": "단기 채권",
+   "target_type": "other",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "금리가 내려간다면",
+   "quote": "내려간다면 내려간다는 거에 배팅하면은 단기 채권 혹은 장기 채권 ETF도 어 투자할 수 있겠죠",
+   "time": "14:50",
+   "confidence": 0.9
+  }
+ ]
+}

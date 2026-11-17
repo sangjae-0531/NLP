@@ -1,0 +1,45 @@
+{
+ "video_id": "HlcCoFd6sOM",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 2.2,
+ "usage": {
+  "completion_tokens": 146,
+  "prompt_tokens": 15450,
+  "total_tokens": 15596,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"SK 하이닉스\",\"target\":\"SK하이닉스\",\"target_type\":\"stock\",\"direction\":\"none\",\"call_type\":\"action\",\"horizon\":\"short\",\"condition\":\"솔리다임 IPO 추진 여부, 추가 자사주 매입 여부 등 단기 이슈에 따라 주가 영향\",\"quote\":\"이게 이제 그 단기적으로 보면 SK닉스 주가에 매우 예. 매우 중요한 이슈가 될 거 같고 또 하나는 그거죠. 이제 그 10월 중에 이제 자사주 매입 다 했잖아요. 소각 다 했는데 추가로 할 거냐.\",\"time\":\"26:27\",\"confidence\":0.5}]}",
+ "calls": [
+  {
+   "target_raw": "SK 하이닉스",
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": "솔리다임 IPO 추진 여부, 추가 자사주 매입 여부 등 단기 이슈에 따라 주가 영향",
+   "quote": "이게 이제 그 단기적으로 보면 SK닉스 주가에 매우 예. 매우 중요한 이슈가 될 거 같고 또 하나는 그거죠. 이제 그 10월 중에 이제 자사주 매입 다 했잖아요. 소각 다 했는데 추가로 할 거냐.",
+   "time": "26:27",
+   "confidence": 0.5
+  }
+ ]
+}

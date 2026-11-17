@@ -1,0 +1,82 @@
+{
+ "video_id": "kEEI9LxQxtc",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 9.0,
+ "usage": {
+  "prompt_tokens": 13515,
+  "completion_tokens": 492,
+  "stage1_prompt_tokens": 9156,
+  "stage1_completion_tokens": 489
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "AI를 활용하는 사람에 의해 대체되는 거죠. AI 트렌드를 명확하게 들여다봐야 됩니다.",
+   "target": "AI",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "AI를 활용하는 사람에 의해 대체되는 거죠. AI 트렌드를 명확하게 들여다봐야 됩니다.",
+   "time": "09:10",
+   "located_time": "00:25",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "결국 AI가 어떻게 메가 트렌드를 갖고 변화하는가를 얘기해 주고 학생들한테이 학생은 전국이 다양하잖아요. 여덟 개 산업 분야 뭐 때에 따라서 바뀔 수도 있겠지만 학생들의 특정 전공에서 어떤 일이 일어난지를 파악할 수 있게",
+   "target": "AI",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "결국 AI가 어떻게 메가 트렌드를 갖고 변화하는가를 얘기해 주고 학생들한테이 학생은 전국이 다양하잖아요. 여덟 개 산업 분야 뭐 때에 따라서 바뀔 수도 있겠지만 학생들의 특정 전공에서 어떤 일이 일어난지를 파악할 수 있게",
+   "time": "03:59",
+   "located_time": "03:59",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "결국은 다 퍼지잖아요. 그래서 어, 얼마 안 핵전쟁이라서 인류가 멸정하겠구나 그랬는데 안 그러고 있잖아요. 그러니까 그런 것에 비슷한 과정이 계속 AI 쪽에서도 일어날 거다. 근데 핵무기 개발 멈추지 않았죠. 그런 것처럼 AI의 발전도 멈추지는 않을 거다.",
+   "target": "AI",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "결국은 다 퍼지잖아요. 그래서 어, 얼마 안 핵전쟁이라서 인류가 멸정하겠구나 그랬는데 안 그러고 있잖아요. 그러니까 그런 것에 비슷한 과정이 계속 AI 쪽에서도 일어날 거다. 근데 핵무기 개발 멈추지 않았죠. 그런 것처럼 AI의 발전도 멈추지는 않을 거다.",
+   "time": "14:19",
+   "located_time": "14:00",
+   "direction": "none",
+   "confidence": 0.5621,
+   "probs": {
+    "up": 0.4378,
+    "down": 0.0,
+    "neutral": 0.0001,
+    "none": 0.5621
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

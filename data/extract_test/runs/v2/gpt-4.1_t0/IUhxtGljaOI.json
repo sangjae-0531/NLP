@@ -1,0 +1,69 @@
+{
+ "video_id": "IUhxtGljaOI",
+ "run": "gpt-4.1_t0",
+ "config": {
+  "model": "gpt-4.1-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 4.3,
+ "usage": {
+  "completion_tokens": 398,
+  "prompt_tokens": 8798,
+  "total_tokens": 9196,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1152,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"기준 금리\",\"target\":\"한국 기준금리\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":\"11월 초에 발표될 물가 등 지표에 따라 결정될 수 있음\",\"quote\":\"이제 한국은행은 한 번에 금통위 회의를 앞두고 있습니다. 11월의 금리 인상 가능성은 현재로서는 높다라고 할 수 있겠는데 역시 11월 초에 발표될 물가 상승률이나 그다음에 여러 지표들도 볼 수 있겠고\",\"time\":\"18:28\",\"confidence\":0.8},{\"target_raw\":\"원달러 환율\",\"target\":\"원/달러 환율\",\"target_type\":\"fx\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"연말까지\",\"quote\":\"제가 여러분들께 환율 전망치를 제시해 드렸었는데 1300원 초반대를 향해 간다라고 의견을 연말까지 그렇게 드렸었습니다. 근데 제가 11월 중간 선거 때까지 어 환율이 1300원 초반대를 향해 갈 거라고 말씀드린 대로 이렇게 움직인 이유는 무엇일까? 어쨌든 원화 가치가 강해졌고 환율이 안정화됐기 때문에\",\"time\":\"11:47\",\"confidence\":0.7},{\"target_raw\":\"서울 아파트 가격\",\"target\":\"서울 아파트 가격\",\"target_type\":\"real_estate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"quote\":\"서울 아파트 가격은 강한 상승세를 여전히 유지하고 있고 그래서 지방 아파트 가격은 회복세로 전환이 안 되고 있는데 평균 아파트 가격은 상승세를 보이고 있는 거죠.\",\"time\":\"15:25\",\"confidence\":0.7}]}",
+ "calls": [
+  {
+   "target_raw": "기준 금리",
+   "target": "한국 기준금리",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "11월 초에 발표될 물가 등 지표에 따라 결정될 수 있음",
+   "quote": "이제 한국은행은 한 번에 금통위 회의를 앞두고 있습니다. 11월의 금리 인상 가능성은 현재로서는 높다라고 할 수 있겠는데 역시 11월 초에 발표될 물가 상승률이나 그다음에 여러 지표들도 볼 수 있겠고",
+   "time": "18:28",
+   "confidence": 0.8
+  },
+  {
+   "target_raw": "원달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "연말까지",
+   "quote": "제가 여러분들께 환율 전망치를 제시해 드렸었는데 1300원 초반대를 향해 간다라고 의견을 연말까지 그렇게 드렸었습니다. 근데 제가 11월 중간 선거 때까지 어 환율이 1300원 초반대를 향해 갈 거라고 말씀드린 대로 이렇게 움직인 이유는 무엇일까? 어쨌든 원화 가치가 강해졌고 환율이 안정화됐기 때문에",
+   "time": "11:47",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "서울 아파트 가격",
+   "target": "서울 아파트 가격",
+   "target_type": "real_estate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "서울 아파트 가격은 강한 상승세를 여전히 유지하고 있고 그래서 지방 아파트 가격은 회복세로 전환이 안 되고 있는데 평균 아파트 가격은 상승세를 보이고 있는 거죠.",
+   "time": "15:25",
+   "confidence": 0.7
+  }
+ ]
+}

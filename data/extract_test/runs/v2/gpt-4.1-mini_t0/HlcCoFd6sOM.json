@@ -1,0 +1,177 @@
+{
+ "video_id": "HlcCoFd6sOM",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 11.5,
+ "usage": {
+  "completion_tokens": 1227,
+  "prompt_tokens": 15450,
+  "total_tokens": 16677,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"HBM ASP\",\"target\":\"HBM ASP\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"만약에 제가 어 삼성전자고 SK 하이닉스 경영진한테 딱 하나만 물어볼 수 있다 그리고 이제 무조건 답을 해 준다 그러면 너 한 개 뭐 물어볼래 그러면 저는 HBM ASP 물어볼 것 같습니다 HBM 가격 인상폭이 얼마나 됩니까 이게 제일 중요해요 이번 발표에서\",\"time\":\"00:17\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상 폭\",\"target\":\"HBM 가격\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"HBM 가격 인상 폭이 얼마나 됩니까 이게 제일 중요해요 이번 실적 발표에서\",\"time\":\"06:34\",\"confidence\":0.9},{\"target_raw\":\"HBM ASP\",\"target\":\"HBM ASP\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"HBM의 ASP가 어떻게 나오느냐 얼마나 나와야 되는 거예요 그러면은 일단 제일 약간 보수적으로 보시는 분들도 있고 굉장히 공격적으로 보시는 분들도 있죠 이제 하우스마다 다른데 일단 제일 보수적으로 보는 쪽은 한 50에서 60% 인상 정도로 보는 거 같습니다 그래서 뭐 올해 가격 대비해서 이제 기가비트당 가격을 50에서 60% 올린다\",\"time\":\"06:46\",\"confidence\":0.9},{\"target_raw\":\"HBM ASP\",\"target\":\"HBM ASP\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"그러니까 놀랍긴 하죠 보수적인게 50에서 60% 올리는 거고 자 그러면 공격적인 사람은 얼마나 되냐 120% 이상 봅니다\",\"time\":\"07:14\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상폭\",\"target\":\"HBM 가격 인상폭\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"그러니까 이제이 가격 인상폭에 따라서 내년에 실적 테이블이 달라지는 거죠 시뮬레이션 자체가 달라지는 겁니다\",\"time\":\"07:36\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격 인상폭\",\"target\":\"HBM 가격 인상폭\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"그래서 어비디아한테 인상하는 폭이 만약에 뭐 50에서 한 70% 정도다 그러면 이제 쪽에 얼마나 더 이제 후려쳐서 받느냐 이게 중요할 텐데\",\"time\":\"11:04\",\"confidence\":0.7},{\"target_raw\":\"HBM 가격 인상폭\",\"target\":\"HBM 가격 인상폭\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"그게 지금 많게 보는 쪽은 그 엔비디아한테 파는 인상폭 포보단 두 배 이상 네 그래서 100에서 150 120% 막 이렇게 이야기할 텐데\",\"time\":\"11:16\",\"confidence\":0.7},{\"target_raw\":\"HBM 성장률\",\"target\":\"HBM 성장률\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"내년이 HBM 가격이 다시 중요해진 이유가 있어요 왜 그러냐면 HBM 성장률이 확 올라갑니다 내년부터\",\"time\":\"14:44\",\"confidence\":0.9},{\"target_raw\":\"HBM 성장률\",\"target\":\"HBM 성장률\",\"target_type\":\"commodity\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"그니까 성장률이 작년에는 HBM이 100%가 넘었어요 전년 대비해서 성장률이 근데 올해는 성장률이 한 40에서 50%로 확 낮아졌어요\",\"time\":\"15:09\",\"confidence\":0.9},{\"target_raw\":\"PC용 디램 출하량\",\"target\":\"PC용 디램 출하량\",\"target_type\":\"commodity\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null,\"quote\":\"아마 많게는 PC용 디램 그 메모리 출화량을 20%까지 낮춰야 될 것 같다\",\"time\":\"21:18\",\"confidence\":0.9},{\"target_raw\":\"SK 하이닉스 자사주 매입 소각\",\"target\":\"SK 하이닉스 자사주 매입 소각\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"short\",\"condition\":null,\"quote\":\"SK 하이닉스 일단 40조원 그리고 이제 전체 지분의 3.3%를 자사주 매입 소각 발표를 했지 않습니까 그래서 외국인들이 더 환호를 했죠\",\"time\":\"25:41\",\"confidence\":0.9},{\"target_raw\":\"SK 하이닉스 주가\",\"target\":\"SK 하이닉스\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"short\",\"condition\":\"솔리다임 IPO 감행 여부에 따라\",\"quote\":\"딱 솔리다 이슈 나오니까 그때부터 SK 하이닉스가 외국인들이 팔기 시작했습니다\",\"time\":\"26:13\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "HBM ASP",
+   "target": "HBM ASP",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "만약에 제가 어 삼성전자고 SK 하이닉스 경영진한테 딱 하나만 물어볼 수 있다 그리고 이제 무조건 답을 해 준다 그러면 너 한 개 뭐 물어볼래 그러면 저는 HBM ASP 물어볼 것 같습니다 HBM 가격 인상폭이 얼마나 됩니까 이게 제일 중요해요 이번 발표에서",
+   "time": "00:17",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상 폭",
+   "target": "HBM 가격",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "HBM 가격 인상 폭이 얼마나 됩니까 이게 제일 중요해요 이번 실적 발표에서",
+   "time": "06:34",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM ASP",
+   "target": "HBM ASP",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "HBM의 ASP가 어떻게 나오느냐 얼마나 나와야 되는 거예요 그러면은 일단 제일 약간 보수적으로 보시는 분들도 있고 굉장히 공격적으로 보시는 분들도 있죠 이제 하우스마다 다른데 일단 제일 보수적으로 보는 쪽은 한 50에서 60% 인상 정도로 보는 거 같습니다 그래서 뭐 올해 가격 대비해서 이제 기가비트당 가격을 50에서 60% 올린다",
+   "time": "06:46",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM ASP",
+   "target": "HBM ASP",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "그러니까 놀랍긴 하죠 보수적인게 50에서 60% 올리는 거고 자 그러면 공격적인 사람은 얼마나 되냐 120% 이상 봅니다",
+   "time": "07:14",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상폭",
+   "target": "HBM 가격 인상폭",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "그러니까 이제이 가격 인상폭에 따라서 내년에 실적 테이블이 달라지는 거죠 시뮬레이션 자체가 달라지는 겁니다",
+   "time": "07:36",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격 인상폭",
+   "target": "HBM 가격 인상폭",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "그래서 어비디아한테 인상하는 폭이 만약에 뭐 50에서 한 70% 정도다 그러면 이제 쪽에 얼마나 더 이제 후려쳐서 받느냐 이게 중요할 텐데",
+   "time": "11:04",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "HBM 가격 인상폭",
+   "target": "HBM 가격 인상폭",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "그게 지금 많게 보는 쪽은 그 엔비디아한테 파는 인상폭 포보단 두 배 이상 네 그래서 100에서 150 120% 막 이렇게 이야기할 텐데",
+   "time": "11:16",
+   "confidence": 0.7
+  },
+  {
+   "target_raw": "HBM 성장률",
+   "target": "HBM 성장률",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "내년이 HBM 가격이 다시 중요해진 이유가 있어요 왜 그러냐면 HBM 성장률이 확 올라갑니다 내년부터",
+   "time": "14:44",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 성장률",
+   "target": "HBM 성장률",
+   "target_type": "commodity",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "그니까 성장률이 작년에는 HBM이 100%가 넘었어요 전년 대비해서 성장률이 근데 올해는 성장률이 한 40에서 50%로 확 낮아졌어요",
+   "time": "15:09",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "PC용 디램 출하량",
+   "target": "PC용 디램 출하량",
+   "target_type": "commodity",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "quote": "아마 많게는 PC용 디램 그 메모리 출화량을 20%까지 낮춰야 될 것 같다",
+   "time": "21:18",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "SK 하이닉스 자사주 매입 소각",
+   "target": "SK 하이닉스 자사주 매입 소각",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": null,
+   "quote": "SK 하이닉스 일단 40조원 그리고 이제 전체 지분의 3.3%를 자사주 매입 소각 발표를 했지 않습니까 그래서 외국인들이 더 환호를 했죠",
+   "time": "25:41",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "SK 하이닉스 주가",
+   "target": "SK 하이닉스",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": "솔리다임 IPO 감행 여부에 따라",
+   "quote": "딱 솔리다 이슈 나오니까 그때부터 SK 하이닉스가 외국인들이 팔기 시작했습니다",
+   "time": "26:13",
+   "confidence": 0.9
+  }
+ ]
+}

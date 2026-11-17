@@ -1,0 +1,271 @@
+{
+ "video_id": "IUhxtGljaOI",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 24.7,
+ "usage": {
+  "prompt_tokens": 24442,
+  "completion_tokens": 1604,
+  "stage1_prompt_tokens": 8170,
+  "stage1_completion_tokens": 1592
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "기준 금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "한국은행은 지난 7월의 금리 인상, 또 8월에 금리 인상, 두 차례 연이은 기준 금리 인상 이후 동결을 단행했습니다 추가 금리 인상이 끝난 것이 아니라 금리 인상을 예고한 금리 동결 매파적 금리 동결이었다",
+   "time": "00:12",
+   "located_time": "00:12",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "추가 금리 인상 가능성",
+   "quote": "추가 조정 가능성은 열려 있다 금리 인상 가능성이 있다 그러나 긴축의 속도를 조절하는 것이다 단순히 동결로 전환해서 금리 인상 기조를 종료한다라는 의미가 아니라 추가 인상은 있지만 언제 어느 시점에 적절한 금리 인상을 단행하는게 우리 한국 경제 최적일지 역시 강도 높은 금리 인상이 상당한 부담으로 작용하는 영역도 있거든요 그런 것들도 고로 진단하면서 유연하게 금리 인상 추가 금리 인상 시점을 조절해 나가겠다라는 의도라고 저는 해석을 해 볼 수 있겠습니다",
+   "time": "03:31",
+   "located_time": "03:31",
+   "direction": "up",
+   "confidence": 0.9947,
+   "probs": {
+    "up": 0.9947,
+    "down": 0.0001,
+    "neutral": 0.0052,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "물가 상승률이 3.3% 이상으로 올라가면 추가 금리 인상 필요",
+   "quote": "3.2%를 초과하면서이 3.3, 3.4로 올라간다면 추가 금리 인상을 단행할 필요가 조금 더 있을지 모르지만 아 그렇지 않은 것이다",
+   "time": "06:25",
+   "located_time": "06:25",
+   "direction": "neutral",
+   "confidence": 0.9752,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0019,
+    "neutral": 0.9752,
+    "none": 0.0229
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "추가 금리 인상 여부는 남아 있음",
+   "quote": "추가 금리 인상 여부는 남아 있는 것이다라고 말씀을 드리겠지만 한국의 물가 상황을 고려한다면 그래도 정점 대비해서는 떨어져 있는 추세이니까 아 여전히 금리 인상은 남아 있지만 연이어 금리 인상할 필요까지는 없다고 판단한 것이라고 해석해 보면 좋겠습니다",
+   "time": "06:44",
+   "located_time": "06:47",
+   "direction": "neutral",
+   "confidence": 0.8518,
+   "probs": {
+    "up": 0.0,
+    "down": 0.148,
+    "neutral": 0.8518,
+    "none": 0.0001
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "원/달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "quote": "최근 원달러 환율이 많이 떨어져서 원화가 나름 강세화되어서 그래도 달러 기준의 수입 물가 상승률은 오히려 급등하고 원하 기준의 물가 상승률은 18.8%로 정점 대비 떨어지는 흐름 그러니까 원화 가치가 나름 강세화가 나타나다 보니 그래서 어 아마도 물가가 강하게 뒷받침되지 않은 물가 상승세가 강하게 나타나지는 않는 뭐 나름의 물가 상승을 모면할 수 있는 하나의 배경이이 수입물가 상승률에서 데이터에서 확인하는 것처럼 바로 어 환율이었다라고 생각해 볼 수 있겠네요",
+   "time": "07:35",
+   "located_time": "07:35",
+   "direction": "none",
+   "confidence": 0.9999,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0001,
+    "none": 0.9999
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "원/달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "환율이 1300원 초반대 향하면 추가 금리 인상 필요성 줄어듦",
+   "quote": "원화 가치가 강해졌고 환율이 안정화됐기 때문에 그러면 연이어서 추가적으로 급격히 또 서둘러서 금리 인상할 필요까지는 없어진 것이에요 금융 안정이 나름 마련됐기 때문에",
+   "time": "12:10",
+   "located_time": "12:10",
+   "direction": "none",
+   "confidence": 0.9907,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0007,
+    "neutral": 0.0086,
+    "none": 0.9907
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "원/달러 환율",
+   "target": "원/달러 환율",
+   "target_type": "fx",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": "환율이 1500~1600원으로 취소 국면이면 추가 금리 인상 필요",
+   "quote": "만약에이 대회 여건 원달러 환율이 이렇게 취소 1,500원 1600원으로 취소 국면이라고 한다면 금리를 추가적으로 인상할 필요가 좀 더 있었겠지만 지금은 좀 덜해졌다라고 평가할 수 있겠습니다",
+   "time": "12:30",
+   "located_time": "12:30",
+   "direction": "down",
+   "confidence": 0.8899,
+   "probs": {
+    "up": 0.0,
+    "down": 0.8899,
+    "neutral": 0.0938,
+    "none": 0.0163
+   },
+   "label_mass": 1.0,
+   "answer_token": "down"
+  },
+  {
+   "target_raw": "서울 아파트 가격",
+   "target": "서울 아파트 가격",
+   "target_type": "real_estate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "quote": "서울 아파트 가격만 생각한다면 추가 금리 인상을 단행할 필요가 있겠지만 물가 안정, 경기 안정, 또 대회 금융 안정 이런 걸 고루고하기 때문에 그냥 서울 아파트 가격만 보고 금리 인상을 단행할 수는 없는 것이라고 의견을 드려 보겠습니다",
+   "time": "15:25",
+   "located_time": "15:40",
+   "direction": "none",
+   "confidence": 0.731,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0001,
+    "neutral": 0.2689,
+    "none": 0.731
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "두 번 금리 인상 이후 한번 점검 후 적정 시점 금리 인상 예고",
+   "quote": "두 번의 기준 금리 인상을 단행했다면 한번 점검해 보고 그리고 적정한 시점의 금리 인상을 예고하는 매파적 금리 동별이 단행된 것이다라고 해석적 의미를 여러분께 드리도록 하겠습니다",
+   "time": "17:43",
+   "located_time": "17:46",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "11월 초 발표 물가 상승률과 지표에 따라 11월 금리 인상 가능성 높음",
+   "quote": "11월의 금리 인상 가능성은 현재로서는 높다 11월 초에 발표될 물가 상승률이나 그다음에 여러 지표들도 볼 수 있겠고",
+   "time": "18:28",
+   "located_time": "18:33",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "11월 금리 인상 시 증시 하락 우려",
+   "quote": "최근 증시가 한국 증시가 좋지 않은 분위기에서 10월에 금리 인상까지 연의 단행한다면 그 모든 그 뭐라고 해야 되나 증시 하락이나 뭐 이런 것들에 대한 표적이 또 한국은행으로 넘어갈 수 있겠다 그게 의식이 안 되진 않겠죠 예 그것 때문에 금리를 동결했다는 뜻은 아니지만 그것도 의식이 안 되는 것은 아니다",
+   "time": "18:48",
+   "located_time": "18:48",
+   "direction": "neutral",
+   "confidence": 0.4045,
+   "probs": {
+    "up": 0.0,
+    "down": 0.1911,
+    "neutral": 0.4045,
+    "none": 0.4045
+   },
+   "label_mass": 1.0,
+   "answer_token": "neutral"
+  },
+  {
+   "target_raw": "기준 금리",
+   "target": "기준금리",
+   "target_type": "rate",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "11월과 12월에 한국과 미국 금리 인상 가능성 높음",
+   "quote": "12월에 금리 인상 가능성이 높죠 그래서 이때 11월 12월에 한국은행과 미국의 금리 인상 가능성이 현재로서는 상당히 높게 남아 있다라는 의견까지 종합적으로 드리도록 하겠습니다",
+   "time": "19:22",
+   "located_time": "19:22",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  }
+ ]
+}

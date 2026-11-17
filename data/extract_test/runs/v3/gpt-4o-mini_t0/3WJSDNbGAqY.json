@@ -1,0 +1,103 @@
+{
+ "video_id": "3WJSDNbGAqY",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v3",
+ "seconds": 7.9,
+ "usage": {
+  "prompt_tokens": 14379,
+  "completion_tokens": 359,
+  "stage1_prompt_tokens": 9083,
+  "stage1_completion_tokens": 355
+ },
+ "finish_reason": "stop",
+ "calls": [
+  {
+   "target_raw": "올해보다 내년은 다소 반등하는 흐름인 것은 명확한 IMF의 전망인 것 같습니다.",
+   "target": "IMF 전망",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "올해보다 내년은 다소 반등하는 흐름인 것은 명확한 IMF의 전망인 것 같습니다.",
+   "time": "04:43",
+   "located_time": "04:40",
+   "direction": "up",
+   "confidence": 0.9945,
+   "probs": {
+    "up": 0.9945,
+    "down": 0.0,
+    "neutral": 0.0003,
+    "none": 0.0052
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "한국 경제가 매우 견조한 흐름을 보이고 있다.",
+   "target": "한국 경제",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "한국 경제가 매우 견조한 흐름을 보이고 있다.",
+   "time": "16:40",
+   "located_time": "16:37",
+   "direction": "up",
+   "confidence": 1.0,
+   "probs": {
+    "up": 1.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "AI가 불러온 돈의 영류다. 그것으로 인해서 한국 경제가 상당한 기회를 보고 있다.",
+   "target": "AI",
+   "target_type": "other",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": "null",
+   "quote": "AI가 불러온 돈의 영류다. 그것으로 인해서 한국 경제가 상당한 기회를 보고 있다.",
+   "time": "17:04",
+   "located_time": "17:04",
+   "direction": "up",
+   "confidence": 0.9996,
+   "probs": {
+    "up": 0.9996,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 0.0004
+   },
+   "label_mass": 1.0,
+   "answer_token": "up"
+  },
+  {
+   "target_raw": "AI가 가져온 돈의 영류죠. 월걸 고수란이 우리나라 전체 수출액에서 차지하는 반도체의 비중을 통해 확인할 수 있죠.",
+   "target": "반도체",
+   "target_type": "stock",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "AI가 가져온 돈의 영류죠. 월걸 고수란이 우리나라 전체 수출액에서 차지하는 반도체의 비중을 통해 확인할 수 있죠.",
+   "time": "22:20",
+   "located_time": "21:37",
+   "direction": "none",
+   "confidence": 1.0,
+   "probs": {
+    "up": 0.0,
+    "down": 0.0,
+    "neutral": 0.0,
+    "none": 1.0
+   },
+   "label_mass": 1.0,
+   "answer_token": "none"
+  }
+ ]
+}

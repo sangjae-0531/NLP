@@ -1,0 +1,52 @@
+{
+ "video_id": "fDQqjxfSh8Y",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 3.2,
+ "usage": {
+  "completion_tokens": 69,
+  "prompt_tokens": 8801,
+  "total_tokens": 8870,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "input_chars": 11849,
+ "raw": "{\"calls\":[{\"quote\":\"경기가 좋아지니까 지금 주식 비중을 늘리세요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"주식\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "경기가 좋아지니까 지금 주식 비중을 늘리세요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "주식",
+   "target_type": "sector",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "",
+   "time": "",
+   "quote_match": "missing",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

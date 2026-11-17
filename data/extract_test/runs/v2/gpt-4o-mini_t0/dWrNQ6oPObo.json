@@ -1,0 +1,81 @@
+{
+ "video_id": "dWrNQ6oPObo",
+ "run": "gpt-4o-mini_t0",
+ "config": {
+  "model": "gpt-4o-mini-2024-07-18",
+  "temperature": 0
+ },
+ "prompt_version": "v2",
+ "seconds": 198.3,
+ "usage": {
+  "completion_tokens": 351,
+  "prompt_tokens": 26039,
+  "total_tokens": 26390,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1024,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "finish_reason": "stop",
+ "raw": "{\"calls\":[{\"target_raw\":\"HBM 가격 인상폭이 얼마나 됩니까? 이게 제일 중요해요.\",\"target\":\"HBM 가격\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"null\",\"quote\":\"HBM 가격 인상폭이 얼마나 됩니까? 이게 제일 중요해요.\",\"time\":\"06:38\",\"confidence\":0.9},{\"target_raw\":\"이번 실적 발표에서 HBM의 ASP가 어떻게 나오느냐?\",\"target\":\"HBM 가격\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"null\",\"quote\":\"이번 실적 발표에서 HBM의 ASP가 어떻게 나오느냐?\",\"time\":\"09:14\",\"confidence\":0.9},{\"target_raw\":\"HBM 가격이 다시 중요해진 이유가 있어요.\",\"target\":\"HBM 가격\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":\"null\",\"quote\":\"HBM 가격이 다시 중요해진 이유가 있어요.\",\"time\":\"14:54\",\"confidence\":0.9},{\"target_raw\":\"HBM의 베이스 다이를 그냥 TSMC한테 다 줬으니까 이제 삼성 파운더리 큰일 났네.\",\"target\":\"HBM 베이스 다이\",\"target_type\":\"commodity\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"null\",\"quote\":\"HBM의 베이스 다이를 그냥 TSMC한테 다 줬으니까 이제 삼성 파운더리 큰일 났네.\",\"time\":\"46:48\",\"confidence\":0.9}]}",
+ "calls": [
+  {
+   "target_raw": "HBM 가격 인상폭이 얼마나 됩니까? 이게 제일 중요해요.",
+   "target": "HBM 가격",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "HBM 가격 인상폭이 얼마나 됩니까? 이게 제일 중요해요.",
+   "time": "06:38",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "이번 실적 발표에서 HBM의 ASP가 어떻게 나오느냐?",
+   "target": "HBM 가격",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "이번 실적 발표에서 HBM의 ASP가 어떻게 나오느냐?",
+   "time": "09:14",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM 가격이 다시 중요해진 이유가 있어요.",
+   "target": "HBM 가격",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": "null",
+   "quote": "HBM 가격이 다시 중요해진 이유가 있어요.",
+   "time": "14:54",
+   "confidence": 0.9
+  },
+  {
+   "target_raw": "HBM의 베이스 다이를 그냥 TSMC한테 다 줬으니까 이제 삼성 파운더리 큰일 났네.",
+   "target": "HBM 베이스 다이",
+   "target_type": "commodity",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "null",
+   "quote": "HBM의 베이스 다이를 그냥 TSMC한테 다 줬으니까 이제 삼성 파운더리 큰일 났네.",
+   "time": "46:48",
+   "confidence": 0.9
+  }
+ ]
+}
