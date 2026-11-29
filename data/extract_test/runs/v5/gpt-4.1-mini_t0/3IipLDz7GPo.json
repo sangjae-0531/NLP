@@ -1,0 +1,128 @@
+{
+ "video_id": "3IipLDz7GPo",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 7.4,
+ "usage": {
+  "completion_tokens": 443,
+  "prompt_tokens": 8192,
+  "total_tokens": 8635,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 8192,
+  "completion_tokens": 443
+ },
+ "finish_reason": "stop",
+ "input_chars": 11437,
+ "raw": "{\"calls\":[{\"quote\":\"금은 추세가 길기 때문에 추세 추종 투자법이라는 걸 이용하면 되거든요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"금\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"금이 티어 원자산으로 승격되는 건 앞으로 금의 변동성이 더 커질 것이고 그다음에 금에 대한 상승률이 더욱더 기아급수적으로 올라갈 수 있는 그런 어떤 환경이 만들어졌다라고 우리가 충분히 생각해 볼 수 있을 것 같습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"금\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"은은 정말 매력 있는 자산이고 앞으로 훨씬 더 빛날 수 있는 자산이지 않을까 그렇게 생각하고 있습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"은\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"금이 상승 사이클이 매우 길고 분명합니다. 그래서 막 주식이나 이제 뭐 다른 투자들처럼 뭐 코인 투자라든가 이런 것처럼 되게 어려운 형태는 아니에요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"금\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"지금도 상승 사이클이고 앞으로 상승 사이클이 뭐 4, 5년 정도는 더 지속될 수 있는 그런 상승 사이클 안에 있기 때문에 계속해서 모아가면 되는 자산이다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"금\",\"target_type\":\"commodity\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"long\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "금은 추세가 길기 때문에 추세 추종 투자법이라는 걸 이용하면 되거든요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "금",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "00:09",
+   "time": "00:09",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "금이 티어 원자산으로 승격되는 건 앞으로 금의 변동성이 더 커질 것이고 그다음에 금에 대한 상승률이 더욱더 기아급수적으로 올라갈 수 있는 그런 어떤 환경이 만들어졌다라고 우리가 충분히 생각해 볼 수 있을 것 같습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "금",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "13:17",
+   "time": "13:17",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "은은 정말 매력 있는 자산이고 앞으로 훨씬 더 빛날 수 있는 자산이지 않을까 그렇게 생각하고 있습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "은",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "19:27",
+   "time": "19:27",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "금이 상승 사이클이 매우 길고 분명합니다. 그래서 막 주식이나 이제 뭐 다른 투자들처럼 뭐 코인 투자라든가 이런 것처럼 되게 어려운 형태는 아니에요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "금",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "19:56",
+   "time": "19:56",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "지금도 상승 사이클이고 앞으로 상승 사이클이 뭐 4, 5년 정도는 더 지속될 수 있는 그런 상승 사이클 안에 있기 때문에 계속해서 모아가면 되는 자산이다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "금",
+   "target_type": "commodity",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "20:17",
+   "time": "20:17",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "video_id": "1Gctl2_suzM",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 5.0,
+ "usage": {
+  "completion_tokens": 366,
+  "prompt_tokens": 3488,
+  "total_tokens": 3854,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 3488,
+  "completion_tokens": 366
+ },
+ "finish_reason": "stop",
+ "input_chars": 3097,
+ "raw": "{\"calls\":[{\"quote\":\"대표적으로 트럼프 테마주라고 할 수 있는 트럼프 미디어 같은 경우는 오늘 14% 상승하고 있어요\",\"is_forward\":false,\"is_own_view\":false,\"is_price_view\":true,\"target\":\"트럼프 미디어\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"더불어서 비트코인 역시 오늘 3% 상승하고 있습니다 특히 이제 투표를 본격적으로 시작하면서 더 상승하는 그런 방향으로 가고 있고요\",\"is_forward\":true,\"is_own_view\":false,\"is_price_view\":true,\"target\":\"비트코인\",\"target_type\":\"crypto\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"태양광 주식 퍼스트 솔라 같은 경우는 오늘 0.77% 하락하고 있고 다른 친환경 주식들을 제가 조금 둘러봤는데 전반적으로 뭐 또이또이 하거나 약간 하락을 하고 있습니다\",\"is_forward\":false,\"is_own_view\":false,\"is_price_view\":true,\"target\":\"친환경 주식\",\"target_type\":\"sector\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"친환경 주식이 떨어진다라고 단기적으로 봤을 때 해리스에 대해서 부정적인 생각들이 많이 퍼져 나가고 있다라고 얘기할 수 있을 것 같아요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"친환경 주식\",\"target_type\":\"sector\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "대표적으로 트럼프 테마주라고 할 수 있는 트럼프 미디어 같은 경우는 오늘 14% 상승하고 있어요",
+   "is_forward": false,
+   "is_own_view": false,
+   "is_price_view": true,
+   "target": "트럼프 미디어",
+   "target_type": "stock",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "00:40",
+   "time": "00:40",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "더불어서 비트코인 역시 오늘 3% 상승하고 있습니다 특히 이제 투표를 본격적으로 시작하면서 더 상승하는 그런 방향으로 가고 있고요",
+   "is_forward": true,
+   "is_own_view": false,
+   "is_price_view": true,
+   "target": "비트코인",
+   "target_type": "crypto",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "00:52",
+   "time": "00:52",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "태양광 주식 퍼스트 솔라 같은 경우는 오늘 0.77% 하락하고 있고 다른 친환경 주식들을 제가 조금 둘러봤는데 전반적으로 뭐 또이또이 하거나 약간 하락을 하고 있습니다",
+   "is_forward": false,
+   "is_own_view": false,
+   "is_price_view": true,
+   "target": "친환경 주식",
+   "target_type": "sector",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "01:12",
+   "time": "01:12",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "친환경 주식이 떨어진다라고 단기적으로 봤을 때 해리스에 대해서 부정적인 생각들이 많이 퍼져 나가고 있다라고 얘기할 수 있을 것 같아요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "친환경 주식",
+   "target_type": "sector",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "01:32",
+   "time": "01:32",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  }
+ ]
+}

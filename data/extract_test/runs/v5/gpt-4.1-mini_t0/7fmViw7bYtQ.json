@@ -1,0 +1,110 @@
+{
+ "video_id": "7fmViw7bYtQ",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 8.1,
+ "usage": {
+  "completion_tokens": 601,
+  "prompt_tokens": 4099,
+  "total_tokens": 4700,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1536,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 4099,
+  "completion_tokens": 601
+ },
+ "finish_reason": "stop",
+ "input_chars": 4135,
+ "raw": "{\"calls\":[{\"quote\":\"애매한 통찰력으로 고민하지 마시고 마음 편안하게 미국 지수 그 자체에 투자하면 되는 겁니다 이보다 확실한 투자처는 현재 전 세계에 없습니다 트럼프는 증 부양을 하고 싶어하는 대통령입니다 그러니 우리는 미국 지수 그 자체에 투자해야 합니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"S&P500\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"높은 밸류에이션을 주가가 지루하게 1년 동안 빌빌 기어갈 수도 있습니다 그리고 하락장 또는 폭락장 찾아올 수도 있습니다 그런데 만약 실제로 하락장이 찾아온다면 그건 여러분 인생에서 단 한 번뿐인 일생일대의 기회라는 사실을 꼭 잊지 마세요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"S&P500\",\"target_type\":\"index\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null},{\"quote\":\"하락장이 대체 무슨 기회라는 거죠이 질문에 대해 답을 드리기 위해선이 명언을 꼭 한번 읽어 보셔야 합니다 위기 속에서는 위험을 경계해야 돼 그 안에 기회가 있음을 명심하십시오 하락장은 평균 14개월 동안 지속되며 평균 -36% 아지도 하락하게 됩니다 평균인 - 50% 대폭락장 경험할 수 있겠죠 그러나 저 위기가 대체 왜 기회 냐 바로 저 하락장 위기를 저와 함께 웅주 견뎌 내신다면 그 이후 어마무시한 자산 상승이 시작되기 때문입니다 강세장 평균은 무려 63개월 동안 지속되며 무려 182% 정도 상승합니다 즉 하락장 다 강세장이 더 길고 강하기 때문에 결국 우상향하는 그림이 나오는 겁니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"S&P500\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"하락장이 찾아온다면 지금이 많은 수익을 대부분 다 반납하게 될 겁니다 그 각을 하고 있습니다 그러면 안 팔고 뭐 했냐라는 댓글들이 달릴 텐데 그 댓글들이 달릴 때 전 다시 엄청난 비중을 추가로 넣을 겁니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"S&P500\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "애매한 통찰력으로 고민하지 마시고 마음 편안하게 미국 지수 그 자체에 투자하면 되는 겁니다 이보다 확실한 투자처는 현재 전 세계에 없습니다 트럼프는 증 부양을 하고 싶어하는 대통령입니다 그러니 우리는 미국 지수 그 자체에 투자해야 합니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "S&P500",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "05:18",
+   "time": "05:18",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "높은 밸류에이션을 주가가 지루하게 1년 동안 빌빌 기어갈 수도 있습니다 그리고 하락장 또는 폭락장 찾아올 수도 있습니다 그런데 만약 실제로 하락장이 찾아온다면 그건 여러분 인생에서 단 한 번뿐인 일생일대의 기회라는 사실을 꼭 잊지 마세요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "S&P500",
+   "target_type": "index",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "05:45",
+   "time": "05:45",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "하락장이 대체 무슨 기회라는 거죠이 질문에 대해 답을 드리기 위해선이 명언을 꼭 한번 읽어 보셔야 합니다 위기 속에서는 위험을 경계해야 돼 그 안에 기회가 있음을 명심하십시오 하락장은 평균 14개월 동안 지속되며 평균 -36% 아지도 하락하게 됩니다 평균인 - 50% 대폭락장 경험할 수 있겠죠 그러나 저 위기가 대체 왜 기회 냐 바로 저 하락장 위기를 저와 함께 웅주 견뎌 내신다면 그 이후 어마무시한 자산 상승이 시작되기 때문입니다 강세장 평균은 무려 63개월 동안 지속되며 무려 182% 정도 상승합니다 즉 하락장 다 강세장이 더 길고 강하기 때문에 결국 우상향하는 그림이 나오는 겁니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "S&P500",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "06:04",
+   "time": "06:04",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "하락장이 찾아온다면 지금이 많은 수익을 대부분 다 반납하게 될 겁니다 그 각을 하고 있습니다 그러면 안 팔고 뭐 했냐라는 댓글들이 달릴 텐데 그 댓글들이 달릴 때 전 다시 엄청난 비중을 추가로 넣을 겁니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "S&P500",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "08:33",
+   "time": "08:33",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "video_id": "TVQ6P80muJo",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 2.5,
+ "usage": {
+  "completion_tokens": 155,
+  "prompt_tokens": 2405,
+  "total_tokens": 2560,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 2405,
+  "completion_tokens": 155
+ },
+ "finish_reason": "stop",
+ "input_chars": 1115,
+ "raw": "{\"calls\":[{\"quote\":\"투자자로서도 추위를 계속 지켜보면서 미국 빅테크 밸류에 대한 고민을 계속 해 보아야 될 것 같습니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 빅테크 밸류\",\"target_type\":\"other\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"관련 테마 주목해 봐야겠습니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"AI 관련주\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "투자자로서도 추위를 계속 지켜보면서 미국 빅테크 밸류에 대한 고민을 계속 해 보아야 될 것 같습니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 빅테크 밸류",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:45",
+   "time": "00:45",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "관련 테마 주목해 봐야겠습니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "01:46",
+   "time": "01:46",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

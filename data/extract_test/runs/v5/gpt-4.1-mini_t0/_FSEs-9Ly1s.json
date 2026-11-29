@@ -1,0 +1,110 @@
+{
+ "video_id": "_FSEs-9Ly1s",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 6.6,
+ "usage": {
+  "completion_tokens": 527,
+  "prompt_tokens": 5081,
+  "total_tokens": 5608,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 5081,
+  "completion_tokens": 527
+ },
+ "finish_reason": "stop",
+ "input_chars": 6023,
+ "raw": "{\"calls\":[{\"quote\":\"그래서 우리나라는 수출로 먹고 사는데 주요 수출품에 수요 감소가 돼서 중국이 타격을 받으니까 한국 기업들이 타격을 입고 그렇게 되니까 한국 주가가 못 갑니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그래서 한국의 제조업 공장 사업에도 영향을 미치게 되고 세 번째 금융 시장 불안 그래서 우리나라 금융 시장도 흔들려서 주식 시장이 하락하거나 투자 위축되거나 이런 환율 상승하거나 이런 영향이 갈 가능성이 크다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"실제로 이렇게 되고 있죠네 번째 소비 안 좋아지고 그고 경제 안 좋아진다 이런 식으로 얘기를 해요 실질적으로 지금 우리나라가 지금 우리나라만 지금 경제가 주요 선진국 중에 가장 빨리 안 좋아지고 있는데 그 이유가 바로 이거예요 그래서 우리나라만 주가 빠지고 있고 환율이 요새 많이 올랐다고 하잖아요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그래서 제가 위기에 큰 돈을 벌어들인 이런 IMF 글로벌 금융위기 이제 글로벌 파이낸셜 크라이시스 이렇게 얘기를 하죠 그다음에 뭐 닷컴 버블 대공항 이런 이제 어마어마한 경제 위기 때에 큰 돈을 벌어드린 사람들의 공통점을 제 찾아 보면은 결국은 핵심이 뭐냐 현금 보유 있어요 현금 보유를 했다가 이제 위기가 오면은 주가 지수도 폭락하고 부동산도 폭락하고 자산 가치들이 많이 폭락을 하게 됩니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그래서 우리나라는 수출로 먹고 사는데 주요 수출품에 수요 감소가 돼서 중국이 타격을 받으니까 한국 기업들이 타격을 입고 그렇게 되니까 한국 주가가 못 갑니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "06:51",
+   "time": "06:51",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 한국의 제조업 공장 사업에도 영향을 미치게 되고 세 번째 금융 시장 불안 그래서 우리나라 금융 시장도 흔들려서 주식 시장이 하락하거나 투자 위축되거나 이런 환율 상승하거나 이런 영향이 갈 가능성이 크다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "07:16",
+   "time": "07:16",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "실제로 이렇게 되고 있죠네 번째 소비 안 좋아지고 그고 경제 안 좋아진다 이런 식으로 얘기를 해요 실질적으로 지금 우리나라가 지금 우리나라만 지금 경제가 주요 선진국 중에 가장 빨리 안 좋아지고 있는데 그 이유가 바로 이거예요 그래서 우리나라만 주가 빠지고 있고 환율이 요새 많이 올랐다고 하잖아요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "07:27",
+   "time": "07:27",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 제가 위기에 큰 돈을 벌어들인 이런 IMF 글로벌 금융위기 이제 글로벌 파이낸셜 크라이시스 이렇게 얘기를 하죠 그다음에 뭐 닷컴 버블 대공항 이런 이제 어마어마한 경제 위기 때에 큰 돈을 벌어드린 사람들의 공통점을 제 찾아 보면은 결국은 핵심이 뭐냐 현금 보유 있어요 현금 보유를 했다가 이제 위기가 오면은 주가 지수도 폭락하고 부동산도 폭락하고 자산 가치들이 많이 폭락을 하게 됩니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "09:11",
+   "time": "09:11",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  }
+ ]
+}

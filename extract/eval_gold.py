@@ -684,6 +684,9 @@ def eval_subset(gold_rows: list[dict], preds: dict[tuple[str, str], dict], conf_
             if p_dir in g_dirs:
                 tp_strict += 1
                 by_dir[p_dir]["tp"] += 1
+                # 다기간 양방향 쌍(예: G027 엔화 up+down)은 미예측 반대 방향을 by_dir FN에 일관 반영
+                for other_gd in g_dirs - {p_dir}:
+                    by_dir[other_gd]["fn"] += 1
                 # horizon 정확도
                 matching_hors = {r["horizon"] for r in grows if r["label"] == p_dir}
                 hor_tot += 1
@@ -740,11 +743,22 @@ def cmd_score(args) -> None:
     split_vids = {r["video_id"] for r in gold}
     map_stats: dict = {}
     preds = load_predictions(Path(args.pred), conf_col=args.conf_col, stats_out=map_stats, filter_vids=split_vids)
+    if args.conf_min is not None:
+        preds = {
+            k: (
+                {"direction": "none", "horizon": "unspecified", "confidence": v["confidence"]}
+                if v["direction"] in ("up", "down") and (v["confidence"] is None or v["confidence"] < args.conf_min)
+                else v
+            )
+            for k, v in preds.items()
+        }
     res = eval_subset(gold, preds)
     ci = _video_bootstrap_ci(gold, preds)
 
     n_vids = len(split_vids)
     conf_tag = f", conf={args.conf_col}" if args.conf_col else ""
+    if args.conf_min is not None:
+        conf_tag += f">={args.conf_min:g}"
     print(f"=== 채점 결과 [상위 70그룹 기준 · split={args.split}, 영상={n_vids}편, 쌍={res['n_pairs']}개, 정답 콜={res['n_gold_calls']}건, 예측 콜={res['n_pred_calls']}건{conf_tag}] ===")
     if map_stats:
         m_ud = map_stats.get("mapped_ud", 0)
@@ -754,7 +768,12 @@ def cmd_score(args) -> None:
           f"Recall={res['recall']:.1%} [{ci['recall'][0]:.1%}, {ci['recall'][1]:.1%}]  "
           f"F1={res['f1']:.1%} [{ci['f1'][0]:.1%}, {ci['f1'][1]:.1%}]  (TP={res['tp']}, FP={res['fp']}, FN={res['fn']})")
     print(f"  [완화: 콜 여부만]     Precision={res['relaxed_precision']:.1%}  Recall={res['relaxed_recall']:.1%}")
-    print(f"  [방향 반전 (치명)]    {res['flips']}건 / 예측 {res['n_pred_calls']}건 ({res['flip_rate']:.1%} [{ci['flip_rate'][0]:.1%}, {ci['flip_rate'][1]:.1%}])   ← 목표 <5%")
+    if res["flips"] == 0 and res["n_pred_calls"] > 0:
+        cp_hi = 1.0 - (0.025 ** (1.0 / res["n_pred_calls"]))
+        flip_ci_s = f"[0.0%, {cp_hi:.1%} Clopper-Pearson]"
+    else:
+        flip_ci_s = f"[{ci['flip_rate'][0]:.1%}, {ci['flip_rate'][1]:.1%}]"
+    print(f"  [방향 반전 (치명)]    {res['flips']}건 / 예측 {res['n_pred_calls']}건 ({res['flip_rate']:.1%} {flip_ci_s})   ← 목표 <5%")
     if res["hor_tot"]:
         print(f"  [기간 일치 (TP 내)]   {res['hor_acc']:.1%} (n={res['hor_tot']})")
 
@@ -880,6 +899,7 @@ def main() -> None:
     p3.add_argument("--split", choices=["dev", "test", "all"], default="dev")
     p3.add_argument("--exclude-conditional", action="store_true")
     p3.add_argument("--conf-col", default="", help="CSV에서 확신도로 사용할 컬럼명 (기본 confidence/score)")
+    p3.add_argument("--conf-min", type=float, default=None, help="고정 확신도 컷오프 적용 (미만은 none 처리)")
 
     p4 = sub.add_parser("compare", help="두 모델의 쌍대 영상 부트스트랩 차이 95%% CI 검정 (B - A)")
     p4.add_argument("gold")

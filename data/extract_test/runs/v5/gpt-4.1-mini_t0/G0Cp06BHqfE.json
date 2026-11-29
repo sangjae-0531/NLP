@@ -1,0 +1,110 @@
+{
+ "video_id": "G0Cp06BHqfE",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 6.6,
+ "usage": {
+  "completion_tokens": 480,
+  "prompt_tokens": 6318,
+  "total_tokens": 6798,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1536,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 6318,
+  "completion_tokens": 480
+ },
+ "finish_reason": "stop",
+ "input_chars": 7524,
+ "raw": "{\"calls\":[{\"quote\":\"그래서 결국이 재정적자 문제, 또 국채 금리 문제 이게 하나의 복병이 되는게 아닌가?\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 국채 금리\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"미국 정부가 언제까지 부채에만 의존해서 국채를 많이 발행해서 뭐 중간 선거 전략상 그런다라고 하지만 그게 결과적으로 부채 문제가 부메랑이 되지 않겠는가 하는 우려들을 많이 하고 있죠.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 국채 금리\",\"target_type\":\"rate\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"중간 선거 전략상 대규모 국채를 발행은 해야 되는데 발행은 발행대로 하지만 또 국채 금리는 안정화시켜야 되니까 그러니까 여러 가지 꼼수를 고민하고 있는 거죠. 바이백 프로그램을 두 배로 확대한다든가 또 미국 그 정부가 갖고 있는 재정부가 갖고 있는 TGA 잔고를 활용해서 미국채를 대량 매입해 주는 장치를 동원한다든가 그렇게 하면서 국채를 또 많이 발행하겠다는 거죠.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 국채 금리\",\"target_type\":\"rate\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"트럼프 대통령의 관세 전쟁을 제가 당위적이다고 얘기하는 것이 아니라 트럼프 대통령은 왜 관세 전쟁을 펼쳤을까? 기본적으로 무역 수지 적자를 줄이고 흑자로 유도하자라는게 첫 번째고요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 무역 수지\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그래서 결국이 재정적자 문제, 또 국채 금리 문제 이게 하나의 복병이 되는게 아닌가?",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 국채 금리",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "02:28",
+   "time": "02:28",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "미국 정부가 언제까지 부채에만 의존해서 국채를 많이 발행해서 뭐 중간 선거 전략상 그런다라고 하지만 그게 결과적으로 부채 문제가 부메랑이 되지 않겠는가 하는 우려들을 많이 하고 있죠.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 국채 금리",
+   "target_type": "rate",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "02:37",
+   "time": "02:37",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "중간 선거 전략상 대규모 국채를 발행은 해야 되는데 발행은 발행대로 하지만 또 국채 금리는 안정화시켜야 되니까 그러니까 여러 가지 꼼수를 고민하고 있는 거죠. 바이백 프로그램을 두 배로 확대한다든가 또 미국 그 정부가 갖고 있는 재정부가 갖고 있는 TGA 잔고를 활용해서 미국채를 대량 매입해 주는 장치를 동원한다든가 그렇게 하면서 국채를 또 많이 발행하겠다는 거죠.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 국채 금리",
+   "target_type": "rate",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "02:57",
+   "time": "02:57",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "트럼프 대통령의 관세 전쟁을 제가 당위적이다고 얘기하는 것이 아니라 트럼프 대통령은 왜 관세 전쟁을 펼쳤을까? 기본적으로 무역 수지 적자를 줄이고 흑자로 유도하자라는게 첫 번째고요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 무역 수지",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "18:05",
+   "time": "18:05",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "video_id": "trBeGNuXams",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 3.3,
+ "usage": {
+  "completion_tokens": 221,
+  "prompt_tokens": 5679,
+  "total_tokens": 5900,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 5679,
+  "completion_tokens": 221
+ },
+ "finish_reason": "stop",
+ "input_chars": 6773,
+ "raw": "{\"calls\":[{\"quote\":\"저는 권장이 드리진 않습니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"SK하이닉스\",\"target_type\":\"stock\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"저라면 삼성전자는이 추세 하단 부분까지 눌렸을 때 그때를 다시 한번 공략해 볼 거 같고\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"확실히 반도체적은 하반기에 조금 더 시장을 주도할 가능성이 높을 것 같습니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"반도체\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"half\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "저는 권장이 드리진 않습니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "direction": "neutral",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "05:07",
+   "time": "05:07",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "저라면 삼성전자는이 추세 하단 부분까지 눌렸을 때 그때를 다시 한번 공략해 볼 거 같고",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "08:47",
+   "time": "08:47",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "확실히 반도체적은 하반기에 조금 더 시장을 주도할 가능성이 높을 것 같습니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "반도체",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "half",
+   "condition": null,
+   "located_time": "09:10",
+   "time": "09:10",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

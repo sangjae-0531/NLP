@@ -1,0 +1,56 @@
+{
+ "video_id": "C16NfrGp01Q",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 1.8,
+ "usage": {
+  "completion_tokens": 87,
+  "prompt_tokens": 8736,
+  "total_tokens": 8823,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 8736,
+  "completion_tokens": 87
+ },
+ "finish_reason": "stop",
+ "input_chars": 11921,
+ "raw": "{\"calls\":[{\"quote\":\"여러분들이 이런 어려운 경제에 살아남으시려면 사실은 여러분들이 하실 수 있는 유일한 방법은 투자밖에 없습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"투자\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "여러분들이 이런 어려운 경제에 살아남으시려면 사실은 여러분들이 하실 수 있는 유일한 방법은 투자밖에 없습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "투자",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "17:44",
+   "time": "17:44",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

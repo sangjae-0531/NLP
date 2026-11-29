@@ -1,0 +1,74 @@
+{
+ "video_id": "W2uIzQOijek",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 2.8,
+ "usage": {
+  "completion_tokens": 178,
+  "prompt_tokens": 6347,
+  "total_tokens": 6525,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 6347,
+  "completion_tokens": 178
+ },
+ "finish_reason": "stop",
+ "input_chars": 7867,
+ "raw": "{\"calls\":[{\"quote\":\"추석 전까지 지수 반등이 나온다면 현금을 조금 늘려 놓은 상태에서 추석을 맞아야 될 것 같다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"quarter\",\"condition\":null},{\"quote\":\"지금부터 시작해서 그 기간 안에 어느 정도 좀 상승이 나온다면 현금은 조금 지금은 밀려 가지고 넘어가는게 맞지 않겠냐 적어도 지금은 그렇게 생각을 하고 있고요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"quarter\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "추석 전까지 지수 반등이 나온다면 현금을 조금 늘려 놓은 상태에서 추석을 맞아야 될 것 같다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "00:20",
+   "time": "00:20",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "지금부터 시작해서 그 기간 안에 어느 정도 좀 상승이 나온다면 현금은 조금 지금은 밀려 가지고 넘어가는게 맞지 않겠냐 적어도 지금은 그렇게 생각을 하고 있고요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "14:54",
+   "time": "14:54",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

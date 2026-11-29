@@ -1,0 +1,110 @@
+{
+ "video_id": "3nHCAOTLoYw",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 5.8,
+ "usage": {
+  "completion_tokens": 414,
+  "prompt_tokens": 5360,
+  "total_tokens": 5774,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1536,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 5360,
+  "completion_tokens": 414
+ },
+ "finish_reason": "stop",
+ "input_chars": 6300,
+ "raw": "{\"calls\":[{\"quote\":\"그래서 내년에는 어마어마한 일을 보게 될거다음 그리고 지금 그대로여도 이미 AI n 돈이 된다 일부에서 말씀드렸듯이 돼지 몸무게를 재는 거 불량품을 끄집어내는 거 그다음에 같은 자원을 가지고 몇 몇 10% 더 생산을내는 거 이런 것 AI 다 할 수 있거든요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"AI 관련주\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null},{\"quote\":\"그래서 내년에는 그 AI 인간이 서로를 잘 알아가게 되는 첫 번째가 될거다 본격적으로 사기기 시작할거다 그렇게 생각해요 AI 우리 배신 안 하잖아요 믿을 만한 동반자가 될 수 있다는 거죠\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"AI 관련주\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"quarter\",\"condition\":null},{\"quote\":\"그러니까 그런 일에 미친듯이 붙어야 돼요 그러면 그건 다 돈이에요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"AI 관련주\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그럼 카카오는 다시 투자를 해야 되는 걸까요 해야 되죠음 제 생각에는 지금 AI 플러스 알파 해 가지고 경쟁을 갖추지 못한 모든 기업들이 도태될 겁니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"카카오\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그래서 내년에는 어마어마한 일을 보게 될거다음 그리고 지금 그대로여도 이미 AI n 돈이 된다 일부에서 말씀드렸듯이 돼지 몸무게를 재는 거 불량품을 끄집어내는 거 그다음에 같은 자원을 가지고 몇 몇 10% 더 생산을내는 거 이런 것 AI 다 할 수 있거든요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "03:09",
+   "time": "03:09",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 내년에는 그 AI 인간이 서로를 잘 알아가게 되는 첫 번째가 될거다 본격적으로 사기기 시작할거다 그렇게 생각해요 AI 우리 배신 안 하잖아요 믿을 만한 동반자가 될 수 있다는 거죠",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "07:01",
+   "time": "07:01",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그러니까 그런 일에 미친듯이 붙어야 돼요 그러면 그건 다 돈이에요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "09:18",
+   "time": "09:18",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그럼 카카오는 다시 투자를 해야 되는 걸까요 해야 되죠음 제 생각에는 지금 AI 플러스 알파 해 가지고 경쟁을 갖추지 못한 모든 기업들이 도태될 겁니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "카카오",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "12:01",
+   "time": "12:01",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

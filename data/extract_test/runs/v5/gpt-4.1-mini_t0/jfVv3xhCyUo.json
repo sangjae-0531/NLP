@@ -1,0 +1,110 @@
+{
+ "video_id": "jfVv3xhCyUo",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 4.6,
+ "usage": {
+  "completion_tokens": 351,
+  "prompt_tokens": 4099,
+  "total_tokens": 4450,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 4099,
+  "completion_tokens": 351
+ },
+ "finish_reason": "stop",
+ "input_chars": 4152,
+ "raw": "{\"calls\":[{\"quote\":\"그래서 제 생각엔 아무리 개미털기라고 해도 시간을 좀 많이 끌 거 같은 생각이 드네요 지금 언론에서 보도가 많이 집중적으로 되고 있기 때문에 이게 좀 잠잠해질 때까지 기다려야 돼요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"두산에너빌리티\",\"target_type\":\"stock\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그러니까 손절한 다음에 재진입하는 방법 나중에 어차피 흐름 자체는 굉장히 좋기 때문에\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"두산에너빌리티\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"악재를 받아서 그러다가 이제 갈 종목이라고 하면 이걸 빠르게 회복할 수도 있어요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"두산에너빌리티\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"이 단기 지지선 이탈한게 좀 크네요 지지선을 이탈할 수도 있거든요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"두산에너빌리티\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그래서 제 생각엔 아무리 개미털기라고 해도 시간을 좀 많이 끌 거 같은 생각이 드네요 지금 언론에서 보도가 많이 집중적으로 되고 있기 때문에 이게 좀 잠잠해질 때까지 기다려야 돼요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "두산에너빌리티",
+   "target_type": "stock",
+   "direction": "neutral",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "04:59",
+   "time": "04:59",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "그러니까 손절한 다음에 재진입하는 방법 나중에 어차피 흐름 자체는 굉장히 좋기 때문에",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "두산에너빌리티",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "05:58",
+   "time": "05:58",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "악재를 받아서 그러다가 이제 갈 종목이라고 하면 이걸 빠르게 회복할 수도 있어요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "두산에너빌리티",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "06:18",
+   "time": "06:18",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "이 단기 지지선 이탈한게 좀 크네요 지지선을 이탈할 수도 있거든요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "두산에너빌리티",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "06:14",
+   "time": "06:14",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  }
+ ]
+}

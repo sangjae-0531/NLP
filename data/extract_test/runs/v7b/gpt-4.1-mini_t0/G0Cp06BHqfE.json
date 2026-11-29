@@ -1,0 +1,142 @@
+{
+ "video_id": "G0Cp06BHqfE",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v7b",
+ "seconds": 12.0,
+ "usage": {
+  "completion_tokens": 451,
+  "prompt_tokens": 6743,
+  "total_tokens": 7194,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1536,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 6743,
+  "completion_tokens": 451
+ },
+ "finish_reason": "stop",
+ "input_chars": 7524,
+ "raw": "{\"targets\":{\"미국 국채금리\":[{\"quote\":\"국채 금리가 유지된다고 가정했을 때. 근데 국채 금리가 올라가면이자 상환액이 더 커지죠.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.9},{\"quote\":\"국채 금리가 안 떨어진다면 전제를 국채 금리가 안 떨어진다면 더 많은 이자를 상환해야 되는 상황에 놓이게 되는 거죠.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"국채 금리가 안 떨어진다면\",\"confidence\":0.9}],\"달러인덱스\":[],\"반도체 장비·소부장\":[{\"quote\":\"미국과 중국은 반도체 장비와 기술, 히토류 수출을 규제하며 서로의 급소를 찔렀다.\",\"is_forward\":false,\"is_own_view\":false,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.7}] ,\"애플\":[{\"quote\":\"23년 애플의 부품 공급처 목록에는 28개국 약 200개 기업이 올라와 있다.\",\"is_forward\":false,\"is_own_view\":false,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.8}],\"소프트웨어\":[],\"반도체\":[],\"금\":[],\"자동차\":[{\"quote\":\"중국이 대규모로 생산하고 과잉 생산하고 그것은 결과적으로 미국의 자동차 산업을 유럽의 자동차 산업을 지금 마비시키고 있어요.\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.8}]}}",
+ "target_list": "- 미국 국채금리 (자막 표기: 국채 금리, 미국채) — 국채'가격'이면 방향 반대\n- 달러인덱스 (자막 표기: 달러) [문맥 확인]\n- 반도체 장비·소부장 (자막 표기: 반도체 장비)\n- 애플\n- 소프트웨어 [문맥 확인]\n- 반도체\n- 금 [문맥 확인] — '금'은 일반 단어와 겹침\n- 자동차 [문맥 확인]",
+ "context_only": [
+  "달러인덱스",
+  "소프트웨어",
+  "금",
+  "자동차"
+ ],
+ "skipped_targets": [],
+ "unknown_targets": [],
+ "calls": [
+  {
+   "quote": "국채 금리가 유지된다고 가정했을 때. 근데 국채 금리가 올라가면이자 상환액이 더 커지죠.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.9,
+   "target": "미국 국채금리",
+   "target_type": "rate",
+   "in_list": true,
+   "located_time": "01:38",
+   "time": "01:38",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up"
+  },
+  {
+   "quote": "국채 금리가 안 떨어진다면 전제를 국채 금리가 안 떨어진다면 더 많은 이자를 상환해야 되는 상황에 놓이게 되는 거죠.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "국채 금리가 안 떨어진다면",
+   "confidence": 0.9,
+   "target": "미국 국채금리",
+   "target_type": "rate",
+   "in_list": true,
+   "located_time": "02:19",
+   "time": "02:19",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up"
+  },
+  {
+   "quote": "미국과 중국은 반도체 장비와 기술, 히토류 수출을 규제하며 서로의 급소를 찔렀다.",
+   "is_forward": false,
+   "is_own_view": false,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.7,
+   "target": "반도체 장비·소부장",
+   "target_type": "sector",
+   "in_list": true,
+   "located_time": "08:48",
+   "time": "08:48",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral"
+  },
+  {
+   "quote": "23년 애플의 부품 공급처 목록에는 28개국 약 200개 기업이 올라와 있다.",
+   "is_forward": false,
+   "is_own_view": false,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.8,
+   "target": "애플",
+   "target_type": "stock",
+   "in_list": true,
+   "located_time": "10:27",
+   "time": "10:27",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral"
+  },
+  {
+   "quote": "중국이 대규모로 생산하고 과잉 생산하고 그것은 결과적으로 미국의 자동차 산업을 유럽의 자동차 산업을 지금 마비시키고 있어요.",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.8,
+   "target": "자동차",
+   "target_type": "sector",
+   "in_list": true,
+   "located_time": "17:10",
+   "time": "17:10",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral"
+  }
+ ]
+}

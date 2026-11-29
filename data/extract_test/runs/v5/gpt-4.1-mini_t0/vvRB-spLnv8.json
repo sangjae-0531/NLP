@@ -1,0 +1,128 @@
+{
+ "video_id": "vvRB-spLnv8",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 6.6,
+ "usage": {
+  "completion_tokens": 483,
+  "prompt_tokens": 5822,
+  "total_tokens": 6305,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 5822,
+  "completion_tokens": 483
+ },
+ "finish_reason": "stop",
+ "input_chars": 6883,
+ "raw": "{\"calls\":[{\"quote\":\"여전히 많은 분들이 앞으로도 계속 전망이 좋고 오를 거라고 보고 있기도 해요.\",\"is_forward\":true,\"is_own_view\":false,\"is_price_view\":true,\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"저는 삼성전자 우선주의 배당률이 3%에 근접할수록 저는 매수 기회라고 생각하고요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"삼성전자 우선주\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":\"배당률이 3%에 근접할 때\"},{\"quote\":\"3%가 넘으면 조금씩 리씩 투자 금액을 평소보다 더 많이 올려서 하는 편이에요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"삼성전자 우선주\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":\"배당률이 3%가 넘을 때\"},{\"quote\":\"반대로 삼성의 배당률이 1%에 근접할수록 매수 금액을 평소보다 조금 줄이면서 투자하는 편이고요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"삼성전자 우선주\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":\"배당률이 1%에 근접할 때\"},{\"quote\":\"가끔이 30% 현금 비중 확보를 하기 위해서 1% 배당률에 만약에 근접하고 있다 그러면은 일정 비중만 살짝 매도하면서 현금 비중 30%를 채우는 그런 전략을 사용하기도 합니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"삼성전자 우선주\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":\"배당률이 1%에 근접할 때\"}]}",
+ "calls": [
+  {
+   "quote": "여전히 많은 분들이 앞으로도 계속 전망이 좋고 오를 거라고 보고 있기도 해요.",
+   "is_forward": true,
+   "is_own_view": false,
+   "is_price_view": true,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "01:15",
+   "time": "01:15",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "저는 삼성전자 우선주의 배당률이 3%에 근접할수록 저는 매수 기회라고 생각하고요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "삼성전자 우선주",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "배당률이 3%에 근접할 때",
+   "located_time": "10:27",
+   "time": "10:27",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "3%가 넘으면 조금씩 리씩 투자 금액을 평소보다 더 많이 올려서 하는 편이에요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "삼성전자 우선주",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "배당률이 3%가 넘을 때",
+   "located_time": "10:33",
+   "time": "10:33",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "반대로 삼성의 배당률이 1%에 근접할수록 매수 금액을 평소보다 조금 줄이면서 투자하는 편이고요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "삼성전자 우선주",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "배당률이 1%에 근접할 때",
+   "located_time": "10:39",
+   "time": "10:39",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "가끔이 30% 현금 비중 확보를 하기 위해서 1% 배당률에 만약에 근접하고 있다 그러면은 일정 비중만 살짝 매도하면서 현금 비중 30%를 채우는 그런 전략을 사용하기도 합니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "삼성전자 우선주",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "배당률이 1%에 근접할 때",
+   "located_time": "10:50",
+   "time": "10:50",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  }
+ ]
+}

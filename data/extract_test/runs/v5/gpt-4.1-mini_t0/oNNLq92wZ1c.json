@@ -1,0 +1,74 @@
+{
+ "video_id": "oNNLq92wZ1c",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 2.9,
+ "usage": {
+  "completion_tokens": 185,
+  "prompt_tokens": 4056,
+  "total_tokens": 4241,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 4056,
+  "completion_tokens": 185
+ },
+ "finish_reason": "stop",
+ "input_chars": 3979,
+ "raw": "{\"calls\":[{\"quote\":\"그니까 과거부터이 주식 투자라는 건 참 합리적으로 보이긴 해요. 겉에서 봤을 때는 좋은 가치의 기업이 결국 그 가치를 수렴하면서 올라간다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"주식\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"지금은 매수할 시점을 주나 싶은데 또 엄청나게 흔들고 있죠. 그러니까이 시장을 절대로 만만하게 보지 마세요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그니까 과거부터이 주식 투자라는 건 참 합리적으로 보이긴 해요. 겉에서 봤을 때는 좋은 가치의 기업이 결국 그 가치를 수렴하면서 올라간다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "주식",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "00:29",
+   "time": "00:29",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "지금은 매수할 시점을 주나 싶은데 또 엄청나게 흔들고 있죠. 그러니까이 시장을 절대로 만만하게 보지 마세요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "05:31",
+   "time": "05:31",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

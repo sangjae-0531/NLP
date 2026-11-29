@@ -1,0 +1,74 @@
+{
+ "video_id": "4uIiY9OwTMw",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 3.7,
+ "usage": {
+  "completion_tokens": 225,
+  "prompt_tokens": 5530,
+  "total_tokens": 5755,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 5530,
+  "completion_tokens": 225
+ },
+ "finish_reason": "stop",
+ "input_chars": 6672,
+ "raw": "{\"calls\":[{\"quote\":\"상반기까지 미국 경제가 다소 경기가 위축되는 붙임을 겪는 모습을 보였고 하반기에도 경기 둔화의 양상은 흘러갈 것이다라고 간음해 볼 수 있겠죠.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 경제\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"half\",\"condition\":null},{\"quote\":\"25년 3, 4분기 정도는 미국 경제도 다소 둔화되고 소비도 둔화되고 고용도 둔화되고 뭐 물론 정부문의 고용이 크게 위축된 건 사실입니다만 민간 부분도 이렇다 할 고용 회복의 여지가 없고 이렇게 전개될 것이다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 경제\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "상반기까지 미국 경제가 다소 경기가 위축되는 붙임을 겪는 모습을 보였고 하반기에도 경기 둔화의 양상은 흘러갈 것이다라고 간음해 볼 수 있겠죠.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 경제",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "half",
+   "condition": null,
+   "located_time": "10:23",
+   "time": "10:23",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "25년 3, 4분기 정도는 미국 경제도 다소 둔화되고 소비도 둔화되고 고용도 둔화되고 뭐 물론 정부문의 고용이 크게 위축된 건 사실입니다만 민간 부분도 이렇다 할 고용 회복의 여지가 없고 이렇게 전개될 것이다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 경제",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "13:01",
+   "time": "13:01",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "down",
+   "confidence": null
+  }
+ ]
+}

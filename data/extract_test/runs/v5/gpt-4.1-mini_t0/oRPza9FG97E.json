@@ -1,0 +1,128 @@
+{
+ "video_id": "oRPza9FG97E",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 8.9,
+ "usage": {
+  "completion_tokens": 693,
+  "prompt_tokens": 10900,
+  "total_tokens": 11593,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 10900,
+  "completion_tokens": 693
+ },
+ "finish_reason": "stop",
+ "input_chars": 15620,
+ "raw": "{\"calls\":[{\"quote\":\"저도 그래서 내년에는 배당소득 분리 가서 딱 이거 딱 근무에 통과 보면서 저도 아 집 팔고 이제 주식 사야 되겠다. 국내 주식 더 사야 되겠다. 그래서 저도 지금 되게 배당주에 대한 관심을 많이 갖고 있습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"국내 주식\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그래서 저는 주식에 대한 어떤 지식이나 경험이 아주 많은 사람은 아니지만 그것과 무관하게 주식 시장을 활성화시키고 매력 있게 만드는 정책을 좀 추진해 보자는 좀 목표를 가지게 됐고\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"주식 시장\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그래서 아마 코스피가 4천을 넘을 수 있었던 것도 아 이제 드디어 코스피 시장이 바뀐다. 이제 이제야 좀 정 코스피가 정상화돼 가는구나라는 거를 보면서 뭐 AI 영향도 있었겠지만 그런 또 제도 개선의 희망을 가지고 들어온 분들이 많은 거 같아요.\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그렇게 되면 앞으로 우리나라도 이제이 배당주 투자를 하면서 이제 노후 연금으로 쓰신 분들 점점 많아질 것 같아요. 그렇게 되면 코스피가 오히려 저점을 찍을 때마다 오히려 이때 더 배당주 투자 들어가야 돼 이러면서 매수해 주는 세력 새가 더 강해지니까 옛날처럼 이제 코스피 2천 내려가는 일을 못 보게 되는 거고 그다음에 이제 코스피 4,000 내려가는 걸 이제 못 보게 되고 그다음에 코스피 6,000 이하로 못 내려가고 점점점 우상향하게 되겠네요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"그래서 내년에 아직 그 뭐 영화 아저씨 대사처럼 아직 한 발 더 남았다. 근데 한 발이 아니라 좀 더 남아 있다. 많이 저희가 준비하고 있는 정책이 많이 있습니다. 예. 그래서 내년에도 어쨌든 이제 계속 코스피를 위한 정책들이 계속 나올 거니까 투자자들 입장에서는 기대감을 가지고 같이 해 주면 정말 좋을 것 같습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "저도 그래서 내년에는 배당소득 분리 가서 딱 이거 딱 근무에 통과 보면서 저도 아 집 팔고 이제 주식 사야 되겠다. 국내 주식 더 사야 되겠다. 그래서 저도 지금 되게 배당주에 대한 관심을 많이 갖고 있습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "국내 주식",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "06:23",
+   "time": "06:23",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 저는 주식에 대한 어떤 지식이나 경험이 아주 많은 사람은 아니지만 그것과 무관하게 주식 시장을 활성화시키고 매력 있게 만드는 정책을 좀 추진해 보자는 좀 목표를 가지게 됐고",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "주식 시장",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "02:12",
+   "time": "02:12",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 아마 코스피가 4천을 넘을 수 있었던 것도 아 이제 드디어 코스피 시장이 바뀐다. 이제 이제야 좀 정 코스피가 정상화돼 가는구나라는 거를 보면서 뭐 AI 영향도 있었겠지만 그런 또 제도 개선의 희망을 가지고 들어온 분들이 많은 거 같아요.",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "06:06",
+   "time": "06:06",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그렇게 되면 앞으로 우리나라도 이제이 배당주 투자를 하면서 이제 노후 연금으로 쓰신 분들 점점 많아질 것 같아요. 그렇게 되면 코스피가 오히려 저점을 찍을 때마다 오히려 이때 더 배당주 투자 들어가야 돼 이러면서 매수해 주는 세력 새가 더 강해지니까 옛날처럼 이제 코스피 2천 내려가는 일을 못 보게 되는 거고 그다음에 이제 코스피 4,000 내려가는 걸 이제 못 보게 되고 그다음에 코스피 6,000 이하로 못 내려가고 점점점 우상향하게 되겠네요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "10:52",
+   "time": "10:52",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 내년에 아직 그 뭐 영화 아저씨 대사처럼 아직 한 발 더 남았다. 근데 한 발이 아니라 좀 더 남아 있다. 많이 저희가 준비하고 있는 정책이 많이 있습니다. 예. 그래서 내년에도 어쨌든 이제 계속 코스피를 위한 정책들이 계속 나올 거니까 투자자들 입장에서는 기대감을 가지고 같이 해 주면 정말 좋을 것 같습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "31:57",
+   "time": "31:57",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

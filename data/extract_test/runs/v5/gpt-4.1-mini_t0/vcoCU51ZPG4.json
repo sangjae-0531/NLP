@@ -1,0 +1,110 @@
+{
+ "video_id": "vcoCU51ZPG4",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 6.4,
+ "usage": {
+  "completion_tokens": 477,
+  "prompt_tokens": 4935,
+  "total_tokens": 5412,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 4935,
+  "completion_tokens": 477
+ },
+ "finish_reason": "stop",
+ "input_chars": 5581,
+ "raw": "{\"calls\":[{\"quote\":\"저는 조심스럽게이 박스권을 돌파한다면 직전 고점까지 향해 갈 수 있는 충분한 재료와 모멘텀이 있는 시점이라고 말씀드리겠습니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"SK하이닉스\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":\"박스권을 돌파한다면\"},{\"quote\":\"그래서 연초에 지금 많은 수급이 몰리고 있고 또 거래 대감이 많이 실리는 종목들 반도체와 로봇 쪽 이쪽은 계속해서 한번 관심을 가져 보시고요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"반도체\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"그래서 연초에 지금 많은 수급이 몰리고 있고 또 거래 대감이 많이 실리는 종목들 반도체와 로봇 쪽 이쪽은 계속해서 한번 관심을 가져 보시고요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"로봇\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"반대로 오늘은 이차 한직 관련주가 급락이 나오고 있어요 그래서 이차 원직 관련주는 저번에도 말씀드렸지만 최근 한 차례 조금한 반등이 나왔습니다 하지만 주봉 상의 차트를 봤을 때는 여전히 20일선을 회복하지 못했죠 그리고 재료라는 또 기간과 외국인의 수급 이런 것도 크게 받쳐주지 않을 위치인만큼 확실하게 관심을 갖기는 조금은 시간이 필요하지 않을까\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"2차전지\",\"target_type\":\"sector\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":\"재료와 기간과 외국인 수급이 받쳐주지 않을 위치인 만큼\"}]}",
+ "calls": [
+  {
+   "quote": "저는 조심스럽게이 박스권을 돌파한다면 직전 고점까지 향해 갈 수 있는 충분한 재료와 모멘텀이 있는 시점이라고 말씀드리겠습니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": "박스권을 돌파한다면",
+   "located_time": "07:11",
+   "time": "07:11",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 연초에 지금 많은 수급이 몰리고 있고 또 거래 대감이 많이 실리는 종목들 반도체와 로봇 쪽 이쪽은 계속해서 한번 관심을 가져 보시고요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "반도체",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "10:11",
+   "time": "10:11",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 연초에 지금 많은 수급이 몰리고 있고 또 거래 대감이 많이 실리는 종목들 반도체와 로봇 쪽 이쪽은 계속해서 한번 관심을 가져 보시고요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "로봇",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "10:11",
+   "time": "10:11",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "반대로 오늘은 이차 한직 관련주가 급락이 나오고 있어요 그래서 이차 원직 관련주는 저번에도 말씀드렸지만 최근 한 차례 조금한 반등이 나왔습니다 하지만 주봉 상의 차트를 봤을 때는 여전히 20일선을 회복하지 못했죠 그리고 재료라는 또 기간과 외국인의 수급 이런 것도 크게 받쳐주지 않을 위치인만큼 확실하게 관심을 갖기는 조금은 시간이 필요하지 않을까",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "2차전지",
+   "target_type": "sector",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "재료와 기간과 외국인 수급이 받쳐주지 않을 위치인 만큼",
+   "located_time": "10:21",
+   "time": "10:21",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  }
+ ]
+}

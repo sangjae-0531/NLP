@@ -1,0 +1,110 @@
+{
+ "video_id": "6CA-9z_nqoA",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 6.2,
+ "usage": {
+  "completion_tokens": 457,
+  "prompt_tokens": 5739,
+  "total_tokens": 6196,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 5739,
+  "completion_tokens": 457
+ },
+ "finish_reason": "stop",
+ "input_chars": 7012,
+ "raw": "{\"calls\":[{\"quote\":\"그래서 울고 싶을 때 삐맞은 경우이긴 합니다만 심하게 우는 건 아니죠. 만약에 7, 8% 이틀 연속 한 10% 이상 조정을 받으면 이거는 이것도 조정이다라고 지금 많은 분들이 생각을 하고 있는 거거든요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"반면에 해운주 같은 경우 그다음에 여전히 굳건한 반도체가 밀르면 매수 관점 접근 이건 유효하겠다라고 말씀드릴 수가 있겠습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"해운주\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"조선 방상 같은 경우는 올라올 때마다 조금 그 기회를 이용해서 차익을 실현하시는 것이 좋고\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"조선 방산\",\"target_type\":\"sector\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"우리가 3월 한 달 동안은 나름대로 변동성이 자체 변동성이 생겼을 수도 있는 상황이에요. 그렇기 때문에 펀드멘탈이 살아 있는 쪽 그 단지 이제 주가가 올라가는 종목, 기대감으로 갖고 주가가 막 올라갔다가 조정을 받았던 종목들이 아니라이 종목의 펀드멘탈이 흔들리지 않았다라고 하면 매수 관점의 접근은 유효하겠다. 그 대표적인게 반도체 사이클.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"반도체\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"quarter\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그래서 울고 싶을 때 삐맞은 경우이긴 합니다만 심하게 우는 건 아니죠. 만약에 7, 8% 이틀 연속 한 10% 이상 조정을 받으면 이거는 이것도 조정이다라고 지금 많은 분들이 생각을 하고 있는 거거든요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "03:44",
+   "time": "03:44",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "반면에 해운주 같은 경우 그다음에 여전히 굳건한 반도체가 밀르면 매수 관점 접근 이건 유효하겠다라고 말씀드릴 수가 있겠습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "해운주",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "11:24",
+   "time": "11:24",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "조선 방상 같은 경우는 올라올 때마다 조금 그 기회를 이용해서 차익을 실현하시는 것이 좋고",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "조선 방산",
+   "target_type": "sector",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "11:18",
+   "time": "11:18",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "우리가 3월 한 달 동안은 나름대로 변동성이 자체 변동성이 생겼을 수도 있는 상황이에요. 그렇기 때문에 펀드멘탈이 살아 있는 쪽 그 단지 이제 주가가 올라가는 종목, 기대감으로 갖고 주가가 막 올라갔다가 조정을 받았던 종목들이 아니라이 종목의 펀드멘탈이 흔들리지 않았다라고 하면 매수 관점의 접근은 유효하겠다. 그 대표적인게 반도체 사이클.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "반도체",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "12:05",
+   "time": "12:05",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}
