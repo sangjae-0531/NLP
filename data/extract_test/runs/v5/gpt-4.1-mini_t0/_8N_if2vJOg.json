@@ -1,0 +1,128 @@
+{
+ "video_id": "_8N_if2vJOg",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 11.9,
+ "usage": {
+  "completion_tokens": 776,
+  "prompt_tokens": 19676,
+  "total_tokens": 20452,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 19676,
+  "completion_tokens": 776
+ },
+ "finish_reason": "stop",
+ "input_chars": 31452,
+ "raw": "{\"calls\":[{\"quote\":\"일단 10월 장은 반등할 거라고 저는 기대를 해요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"그래서 투자를 하더라도 올인 하시면 안 되고요 비중을 좀 조절해 가시면서 투자하시는 전략을 가져갔으면 좋겠고\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"주식\",\"target_type\":\"other\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"섹터로 얘기하면은 지금은 앞서 말씀드린 것처럼 어느 섹터를 특정하기다는 현재로 봤을 때는 내년 실적을 놓고 내년에 만약에 좋아진다고 했을 때 셀업 체도 지금 추가 상승률도 있어 보이고 셀업 체가 좋아진다고 하면은 소재도 따라 가겠죠 그런 맥락으로 보시면 되긴 하는데 그 목표치를 갖다 지금은 너무 높게 잡을 시점은 아닌 거 같다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"2차전지\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"외국인과 기관이 2차전지를 매수하는 이유는 무엇인가요음 매수하는 이유는 일단 첫 번째는 낙폭과대 낙폭 과대가 됐는데 그게 기관만 판게 아니라 외국인하고 기관이 동시에 판아 됐거든요 그러다 보니까 수급 자체가 빈 집이었고 주가가 지금 많이 밀리기는 했지만 어쨌든 2,800 넘어서서 움직였다가 빠졌잖아 그럼 여기서 다시 되돌릴 때 되돌릴 때 외국인들이나 기관들 입장에서도 고권 행진하는 거보다는 바닥에서 있었던 주식을 사는게 상대적으로 좀 편했다는 거죠\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"2차전지\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"그래서 이제 이런 부분들은 하나의 포텐셜이 지금 당장의 얘기는 아니고요 약간 좀 이건 먼 훗날 꿈나라 같은 얘기기 때문에 그런 포텐셜이 있다 라는 측면에서 미해군로 시장에서 앞서 뭐 400억짜리 수주한게 별거 아닌 애가 아니라로 시장 자체가 연간으로 20초 시장이에요 근데 그 시장에서도 점점 규모를 키워 나갈 수밖에 없다라는 걸 말씀드리기 위해서 앞서 말씀드린 것처럼 코티 케토 수리 과정에 대해서도 설명을 드렸고 그다음에 제작 과정에 대해서도 좀 설명을 드린 거거든요 그래서이 시작은 우리나라에 어쩌면은 조선업이 밸류 재평가를 받는데 이제 스타트가 되는 시점이 될 수도 있다 그렇게 보시면 될 구독자들에게 한마디 부탁드립니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"조선\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "일단 10월 장은 반등할 거라고 저는 기대를 해요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "15:15",
+   "time": "15:15",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 투자를 하더라도 올인 하시면 안 되고요 비중을 좀 조절해 가시면서 투자하시는 전략을 가져갔으면 좋겠고",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "주식",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "31:28",
+   "time": "31:28",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "섹터로 얘기하면은 지금은 앞서 말씀드린 것처럼 어느 섹터를 특정하기다는 현재로 봤을 때는 내년 실적을 놓고 내년에 만약에 좋아진다고 했을 때 셀업 체도 지금 추가 상승률도 있어 보이고 셀업 체가 좋아진다고 하면은 소재도 따라 가겠죠 그런 맥락으로 보시면 되긴 하는데 그 목표치를 갖다 지금은 너무 높게 잡을 시점은 아닌 거 같다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "2차전지",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "31:35",
+   "time": "31:35",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "외국인과 기관이 2차전지를 매수하는 이유는 무엇인가요음 매수하는 이유는 일단 첫 번째는 낙폭과대 낙폭 과대가 됐는데 그게 기관만 판게 아니라 외국인하고 기관이 동시에 판아 됐거든요 그러다 보니까 수급 자체가 빈 집이었고 주가가 지금 많이 밀리기는 했지만 어쨌든 2,800 넘어서서 움직였다가 빠졌잖아 그럼 여기서 다시 되돌릴 때 되돌릴 때 외국인들이나 기관들 입장에서도 고권 행진하는 거보다는 바닥에서 있었던 주식을 사는게 상대적으로 좀 편했다는 거죠",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "2차전지",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "24:05",
+   "time": "24:05",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 이제 이런 부분들은 하나의 포텐셜이 지금 당장의 얘기는 아니고요 약간 좀 이건 먼 훗날 꿈나라 같은 얘기기 때문에 그런 포텐셜이 있다 라는 측면에서 미해군로 시장에서 앞서 뭐 400억짜리 수주한게 별거 아닌 애가 아니라로 시장 자체가 연간으로 20초 시장이에요 근데 그 시장에서도 점점 규모를 키워 나갈 수밖에 없다라는 걸 말씀드리기 위해서 앞서 말씀드린 것처럼 코티 케토 수리 과정에 대해서도 설명을 드렸고 그다음에 제작 과정에 대해서도 좀 설명을 드린 거거든요 그래서이 시작은 우리나라에 어쩌면은 조선업이 밸류 재평가를 받는데 이제 스타트가 되는 시점이 될 수도 있다 그렇게 보시면 될 구독자들에게 한마디 부탁드립니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "조선",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "27:49",
+   "time": "27:49",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

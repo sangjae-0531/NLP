@@ -1,0 +1,137 @@
+{
+ "video_id": "3WJSDNbGAqY",
+ "run": "gpt-5-mini_low",
+ "config": {
+  "model": "gpt-5-mini-2025-08-07",
+  "reasoning_effort": "low"
+ },
+ "prompt_version": "v7",
+ "seconds": 23.8,
+ "usage": {
+  "completion_tokens": 2004,
+  "prompt_tokens": 7465,
+  "total_tokens": 9469,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 1280,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 7465,
+  "completion_tokens": 2004
+ },
+ "finish_reason": "stop",
+ "input_chars": 9175,
+ "raw": "{\n  \"targets\": [\n    {\n      \"target\": \"AI 관련주\",\n      \"has_call\": true,\n      \"calls\": [\n        {\n          \"quote\": \"AI가 불러온 돈의 영류다. 그것으로 인해서 한국 경제가 상당한 기회를 보고 있다.\",\n          \"is_forward\": true,\n          \"is_own_view\": true,\n          \"is_price_view\": true,\n          \"direction\": \"up\",\n          \"call_type\": \"forecast\",\n          \"horizon\": \"unspecified\",\n          \"condition\": null\n        }\n      ]\n    },\n    {\n      \"target\": \"에너지\",\n      \"has_call\": true,\n      \"calls\": [\n        {\n          \"quote\": \"글로벌 서플라이 충격이 에너지 섹터 부분에 강한 압박을 주고 있는 거거든요. 에너지 물가는 치솟고요.\",\n          \"is_forward\": true,\n          \"is_own_view\": false,\n          \"is_price_view\": true,\n          \"direction\": \"up\",\n          \"call_type\": \"forecast\",\n          \"horizon\": \"unspecified\",\n          \"condition\": null\n        }\n      ]\n    },\n    {\n      \"target\": \"반도체\",\n      \"has_call\": true,\n      \"calls\": [\n        {\n          \"quote\": \"반도체가 전체 수출에서 뭐 9% 정도를 차지하던 때가 있었는데 어느덧 재작년 20% 작년 24% 올해 3분기까지의 누적치로 보면 약 42%까지 올라섰습니다.\",\n          \"is_forward\": false,\n          \"is_own_view\": true,\n          \"is_price_view\": false,\n          \"direction\": \"up\",\n          \"call_type\": \"forecast\",\n          \"horizon\": \"unspecified\",\n          \"condition\": null\n        }\n      ]\n    },\n    {\n      \"target\": \"전력 인프라\",\n      \"has_call\": false,\n      \"calls\": []\n    },\n    {\n      \"target\": \"달러인덱스\",\n      \"has_call\": false,\n      \"calls\": []\n    },\n    {\n      \"target\": \"원유\",\n      \"has_call\": false,\n      \"calls\": []\n    },\n    {\n      \"target\": \"빅테크\",\n      \"has_call\": false,\n      \"calls\": []\n    },\n    {\n      \"target\": \"삼성전자\",\n      \"has_call\": false,\n      \"calls\": []\n    },\n    {\n      \"target\": \"시장금리\",\n      \"has_call\": true,\n      \"calls\": [\n        {\n          \"quote\": \"중동 전쟁으로 인해 인플레가 약기됐고 통화정책의 긴축적 스탠스를 좀 요구하는 경고하는 그런 메시지를 담고 있습니다.\",\n          \"is_forward\": true,\n          \"is_own_view\": false,\n          \"is_price_view\": true,\n          \"direction\": \"up\",\n          \"call_type\": \"forecast\",\n          \"horizon\": \"unspecified\",\n          \"condition\": null\n        }\n      ]\n    },\n    {\n      \"target\": \"통신\",\n      \"has_call\": false,\n      \"calls\": []\n    },\n    {\n      \"target\": \"금\",\n      \"has_call\": false,\n      \"calls\": []\n    }\n  ],\n  \"extra_calls\": []\n}",
+ "target_list": "1. AI 관련주 [sector] (문맥 확인): 'AI' 20회\n2. 에너지 [sector] (문맥 확인): '에너지' 8회\n3. 반도체 [sector]: '반도체' 4회\n4. 전력 인프라 [sector]: '전력' 2회, '전력 인프라' 1회\n5. 달러인덱스 [fx] (문맥 확인): '달러' 2회\n6. 원유 [commodity]: '원유' 2회\n7. 빅테크 [sector]: '하이퍼스케일러' 1회\n8. 삼성전자 [stock]: '삼성전자' 1회 — '삼성'은 그룹 전체일 수 있음\n9. 시장금리 [rate] (문맥 확인): '금리' 1회 — 국가·만기 문맥 확인\n10. 통신 [sector] (문맥 확인): '통신' 1회\n11. 금 [commodity] (문맥 확인): '금' 1회 — '금'은 일반 단어와 겹침",
+ "context_only": [
+  "AI 관련주",
+  "에너지",
+  "달러인덱스",
+  "시장금리",
+  "통신",
+  "금"
+ ],
+ "skipped_targets": [],
+ "has_call": {
+  "AI 관련주": true,
+  "에너지": true,
+  "반도체": true,
+  "전력 인프라": false,
+  "달러인덱스": false,
+  "원유": false,
+  "빅테크": false,
+  "삼성전자": false,
+  "시장금리": true,
+  "통신": false,
+  "금": false
+ },
+ "calls": [
+  {
+   "quote": "AI가 불러온 돈의 영류다. 그것으로 인해서 한국 경제가 상당한 기회를 보고 있다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "target": "AI 관련주",
+   "target_type": "sector",
+   "source": "list",
+   "located_time": "17:00",
+   "time": "17:00",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "글로벌 서플라이 충격이 에너지 섹터 부분에 강한 압박을 주고 있는 거거든요. 에너지 물가는 치솟고요.",
+   "is_forward": true,
+   "is_own_view": false,
+   "is_price_view": true,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "target": "에너지",
+   "target_type": "sector",
+   "source": "list",
+   "located_time": "09:21",
+   "time": "09:21",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "반도체가 전체 수출에서 뭐 9% 정도를 차지하던 때가 있었는데 어느덧 재작년 20% 작년 24% 올해 3분기까지의 누적치로 보면 약 42%까지 올라섰습니다.",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "target": "반도체",
+   "target_type": "sector",
+   "source": "list",
+   "located_time": "21:46",
+   "time": "21:46",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "중동 전쟁으로 인해 인플레가 약기됐고 통화정책의 긴축적 스탠스를 좀 요구하는 경고하는 그런 메시지를 담고 있습니다.",
+   "is_forward": true,
+   "is_own_view": false,
+   "is_price_view": true,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "target": "시장금리",
+   "target_type": "rate",
+   "source": "list",
+   "located_time": "02:22",
+   "time": "02:22",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

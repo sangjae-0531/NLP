@@ -1,0 +1,128 @@
+{
+ "video_id": "WGOAa5xk43g",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 7.0,
+ "usage": {
+  "completion_tokens": 433,
+  "prompt_tokens": 2766,
+  "total_tokens": 3199,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 2766,
+  "completion_tokens": 433
+ },
+ "finish_reason": "stop",
+ "input_chars": 1820,
+ "raw": "{\"calls\":[{\"quote\":\"오늘 양대 증시가 모두 상승했는데 수급에 대해서 우리가 확인을 좀 해 봐야 될 거 같아요\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"오늘은 외국인이 코스피 시장에서 5,400억 가량, 코스닥에서 2,300억 가량, 선물해 6천억 가량 매수를 하면서 양대 증시가 좀 긍정적인 모습을 보인게 아닌가라고 생각을 합니다\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"오늘 증시 상승에 대해서는 사실 우리가 원하는 상승장의 분위기까진 아니었던 거 같아요\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"내일 그것들을 다 확인을 하면서 어떤 것들의 신뢰도가 있는 캔들이었는지이 여부를 확인하는게 굉장히 중요한 오늘 내일이 될 것 같습니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"내일도 좋은 흐림이 잘 이어지길 바라면서 오늘 마감 증시는 여기서 마치도록 하겠습니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"코스피\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "오늘 양대 증시가 모두 상승했는데 수급에 대해서 우리가 확인을 좀 해 봐야 될 거 같아요",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:11",
+   "time": "00:11",
+   "quote_match": "fuzzy",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "오늘은 외국인이 코스피 시장에서 5,400억 가량, 코스닥에서 2,300억 가량, 선물해 6천억 가량 매수를 하면서 양대 증시가 좀 긍정적인 모습을 보인게 아닌가라고 생각을 합니다",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:21",
+   "time": "00:21",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "오늘 증시 상승에 대해서는 사실 우리가 원하는 상승장의 분위기까진 아니었던 거 같아요",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "01:04",
+   "time": "01:04",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "내일 그것들을 다 확인을 하면서 어떤 것들의 신뢰도가 있는 캔들이었는지이 여부를 확인하는게 굉장히 중요한 오늘 내일이 될 것 같습니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "01:42",
+   "time": "01:42",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "내일도 좋은 흐림이 잘 이어지길 바라면서 오늘 마감 증시는 여기서 마치도록 하겠습니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "코스피",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "03:35",
+   "time": "03:35",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

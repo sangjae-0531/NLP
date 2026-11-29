@@ -32,6 +32,12 @@ if "--video" in sys.argv:
     i = sys.argv.index("--video")
     _only = set(sys.argv[i + 1].split(","))
     del sys.argv[i:i + 2]
+# 영상 목록 파일: --videos data/gold/videos_60.csv  (기본 data/extract_test/sample.csv)
+_videos = None
+if "--videos" in sys.argv:
+    i = sys.argv.index("--videos")
+    _videos = Path(sys.argv[i + 1])
+    del sys.argv[i:i + 2]
 from run_extract import OUT, load_key  # noqa: E402
 
 RUNS = {
@@ -86,7 +92,7 @@ def process(client, run: str, cfg: dict, row: dict) -> str:
     if dest.exists():
         return f"skip {run} {vid}"
     c = clean(vid)
-    d = row["upload_date"]
+    d = row["upload_date"].replace("-", "")  # 20250406·2025-04-06 둘 다 받기
     meta = dict(channel=row["channel"], title=row["title"],
                 upload_date=f"{d[:4]}-{d[4:6]}-{d[6:]}", transcript=c.text)
     log = dict(script=f"v4.py/{PROMPT_VERSION}", prompt_version=PROMPT_VERSION, run=run, model=cfg["model"],
@@ -104,6 +110,11 @@ def process(client, run: str, cfg: dict, row: dict) -> str:
             user = USER_TMPL.format(**meta, inventory=_p.format_inventory(inv))
             raw, usage, finish = _stream(client, cfg, SYSTEM, user, SCHEMA)
             costlog.log(usage, **log, stage="extract")
+        elif hasattr(_p, "prepare"):  # v7: 사전으로 찾은 대상 목록을 넣고, 영상마다 스키마(enum)가 다름
+            fields, info = _p.prepare(c.text)
+            extra = {"target_list": fields["target_list"], "context_only": info["context_only"]}
+            raw, usage, finish = _stream(client, cfg, SYSTEM, USER_TMPL.format(**meta, **fields), info.get("schema", SCHEMA))
+            costlog.log(usage, **log, stage="single")
         else:
             raw, usage, finish = _stream(client, cfg, SYSTEM, USER_TMPL.format(**meta), SCHEMA)
             costlog.log(usage, **log, stage="single")
@@ -111,7 +122,12 @@ def process(client, run: str, cfg: dict, row: dict) -> str:
         return f"FAIL {run} {vid}: {e}"
     usages.append(usage)
     out = json.loads(raw)
-    calls = out["calls"]
+    if hasattr(_p, "flatten"):  # v7: 대상별 출력 → v5 calls 형태
+        calls, skipped, unknown = _p.flatten(out, info)
+        extra["skipped_targets"] = skipped
+        extra["unknown_targets"] = unknown
+    else:
+        calls = out["calls"]
     if "outline" in out:  # v6a
         _anchor_times(c, out["outline"])
         extra["outline"] = out["outline"]
@@ -124,7 +140,7 @@ def process(client, run: str, cfg: dict, row: dict) -> str:
         x["model_direction"] = x["direction"]
         if not x["is_call"]:
             x["direction"] = "none"
-        x["confidence"] = None
+        x.setdefault("confidence", None)
     dest.parent.mkdir(parents=True, exist_ok=True)
     tin = sum(u.prompt_tokens for u in usages)
     tout = sum(u.completion_tokens for u in usages)
@@ -137,14 +153,16 @@ def process(client, run: str, cfg: dict, row: dict) -> str:
     kept = sum(x["is_call"] for x in calls)
     n_inv = f" inv={len(extra['inventory'])}" if "inventory" in extra else ""
     n_out = f" outline={len(extra['outline'])}" if "outline" in extra else ""
-    return f"ok   {run} {vid}{n_inv}{n_out} items={len(calls)} calls={kept} in={tin} out={tout}"
+    n_tl = (f" list={len(extra['target_list'].splitlines())} skipped={len(extra['skipped_targets'])}"
+            f" unknown={len(extra['unknown_targets'])}") if "skipped_targets" in extra else ""
+    return f"ok   {run} {vid}{n_inv}{n_out}{n_tl} items={len(calls)} calls={kept} in={tin} out={tout}"
 
 
 def main(names):
     load_key()
     from openai import OpenAI
     client = OpenAI(timeout=120, max_retries=1)  # 스트리밍: 토큰 사이 대기 시간 기준
-    rows = list(csv.DictReader(open(OUT / "sample.csv", encoding="utf-8-sig")))
+    rows = list(csv.DictReader(open(_videos or OUT / "sample.csv", encoding="utf-8-sig")))
     if _only:
         rows = [r for r in rows if r["video_id"] in _only]
     jobs = [(n, RUNS[n], r) for n in (names or RUNS) for r in rows]

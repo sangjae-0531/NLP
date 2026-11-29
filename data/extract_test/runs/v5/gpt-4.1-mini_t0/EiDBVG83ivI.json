@@ -1,0 +1,128 @@
+{
+ "video_id": "EiDBVG83ivI",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 6.2,
+ "usage": {
+  "completion_tokens": 444,
+  "prompt_tokens": 3265,
+  "total_tokens": 3709,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 3265,
+  "completion_tokens": 444
+ },
+ "finish_reason": "stop",
+ "input_chars": 2611,
+ "raw": "{\"calls\":[{\"quote\":\"그다음에 이제 대상 홀딩스가 문제네. 이거는 오늘 8,800원 못 만들어 내면 손절 칠 겁니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"대상 홀딩스\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"short\",\"condition\":\"오늘 8,800원 못 만들어 내면\"},{\"quote\":\"지금 구간에서는 과감하게 배팅을 하는 구간은 절대 아니라는 겁니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"주식\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"내가 다음 수순에 먹을 종목들을 미리 찾아놓고 가격 조정과 기간 조정을 받게 되게 되면 전략을 세워 가지고 그때서부터 조금씩 매수가 들어가면 된다는 거예요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"주식\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":\"가격 조정과 기간 조정을 받게 되면\"},{\"quote\":\"큰 돈 갖고 매매하지 마세요. 소액으로만 하세요. 소액으로만.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"주식\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"KB는 2, 3%는 충분히 나왔죠? 2, 3%는 충분히 나왔어요. 너무 욕심내지들 마시고 알아서들 하세요.\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"KB 금융\",\"target_type\":\"stock\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그다음에 이제 대상 홀딩스가 문제네. 이거는 오늘 8,800원 못 만들어 내면 손절 칠 겁니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "대상 홀딩스",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "action",
+   "horizon": "short",
+   "condition": "오늘 8,800원 못 만들어 내면",
+   "located_time": "00:00",
+   "time": "00:00",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "지금 구간에서는 과감하게 배팅을 하는 구간은 절대 아니라는 겁니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "주식",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "01:23",
+   "time": "01:23",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "내가 다음 수순에 먹을 종목들을 미리 찾아놓고 가격 조정과 기간 조정을 받게 되게 되면 전략을 세워 가지고 그때서부터 조금씩 매수가 들어가면 된다는 거예요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "주식",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": "가격 조정과 기간 조정을 받게 되면",
+   "located_time": "01:35",
+   "time": "01:35",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "큰 돈 갖고 매매하지 마세요. 소액으로만 하세요. 소액으로만.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "주식",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:14",
+   "time": "00:14",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "KB는 2, 3%는 충분히 나왔죠? 2, 3%는 충분히 나왔어요. 너무 욕심내지들 마시고 알아서들 하세요.",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "KB 금융",
+   "target_type": "stock",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:44",
+   "time": "00:44",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  }
+ ]
+}

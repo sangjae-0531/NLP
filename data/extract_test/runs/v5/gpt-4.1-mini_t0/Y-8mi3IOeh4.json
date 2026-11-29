@@ -1,0 +1,92 @@
+{
+ "video_id": "Y-8mi3IOeh4",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 4.7,
+ "usage": {
+  "completion_tokens": 231,
+  "prompt_tokens": 3665,
+  "total_tokens": 3896,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 3665,
+  "completion_tokens": 231
+ },
+ "finish_reason": "stop",
+ "input_chars": 3406,
+ "raw": "{\"calls\":[{\"quote\":\"저는 결론부터 말씀드릴게요. 매수해도 괜찮다라고 말씀드리고 싶어요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"저는 반도체가 계속 오를 수 있을 것 같다. 그렇게 좀 말씀드릴 수 있을 것 같아요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"반도체\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"삼성전자뿐만이 아니라 다른 종목들도 이제 크게 오르는 현상이 많이 나오게 될 겁니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"한국 주식시장\",\"target_type\":\"index\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "저는 결론부터 말씀드릴게요. 매수해도 괜찮다라고 말씀드리고 싶어요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "action",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:06",
+   "time": "00:06",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "저는 반도체가 계속 오를 수 있을 것 같다. 그렇게 좀 말씀드릴 수 있을 것 같아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "반도체",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "04:27",
+   "time": "04:27",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "삼성전자뿐만이 아니라 다른 종목들도 이제 크게 오르는 현상이 많이 나오게 될 겁니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "한국 주식시장",
+   "target_type": "index",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "04:43",
+   "time": "04:43",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

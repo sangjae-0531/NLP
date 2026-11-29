@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>인간지표 정답표 라벨러 (Gold Set)</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --border: #dfe3e8;
+    --text: #1c2430;
+    --muted: #606f80;
+    --accent: #2563eb;
+    --up: #dc2626;      /* 한국 증시 기준 상승=빨강 */
+    --down: #2563eb;    /* 한국 증시 기준 하락=파랑 */
+    --neutral: #d97706;
+    --none: #64748b;
+    --conflict: #7c3aed;
+    --mark: #fef08a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.55;
+  }
+  header {
+    position: sticky; top: 0; z-index: 20;
+    background: #111827; color: #f9fafb;
+    padding: 10px 18px;
+    display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+    border-bottom: 1px solid #374151;
+  }
+  header h1 { font-size: 15px; margin: 0; font-weight: 700; letter-spacing: -0.2px; }
+  .pill-group { display: flex; gap: 6px; align-items: center; }
+  .btn {
+    border: 1px solid #4b5563; background: #1f2937; color: #f3f4f6;
+    padding: 5px 11px; border-radius: 6px; font-size: 13px; cursor: pointer;
+    transition: all 0.12s;
+  }
+  .btn:hover { background: #374151; }
+  .btn.active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+  .btn.export { background: #059669; border-color: #059669; color: #fff; font-weight: 600; }
+  .btn.export:hover { background: #047857; }
+  .btn-light {
+    border: 1px solid var(--border); background: #fff; color: var(--text);
+    padding: 6px 12px; border-radius: 6px; font-size: 13px; cursor: pointer;
+  }
+  .btn-light:hover { background: #f1f5f9; }
+  .progress-wrap {
+    margin-left: auto; display: flex; align-items: center; gap: 10px; font-size: 13px;
+  }
+  .bar { width: 130px; height: 8px; background: #374151; border-radius: 99px; overflow: hidden; }
+  .bar > div { height: 100%; background: #10b981; transition: width 0.2s; }
+
+  .layout {
+    display: grid;
+    grid-template-columns: 1fr 330px;
+    gap: 16px;
+    max-width: 1460px;
+    margin: 16px auto;
+    padding: 0 16px 40px;
+  }
+  @media (max-width: 1020px) {
+    .layout { grid-template-columns: 1fr; }
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+  }
+  .meta-top {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+    font-size: 13px; color: var(--muted); margin-bottom: 6px;
+  }
+  .badge {
+    display: inline-block; padding: 2px 8px; border-radius: 99px;
+    font-size: 12px; font-weight: 600; background: #eef2ff; color: #3730a3;
+  }
+  .badge.guest { background: #fef3c7; color: #92400e; }
+  .badge.type { background: #f1f5f9; color: #334155; }
+  .video-title { font-size: 17px; font-weight: 700; margin: 2px 0 12px; color: #0f172a; }
+  .yt-link { color: var(--accent); text-decoration: none; font-size: 12px; font-weight: 600; }
+  .yt-link:hover { text-decoration: underline; }
+
+  .target-banner {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 10px;
+    background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 8px;
+    padding: 12px 14px; margin-bottom: 14px;
+  }
+  .target-name { font-size: 20px; font-weight: 800; color: #1e3a8a; }
+  .direction-note { font-size: 13px; color: #1e40af; margin-top: 2px; font-weight: 500; }
+  .mention-meta { font-size: 12px; color: #475569; text-align: right; }
+
+  .snippet-box {
+    background: #fafafa;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 14px 16px;
+    max-height: 430px;
+    overflow-y: auto;
+    font-size: 14.5px;
+    line-height: 1.75;
+    white-space: pre-wrap;
+    word-break: keep-all;
+  }
+  .ts {
+    display: inline-block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 12px; font-weight: 600;
+    color: #475569; background: #e2e8f0;
+    padding: 0 5px; border-radius: 4px; margin-right: 4px;
+  }
+  mark {
+    background: var(--mark); color: #111; font-weight: 700;
+    padding: 0 3px; border-radius: 3px;
+  }
+  .sep {
+    border: none; border-top: 1px dashed #cbd5e1; margin: 12px 0;
+  }
+  .ellipsis {
+    text-align: center; font-size: 12px; color: #94a3b8;
+    background: #f1f5f9; padding: 4px; border-radius: 4px; margin: 8px 0;
+  }
+
+  .controls {
+    margin-top: 16px;
+    border-top: 1px solid var(--border);
+    padding-top: 14px;
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  .ctrl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .ctrl-label { width: 88px; font-size: 13px; font-weight: 700; color: #334155; flex-shrink: 0; }
+
+  .choice {
+    border: 1.5px solid #cbd5e1; background: #fff; color: #1e293b;
+    padding: 7px 14px; border-radius: 8px; font-size: 13.5px; font-weight: 600;
+    cursor: pointer; transition: all 0.1s; display: inline-flex; align-items: center; gap: 6px;
+  }
+  .choice:hover { border-color: #94a3b8; background: #f8fafc; }
+  .kbd {
+    font-family: ui-monospace, Menlo, monospace;
+    font-size: 11px; padding: 1px 5px; border-radius: 4px;
+    background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1;
+  }
+  .choice.sel-up { background: var(--up); color: #fff; border-color: var(--up); }
+  .choice.sel-down { background: var(--down); color: #fff; border-color: var(--down); }
+  .choice.sel-neutral { background: var(--neutral); color: #fff; border-color: var(--neutral); }
+  .choice.sel-none { background: var(--none); color: #fff; border-color: var(--none); }
+  .choice.sel-conflict { background: var(--conflict); color: #fff; border-color: var(--conflict); }
+  .choice.sel-opt { background: #1e293b; color: #fff; border-color: #1e293b; }
+  .choice[class*="sel-"] .kbd { background: rgba(255,255,255,0.2); color: #fff; border-color: rgba(255,255,255,0.4); }
+
+  .note-input {
+    flex: 1; min-width: 240px; padding: 7px 10px; font-size: 13.5px;
+    border: 1px solid #cbd5e1; border-radius: 6px;
+  }
+  .nav-bar {
+    margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center;
+    justify-content: space-between; gap: 8px;
+  }
+
+  .sidebar { display: flex; flex-direction: column; gap: 14px; }
+  .rubric { font-size: 12.5px; color: #334155; }
+  .rubric h3 { font-size: 13.5px; margin: 0 0 8px; color: #0f172a; }
+  .rubric ul { margin: 4px 0 10px; padding-left: 17px; }
+  .rubric li { margin-bottom: 4px; }
+  .rubric .tag { font-weight: 700; color: #1e40af; }
+
+  .row-list {
+    max-height: 410px; overflow-y: auto; font-size: 12.5px;
+    border-top: 1px solid var(--border); margin-top: 8px; padding-top: 6px;
+  }
+  .vid-hdr {
+    font-weight: 700; color: #475569; background: #f8fafc;
+    padding: 4px 6px; margin-top: 6px; border-radius: 4px;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .row-item {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 4px 8px; border-radius: 5px; cursor: pointer; gap: 6px;
+  }
+  .row-item:hover { background: #f1f5f9; }
+  .row-item.cur { background: #dbeafe; font-weight: 700; }
+  .dot {
+    font-size: 11px; font-weight: 700; padding: 1px 6px; border-radius: 99px;
+    background: #e2e8f0; color: #64748b; flex-shrink: 0;
+  }
+  .dot.up { background: #fee2e2; color: #b91c1c; }
+  .dot.down { background: #dbeafe; color: #1d4ed8; }
+  .dot.neutral { background: #fef3c7; color: #b45309; }
+  .dot.none { background: #e2e8f0; color: #334155; }
+  .dot.conflict { background: #ede9fe; color: #6d28d9; }
+
+  /* Full transcript modal */
+  .modal-bg {
+    display: none; position: fixed; inset: 0; z-index: 50;
+    background: rgba(15, 23, 42, 0.55); align-items: center; justify-content: center;
+    padding: 20px;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    background: #fff; border-radius: 10px; width: min(920px, 95vw); max-height: 88vh;
+    display: flex; flex-direction: column; overflow: hidden;
+  }
+  .modal-hdr {
+    padding: 12px 16px; border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  }
+  .modal-body {
+    padding: 16px 20px; overflow-y: auto; white-space: pre-wrap;
+    font-size: 14px; line-height: 1.75; word-break: keep-all;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>인간지표 정답표 라벨러</h1>
+  <div class="pill-group">
+    <button class="btn" id="btn-cal" onclick="loadPreset('calibration')">캘리브레이션 (23)</button>
+    <button class="btn" id="btn-A" onclick="loadPreset('A')">라벨러 A (408)</button>
+    <button class="btn" id="btn-B" onclick="loadPreset('B')">라벨러 B (433)</button>
+    <label class="btn" style="display:inline-flex;align-items:center;">
+      CSV 열기(이어하기)
+      <input type="file" accept=".csv" id="csv-input" style="display:none" onchange="importCSV(event)">
+    </label>
+  </div>
+  <div class="progress-wrap">
+    <span id="prog-text">0 / 0</span>
+    <div class="bar"><div id="prog-bar" style="width:0%"></div></div>
+    <button class="btn export" onclick="exportCSV()">CSV 저장</button>
+  </div>
+</header>
+
+<div class="layout">
+  <main class="card" id="main-card">
+    <div style="color:#64748b;padding:40px 0;text-align:center;">
+      위에서 작업할 시트(캘리브레이션 / 라벨러 A / 라벨러 B)를 선택하세요.
+    </div>
+  </main>
+
+  <aside class="sidebar">
+    <div class="card rubric">
+      <h3>판정 4대 필수 조건 (하나라도 X → none)</h3>
+      <ul>
+        <li><span class="tag">대상 일치:</span> 정확히 이 대상의 가격/투자 말 (옆 종목·동음이의어 X)</li>
+        <li><span class="tag">미래 시제:</span> 앞으로의 전망·매매 권유 (과거 시황·이미 오른 실적 <b>P</b>)</li>
+        <li><span class="tag">가격/투자:</span> 주식·업종은 주가·매매·비중 언급 필수 (사업·점유율만 <b>B</b>). 금리·환율·원자재·코인은 수준 전망 자체 인정</li>
+        <li><span class="tag">본인 견해:</span> 화자 본인 의견 (증권사·언론 단순 전달 <b>Q</b>)</li>
+      </ul>
+      <h3>경계 규칙</h3>
+      <ul>
+        <li><b>조건부:</b> 구체적 조건부 콜은 방향+<code>조건부=1</code>. 일반 교과서 인과론은 <code>none(G)</code></li>
+        <li><b>상대비교:</b> "A 말고 B 사라" → B=<code>up</code>, A=<code>none</code></li>
+        <li><b>다기간:</b> "단기 조정·장기 상승" → 아래 <code>+ 다른 기간 행 복제</code></li>
+        <li><b>단축키:</b> <code>1~5</code> 라벨 · <code>Q/W/E/R</code> 기간 · <code>C</code> 조건부 · <code>Enter/J</code> 다음 · <code>K</code> 이전</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+        <strong style="font-size:13.5px;">목록 이동</strong>
+        <select id="filter-sel" onchange="renderList()" style="font-size:12px;padding:3px 6px;border-radius:5px;border:1px solid #cbd5e1;">
+          <option value="all">전체 보기</option>
+          <option value="todo">미완료만</option>
+          <option value="done">완료만</option>
+          <option value="calls">up/down만</option>
+        </select>
+      </div>
+      <div class="row-list" id="row-list"></div>
+    </div>
+  </aside>
+</div>
+
+<div class="modal-bg" id="modal-bg" onclick="if(event.target===this) closeModal()">
+  <div class="modal">
+    <div class="modal-hdr">
+      <strong id="modal-title" style="font-size:14px;">전체 자막</strong>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <input id="modal-search" placeholder="자막 내 검색..." oninput="renderFullText()" style="padding:4px 8px;border:1px solid #cbd5e1;border-radius:5px;font-size:13px;">
+        <button class="btn-light" onclick="closeModal()">닫기 (Esc)</button>
+      </div>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<script src="labeler_data.js"></script>
+<script>
+const OUT_COLS = [
+  "row_id","video_id","channel","guest","upload_date","duration_min","title",
+  "target","target_type","direction_note","n_mentions","hit_times","snippet",
+  "label","horizon","conditional","none_reason","note"
+];
+
+const LABELS = [
+  {v:"up", text:"상승/매수 (up)", k:"1", cls:"sel-up"},
+  {v:"down", text:"하락/매도 (down)", k:"2", cls:"sel-down"},
+  {v:"neutral", text:"중립/관망 (neutral)", k:"3", cls:"sel-neutral"},
+  {v:"none", text:"해당없음 (none)", k:"4", cls:"sel-none"},
+  {v:"conflict", text:"충돌 (conflict)", k:"5", cls:"sel-conflict"},
+];
+const HORIZONS = [
+  {v:"short", text:"단기 (수일~수주)", k:"Q"},
+  {v:"medium", text:"중기 (1~6개월)", k:"W"},
+  {v:"long", text:"장기 (1년+)", k:"E"},
+  {v:"unspecified", text:"언급없음", k:"R"},
+];
+const NONE_REASONS = [
+  {v:"P", text:"P 과거·현재 시황", k:"P"},
+  {v:"B", text:"B 사업·실적 설명", k:"B"},
+  {v:"Q", text:"Q 남의 의견 인용", k:"Q"},
+  {v:"M", text:"M 단순 언급·대상 불일치", k:"M"},
+  {v:"G", text:"G 일반 인과론", k:"G"},
+];
+
+let currentKey = null;
+let rows = [];
+let curIdx = 0;
+
+function storageKey(k) { return "human_indicator_gold_v1_" + k; }
+
+function saveLocal() {
+  if (!currentKey) return;
+  try {
+    localStorage.setItem(storageKey(currentKey), JSON.stringify({rows, curIdx}));
+  } catch (e) { console.warn(e); }
+}
+
+function loadPreset(key) {
+  if (!window.GOLD_BUNDLE) {
+    alert("labeler_data.js를 찾지 못했습니다. 같은 폴더에 labeler_data.js가 있는지 확인하세요.");
+    return;
+  }
+  currentKey = key;
+  document.querySelectorAll("header .btn").forEach(b => b.classList.remove("active"));
+  const btnId = key === "calibration" ? "btn-cal" : "btn-" + key;
+  document.getElementById(btnId)?.classList.add("active");
+
+  const saved = localStorage.getItem(storageKey(key));
+  if (saved) {
+    const obj = JSON.parse(saved);
+    rows = obj.rows;
+    curIdx = Math.min(obj.curIdx || 0, rows.length - 1);
+  } else {
+    rows = JSON.parse(JSON.stringify(window.GOLD_BUNDLE.datasets[key]));
+    curIdx = 0;
+  }
+  renderAll();
+}
+
+function escapeHtml(s) {
+  return String(s ?? "")
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function formatSnippet(txt) {
+  let html = escapeHtml(txt);
+  html = html.replace(/«([^»]+)»/g, "<mark>$1</mark>");
+  html = html.replace(/\[(\d{2}:\d{2})\]/g, '<span class="ts">$1</span>');
+  html = html.replace(/\n---\n/g, '<hr class="sep">');
+  html = html.replace(/\.\.\. \(([^)]+)\) \.\.\./g, '<div class="ellipsis">... ($1) ...</div>');
+  return html;
+}
+
+function isRowDone(r) {
+  if (!r.label) return false;
+  if ((r.label === "up" || r.label === "down" || r.label === "neutral") && !r.horizon) return false;
+  return true;
+}
+
+function renderAll() {
+  updateProgress();
+  renderMain();
+  renderList();
+}
+
+function updateProgress() {
+  const done = rows.filter(isRowDone).length;
+  const pct = rows.length ? Math.round((done / rows.length) * 100) : 0;
+  document.getElementById("prog-text").textContent = `${done} / ${rows.length} (${pct}%)`;
+  document.getElementById("prog-bar").style.width = pct + "%";
+}
+
+function renderMain() {
+  const main = document.getElementById("main-card");
+  if (!rows.length) return;
+  const r = rows[curIdx];
+  const ytUrl = `https://www.youtube.com/watch?v=${encodeURIComponent(r.video_id)}`;
+  const firstTs = (r.hit_times || "").split(",")[0]?.trim();
+  let ytJump = ytUrl;
+  if (firstTs && /^\d+:\d+$/.test(firstTs)) {
+    const [m, s] = firstTs.split(":").map(Number);
+    ytJump = `${ytUrl}&t=${m * 60 + s}s`;
+  }
+
+  const isCallLike = r.label === "up" || r.label === "down" || r.label === "neutral";
+  const isNone = r.label === "none";
+
+  main.innerHTML = `
+    <div class="meta-top">
+      <span class="badge">${escapeHtml(r.row_id)}</span>
+      <span>${curIdx + 1} / ${rows.length}</span>
+      <span>·</span>
+      <strong>${escapeHtml(r.channel)}</strong>
+      ${r.guest ? `<span class="badge guest">게스트: ${escapeHtml(r.guest)}</span>` : ""}
+      <span>·</span>
+      <span>${escapeHtml(r.upload_date)}</span>
+      <span>·</span>
+      <span>${escapeHtml(r.duration_min)}분</span>
+      <a class="yt-link" href="${ytJump}" target="_blank" rel="noopener">▶ 유튜브에서 보기</a>
+    </div>
+    <div class="video-title">${escapeHtml(r.title)}</div>
+
+    <div class="target-banner">
+      <div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <span class="target-name">${escapeHtml(r.target)}</span>
+          <span class="badge type">${escapeHtml(r.target_type)}</span>
+        </div>
+        <div class="direction-note">※ ${escapeHtml(r.direction_note)}</div>
+      </div>
+      <div class="mention-meta">
+        <div>언급 <strong>${escapeHtml(r.n_mentions)}회</strong> ${String(r.truncated)==="1" ? "· <span style='color:#dc2626;font-weight:700;'>일부 중략됨</span>" : ""}</div>
+        <div>시각: ${escapeHtml(r.hit_times)}</div>
+        <div style="margin-top:6px;">
+          <button class="btn-light" onclick="openModal()">전체 자막 보기</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="snippet-box">${formatSnippet(r.snippet)}</div>
+
+    <div class="controls">
+      <div class="ctrl-row">
+        <span class="ctrl-label">1. 라벨</span>
+        ${LABELS.map(x => `
+          <button class="choice ${r.label===x.v ? x.cls : ""}" onclick="setLabel('${x.v}')">
+            <span class="kbd">${x.k}</span>${x.text}
+          </button>
+        `).join("")}
+      </div>
+
+      ${isCallLike ? `
+      <div class="ctrl-row">
+        <span class="ctrl-label">2. 기간</span>
+        ${HORIZONS.map(x => `
+          <button class="choice ${r.horizon===x.v ? "sel-opt" : ""}" onclick="setField('horizon','${x.v}')">
+            <span class="kbd">${x.k}</span>${x.text}
+          </button>
+        `).join("")}
+      </div>
+      <div class="ctrl-row">
+        <span class="ctrl-label">3. 조건부</span>
+        <button class="choice ${String(r.conditional)==="1" ? "sel-opt" : ""}" onclick="toggleCond()">
+          <span class="kbd">C</span>조건부 콜 (${String(r.conditional)==="1" ? "예: 1" : "아니오: 0"})
+        </button>
+        <button class="btn-light" style="margin-left:auto;" onclick="duplicateRow()" title="단기 조정 + 장기 상승처럼 기간별로 방향이 다를 때만 사용">
+          + 다른 기간 행 복제
+        </button>
+        ${r.row_id.includes("_") ? `<button class="btn-light" style="color:#dc2626;" onclick="deleteDupRow()">복제 행 삭제</button>` : ""}
+      </div>
+      ` : ""}
+
+      ${isNone ? `
+      <div class="ctrl-row">
+        <span class="ctrl-label">2. 제외 사유</span>
+        ${NONE_REASONS.map(x => `
+          <button class="choice ${r.none_reason===x.v ? "sel-opt" : ""}" onclick="setField('none_reason','${x.v}')">
+            <span class="kbd">${x.k}</span>${x.text}
+          </button>
+        `).join("")}
+      </div>
+      ` : ""}
+
+      <div class="ctrl-row">
+        <span class="ctrl-label">메모 (선택)</span>
+        <input class="note-input" id="note-input" value="${escapeHtml(r.note)}"
+               placeholder="애매한 근거 문장이나 타임스탬프 메모..."
+               oninput="rows[curIdx].note=this.value; saveLocal();">
+      </div>
+
+      <div class="nav-bar">
+        <div style="display:flex;gap:8px;">
+          <button class="btn-light" onclick="move(-1)">← 이전 (K)</button>
+          <button class="btn-light" onclick="move(1)">다음 (J / Enter) →</button>
+        </div>
+        <button class="btn-light" style="border-color:#2563eb;color:#1d4ed8;font-weight:600;" onclick="nextTodo()">
+          다음 미완료로 이동 →
+        </button>
+      </div>
+    </div>
+  `;
+}
+
+function setLabel(v) {
+  const r = rows[curIdx];
+  r.label = v;
+  if (v === "none" || v === "conflict") {
+    r.horizon = "";
+    r.conditional = "";
+    if (v === "conflict") r.none_reason = "";
+  } else {
+    r.none_reason = "";
+    if (!r.conditional) r.conditional = "0";
+  }
+  saveLocal();
+  renderAll();
+}
+
+function setField(field, v) {
+  rows[curIdx][field] = v;
+  saveLocal();
+  renderAll();
+}
+
+function toggleCond() {
+  rows[curIdx].conditional = String(rows[curIdx].conditional) === "1" ? "0" : "1";
+  saveLocal();
+  renderAll();
+}
+
+function duplicateRow() {
+  const r = rows[curIdx];
+  const baseId = r.row_id.split("_")[0];
+  let n = 2;
+  while (rows.some(x => x.row_id === `${baseId}_${n}`)) n++;
+  const copy = JSON.parse(JSON.stringify(r));
+  copy.row_id = `${baseId}_${n}`;
+  copy.label = "";
+  copy.horizon = "";
+  copy.conditional = "0";
+  copy.none_reason = "";
+  copy.note = "다른 기간 뷰";
+  rows.splice(curIdx + 1, 0, copy);
+  curIdx++;
+  saveLocal();
+  renderAll();
+}
+
+function deleteDupRow() {
+  if (!rows[curIdx].row_id.includes("_")) return;
+  rows.splice(curIdx, 1);
+  curIdx = Math.max(0, curIdx - 1);
+  saveLocal();
+  renderAll();
+}
+
+function move(delta) {
+  if (!rows.length) return;
+  curIdx = Math.max(0, Math.min(rows.length - 1, curIdx + delta));
+  saveLocal();
+  renderAll();
+}
+
+function nextTodo() {
+  for (let i = curIdx + 1; i < rows.length; i++) {
+    if (!isRowDone(rows[i])) { curIdx = i; saveLocal(); renderAll(); return; }
+  }
+  for (let i = 0; i < curIdx; i++) {
+    if (!isRowDone(rows[i])) { curIdx = i; saveLocal(); renderAll(); return; }
+  }
+  alert("모든 행의 라벨링이 완료되었습니다! 상단 'CSV 저장' 버튼으로 내려받으세요.");
+}
+
+function renderList() {
+  const box = document.getElementById("row-list");
+  const mode = document.getElementById("filter-sel").value;
+  let lastVid = null;
+  let html = "";
+  rows.forEach((r, idx) => {
+    const done = isRowDone(r);
+    if (mode === "todo" && done) return;
+    if (mode === "done" && !done) return;
+    if (mode === "calls" && r.label !== "up" && r.label !== "down") return;
+
+    if (r.video_id !== lastVid) {
+      lastVid = r.video_id;
+      html += `<div class="vid-hdr" title="${escapeHtml(r.title)}">${escapeHtml(r.channel)} · ${escapeHtml(r.title)}</div>`;
+    }
+    const badgeText = r.label ? (r.label === "none" && r.none_reason ? `none(${r.none_reason})` : r.label) : "미완료";
+    html += `
+      <div class="row-item ${idx===curIdx ? "cur" : ""}" onclick="curIdx=${idx};saveLocal();renderAll();">
+        <span>${escapeHtml(r.row_id)} · ${escapeHtml(r.target)}</span>
+        <span class="dot ${r.label || ""}">${escapeHtml(badgeText)}</span>
+      </div>`;
+  });
+  box.innerHTML = html || '<div style="color:#94a3b8;padding:10px;">해당 항목 없음</div>';
+  box.querySelector(".cur")?.scrollIntoView({block: "nearest"});
+}
+
+function openModal() {
+  const r = rows[curIdx];
+  const tr = window.GOLD_BUNDLE?.transcripts?.[r.video_id];
+  if (!tr) { alert("전체 자막 데이터가 없습니다."); return; }
+  document.getElementById("modal-title").textContent = `${tr.channel} — ${tr.title} (${r.target})`;
+  document.getElementById("modal-search").value = "";
+  document.getElementById("modal-bg").classList.add("open");
+  renderFullText();
+}
+
+function closeModal() {
+  document.getElementById("modal-bg").classList.remove("open");
+}
+
+function renderFullText() {
+  const r = rows[curIdx];
+  const tr = window.GOLD_BUNDLE?.transcripts?.[r.video_id];
+  if (!tr) return;
+  let html = escapeHtml(tr.full_text);
+  const q = document.getElementById("modal-search").value.trim();
+  const terms = q ? [q] : (r.matched_surfaces || "").split(",").map(s => s.trim()).filter(Boolean);
+  for (const t of terms) {
+    const esc = t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    html = html.replace(new RegExp(esc, "gi"), m => `<mark>${m}</mark>`);
+  }
+  html = html.replace(/\[(\d{2}:\d{2})\]/g, '<span class="ts">$1</span>');
+  document.getElementById("modal-body").innerHTML = html;
+}
+
+// RFC-4180 CSV 직렬화 & 파싱
+function toCSV(arr) {
+  const esc = v => {
+    const s = String(v ?? "");
+    return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  };
+  const lines = [OUT_COLS.join(",")];
+  for (const r of arr) lines.push(OUT_COLS.map(c => esc(r[c])).join(","));
+  return "\ufeff" + lines.join("\r\n");
+}
+
+function parseCSV(text) {
+  if (text.charCodeAt(0) === 0xFEFF) text = text.slice(1);
+  const out = [];
+  let row = [], field = "", inQ = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (inQ) {
+      if (ch === '"') {
+        if (text[i + 1] === '"') { field += '"'; i++; }
+        else inQ = false;
+      } else field += ch;
+    } else {
+      if (ch === '"') inQ = true;
+      else if (ch === ',') { row.push(field); field = ""; }
+      else if (ch === '\r' || ch === '\n') {
+        if (ch === '\r' && text[i + 1] === '\n') i++;
+        row.push(field); field = "";
+        if (row.length > 1 || row[0] !== "") out.push(row);
+        row = [];
+      } else field += ch;
+    }
+  }
+  if (field !== "" || row.length) { row.push(field); out.push(row); }
+  const hdr = out[0];
+  return out.slice(1).map(vals => {
+    const o = {};
+    hdr.forEach((h, idx) => o[h] = vals[idx] ?? "");
+    return o;
+  });
+}
+
+function exportCSV() {
+  if (!rows.length) return;
+  const blob = new Blob([toCSV(rows)], {type: "text/csv;charset=utf-8;"});
+  const a = document.createElement("a");
+  const name = currentKey ? `label_${currentKey}_done.csv` : "labeled.csv";
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+function importCSV(ev) {
+  const file = ev.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    rows = parseCSV(reader.result);
+    currentKey = "imported_" + file.name.replace(/\.csv$/i, "");
+    curIdx = Math.max(0, rows.findIndex(r => !isRowDone(r)));
+    if (curIdx < 0) curIdx = 0;
+    document.querySelectorAll("header .btn").forEach(b => b.classList.remove("active"));
+    saveLocal();
+    renderAll();
+  };
+  reader.readAsText(file, "utf-8");
+}
+
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") { closeModal(); return; }
+  if (document.activeElement?.tagName === "INPUT" || document.activeElement?.tagName === "TEXTAREA") return;
+  if (document.getElementById("modal-bg").classList.contains("open")) return;
+  if (!rows.length) return;
+
+  const k = e.key.toUpperCase();
+  if (k === "1") setLabel("up");
+  else if (k === "2") setLabel("down");
+  else if (k === "3") setLabel("neutral");
+  else if (k === "4") setLabel("none");
+  else if (k === "5") setLabel("conflict");
+  else if (k === "J" || e.key === "Enter") { e.preventDefault(); move(1); }
+  else if (k === "K") move(-1);
+  else {
+    const r = rows[curIdx];
+    if (r.label === "up" || r.label === "down" || r.label === "neutral") {
+      if (k === "Q") setField("horizon", "short");
+      else if (k === "W") setField("horizon", "medium");
+      else if (k === "E") setField("horizon", "long");
+      else if (k === "R") setField("horizon", "unspecified");
+      else if (k === "C") toggleCond();
+    } else if (r.label === "none") {
+      if (["P","B","Q","M","G"].includes(k)) setField("none_reason", k);
+    }
+  }
+});
+
+// 기본으로 캘리브레이션 시트 자동 로드
+if (window.GOLD_BUNDLE) loadPreset("calibration");
+</script>
+</body>
+</html>

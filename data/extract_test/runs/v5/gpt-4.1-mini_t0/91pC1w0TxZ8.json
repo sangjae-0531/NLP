@@ -1,0 +1,56 @@
+{
+ "video_id": "91pC1w0TxZ8",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 4.6,
+ "usage": {
+  "completion_tokens": 213,
+  "prompt_tokens": 7830,
+  "total_tokens": 8043,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 7830,
+  "completion_tokens": 213
+ },
+ "finish_reason": "stop",
+ "input_chars": 10725,
+ "raw": "{\"calls\":[{\"quote\":\"그러면 바로 반도체 주가 떡상 하나요? 왜냐 뭐 지난 이틀 동안 어땠나요? 자, 다시 하드웨어 인프라 투자해야 되는 거 아니야라고 하면서 메모리 관련된 주식들 특히 많이 올랐단 말이에요. 필라델피아 반도체 지수도 오르고 다시 이렇게 AI 케펙스 전쟁이 일어날 것 같고 그럼 AI 케펙스 관련 주식들 다 올라야 되라고 하면서 물론 오늘 코스피는 살짝 막판에 좀 꺾이긴 했지만 어쨌든간에 삼성전자 하이닉스가 지난 이틀 동안 괜찮았단 말이에요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"반도체\",\"target_type\":\"sector\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그러면 바로 반도체 주가 떡상 하나요? 왜냐 뭐 지난 이틀 동안 어땠나요? 자, 다시 하드웨어 인프라 투자해야 되는 거 아니야라고 하면서 메모리 관련된 주식들 특히 많이 올랐단 말이에요. 필라델피아 반도체 지수도 오르고 다시 이렇게 AI 케펙스 전쟁이 일어날 것 같고 그럼 AI 케펙스 관련 주식들 다 올라야 되라고 하면서 물론 오늘 코스피는 살짝 막판에 좀 꺾이긴 했지만 어쨌든간에 삼성전자 하이닉스가 지난 이틀 동안 괜찮았단 말이에요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "반도체",
+   "target_type": "sector",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "20:38",
+   "time": "20:38",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

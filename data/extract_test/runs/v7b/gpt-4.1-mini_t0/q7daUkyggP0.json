@@ -1,0 +1,140 @@
+{
+ "video_id": "q7daUkyggP0",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v7b",
+ "seconds": 16.1,
+ "usage": {
+  "completion_tokens": 818,
+  "prompt_tokens": 8014,
+  "total_tokens": 8832,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 1536,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 8014,
+  "completion_tokens": 818
+ },
+ "finish_reason": "stop",
+ "input_chars": 10092,
+ "raw": "{\"targets\":{\"금\":[],\"은\":[],\"삼성전자\":[{\"quote\":\"그래서 나중에 그렇게 월세를 받을 수 있는 아파트들을 이제 물론 서울이라고 다 받을 수 있는 건 아니거든요. 경기도의 상급지들은 서울만큼 월세가 나오거든요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.7},{\"quote\":\"앞으로는요. 제 말을 들으셨으면 좋겠는데 서울 지우세요. 그니까 서울 경기 인천 행정구역을 다 지우신 다음에 메인 일자리들한테 동그라미 지시는 겁니다. 강남, 서초구, 종로구, 중구, 여의도, 가디 구디, 그다음에 판교 테크노밸리 뭐 이런 식으로 여의도 이런 식으로 해서 그리고 삼성 또 반도체 벨트들이 있잖아요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.8}] ,\"반도체\":[{\"quote\":\"앞으로는요. 제 말을 들으셨으면 좋겠는데 서울 지우세요. 그니까 서울 경기 인천 행정구역을 다 지우신 다음에 메인 일자리들한테 동그라미 지시는 겁니다. 강남, 서초구, 종로구, 중구, 여의도, 가디 구디, 그다음에 판교 테크노밸리 뭐 이런 식으로 여의도 이런 식으로 해서 그리고 삼성 또 반도체 벨트들이 있잖아요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.8}] ,\"SK하이닉스\":[{\"quote\":\"앞으로는요. 제 말을 들으셨으면 좋겠는데 서울 지우세요. 그니까 서울 경기 인천 행정구역을 다 지우신 다음에 메인 일자리들한테 동그라미 지시는 겁니다. 강남, 서초구, 종로구, 중구, 여의도, 가디 구디, 그다음에 판교 테크노밸리 뭐 이런 식으로 여의도 이런 식으로 해서 그리고 삼성 또 반도체 벨트들이 있잖아요.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.8}] ,\"현대차\":[{\"quote\":\"앞으로는요. 제 말을 들으셨으면 좋겠는데 서울 지우세요. 그니까 서울 경기 인천 행정구역을 다 지우신 다음에 메인 일자리들한테 동그라미 지시는 겁니다. 강남, 서초구, 종로구, 중구, 여의도, 가디 구디, 그다음에 판교 테크노밸리 뭐 이런 식으로 여의도 이런 식으로 해서 그리고 삼성 또 반도체 벨트들이 있잖아요. 하이닉스 삼성전자 아 뭐 현대자동차 이런 메인 일자리가 최소화 만 단위 이상씩 있는 지역들은 동그라미 치신 다음에 거기로 출퇴근이 가능한 직주 근접 유지들을 선택하시면 될 거 같습니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.8}]}}",
+ "target_list": "- 금 [문맥 확인] — '금'은 일반 단어와 겹침\n- 은 [문맥 확인]\n- 삼성전자 (자막 표기: 삼성) — '삼성'은 그룹 전체일 수 있음\n- 반도체\n- SK하이닉스 (자막 표기: 하이닉스)\n- 현대차 (자막 표기: 현대자동차)",
+ "context_only": [
+  "금",
+  "은"
+ ],
+ "skipped_targets": [],
+ "unknown_targets": [],
+ "calls": [
+  {
+   "quote": "그래서 나중에 그렇게 월세를 받을 수 있는 아파트들을 이제 물론 서울이라고 다 받을 수 있는 건 아니거든요. 경기도의 상급지들은 서울만큼 월세가 나오거든요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.7,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "in_list": true,
+   "located_time": "06:01",
+   "time": "06:01",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral"
+  },
+  {
+   "quote": "앞으로는요. 제 말을 들으셨으면 좋겠는데 서울 지우세요. 그니까 서울 경기 인천 행정구역을 다 지우신 다음에 메인 일자리들한테 동그라미 지시는 겁니다. 강남, 서초구, 종로구, 중구, 여의도, 가디 구디, 그다음에 판교 테크노밸리 뭐 이런 식으로 여의도 이런 식으로 해서 그리고 삼성 또 반도체 벨트들이 있잖아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.8,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "in_list": true,
+   "located_time": "12:16",
+   "time": "12:16",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral"
+  },
+  {
+   "quote": "앞으로는요. 제 말을 들으셨으면 좋겠는데 서울 지우세요. 그니까 서울 경기 인천 행정구역을 다 지우신 다음에 메인 일자리들한테 동그라미 지시는 겁니다. 강남, 서초구, 종로구, 중구, 여의도, 가디 구디, 그다음에 판교 테크노밸리 뭐 이런 식으로 여의도 이런 식으로 해서 그리고 삼성 또 반도체 벨트들이 있잖아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.8,
+   "target": "반도체",
+   "target_type": "sector",
+   "in_list": true,
+   "located_time": "12:16",
+   "time": "12:16",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral"
+  },
+  {
+   "quote": "앞으로는요. 제 말을 들으셨으면 좋겠는데 서울 지우세요. 그니까 서울 경기 인천 행정구역을 다 지우신 다음에 메인 일자리들한테 동그라미 지시는 겁니다. 강남, 서초구, 종로구, 중구, 여의도, 가디 구디, 그다음에 판교 테크노밸리 뭐 이런 식으로 여의도 이런 식으로 해서 그리고 삼성 또 반도체 벨트들이 있잖아요.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.8,
+   "target": "SK하이닉스",
+   "target_type": "stock",
+   "in_list": true,
+   "located_time": "12:16",
+   "time": "12:16",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral"
+  },
+  {
+   "quote": "앞으로는요. 제 말을 들으셨으면 좋겠는데 서울 지우세요. 그니까 서울 경기 인천 행정구역을 다 지우신 다음에 메인 일자리들한테 동그라미 지시는 겁니다. 강남, 서초구, 종로구, 중구, 여의도, 가디 구디, 그다음에 판교 테크노밸리 뭐 이런 식으로 여의도 이런 식으로 해서 그리고 삼성 또 반도체 벨트들이 있잖아요. 하이닉스 삼성전자 아 뭐 현대자동차 이런 메인 일자리가 최소화 만 단위 이상씩 있는 지역들은 동그라미 치신 다음에 거기로 출퇴근이 가능한 직주 근접 유지들을 선택하시면 될 거 같습니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.8,
+   "target": "현대차",
+   "target_type": "stock",
+   "in_list": true,
+   "located_time": "12:16",
+   "time": "12:16",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral"
+  }
+ ]
+}

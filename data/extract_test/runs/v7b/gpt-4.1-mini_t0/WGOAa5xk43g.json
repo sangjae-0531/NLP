@@ -1,0 +1,118 @@
+{
+ "video_id": "WGOAa5xk43g",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v7b",
+ "seconds": 5.3,
+ "usage": {
+  "completion_tokens": 336,
+  "prompt_tokens": 2932,
+  "total_tokens": 3268,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 2932,
+  "completion_tokens": 336
+ },
+ "finish_reason": "stop",
+ "input_chars": 1820,
+ "raw": "{\"targets\":{\"코스피\":[{\"quote\":\"오늘 양대 증시가 모두 상승했는데 수급에 대해서 우리가 확인을 좀 해 봐야 될 거 같아요.\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.9},{\"quote\":\"오늘 양대 증시가 간만에 좀 긍정적인 모습을 보인 하루였던 거 같습니다.\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.9}] ,\"코스닥\":[{\"quote\":\"코스닥은 2.21% 양대 증시가 모두 상승했는데 수급에 대해서 우리가 확인을 좀 해 봐야 될 거 같아요.\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.9}] ,\"바이오·제약\":[{\"quote\":\"그나마 제약 바이오의 수급이 몰린 점을 꼽아볼 수 있었 있겠는데 이게 증시의 상승을 엄청나게 견인하였다라고 보기는 애매할 것 같습니다.\",\"is_forward\":false,\"is_own_view\":true,\"is_price_view\":false,\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null,\"confidence\":0.8}]}}",
+ "target_list": "- 코스피\n- 코스닥\n- 바이오·제약 (자막 표기: 제약 바이오)",
+ "context_only": [],
+ "skipped_targets": [],
+ "unknown_targets": [],
+ "calls": [
+  {
+   "quote": "오늘 양대 증시가 모두 상승했는데 수급에 대해서 우리가 확인을 좀 해 봐야 될 거 같아요.",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.9,
+   "target": "코스피",
+   "target_type": "index",
+   "in_list": true,
+   "located_time": "00:11",
+   "time": "00:11",
+   "quote_match": "fuzzy",
+   "is_call": false,
+   "model_direction": "neutral"
+  },
+  {
+   "quote": "오늘 양대 증시가 간만에 좀 긍정적인 모습을 보인 하루였던 거 같습니다.",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.9,
+   "target": "코스피",
+   "target_type": "index",
+   "in_list": true,
+   "located_time": "00:04",
+   "time": "00:04",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral"
+  },
+  {
+   "quote": "코스닥은 2.21% 양대 증시가 모두 상승했는데 수급에 대해서 우리가 확인을 좀 해 봐야 될 거 같아요.",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.9,
+   "target": "코스닥",
+   "target_type": "index",
+   "in_list": true,
+   "located_time": "00:11",
+   "time": "00:11",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral"
+  },
+  {
+   "quote": "그나마 제약 바이오의 수급이 몰린 점을 꼽아볼 수 있었 있겠는데 이게 증시의 상승을 엄청나게 견인하였다라고 보기는 애매할 것 같습니다.",
+   "is_forward": false,
+   "is_own_view": true,
+   "is_price_view": false,
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "confidence": 0.8,
+   "target": "바이오·제약",
+   "target_type": "sector",
+   "in_list": true,
+   "located_time": "01:16",
+   "time": "01:16",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral"
+  }
+ ]
+}

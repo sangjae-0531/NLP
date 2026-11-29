@@ -8,3 +8,28 @@ data/channels/interview_videos/
 
 __pycache__/
 .DS_Store
+data/full/subs/
+data/full/interview_videos/
+data/full/_test/
+data/lexicon/units.csv
+data/lexicon/units_full.csv
+
+# Yahoo 가격 데이터 (download_prices.py로 다시 받음)
+data/prices/prices.csv
+data/prices/ticker_check.csv
+
+# Gold Set 원본 자막 번들·중간 백업·stage2 행별 캐시 JSON (CSV로 재현 가능)
+data/gold/backup_30/
+data/gold/batch2/
+data/gold/transcripts_30.json
+data/gold/transcripts_60.json
+data/gold/labeler_data.js
+data/gold/track_b_transcripts/
+data/gold/candidates_all.csv
+data/gold/label_A.csv
+data/gold/label_B.csv
+data/gold/label_calibration.csv
+data/gold/label_A_done.csv
+data/gold/label_B_done.csv
+data/gold/label_calibration_done.csv
+data/extract_test/runs/stage2_*/gpt-4.1-mini_t0/G*.json

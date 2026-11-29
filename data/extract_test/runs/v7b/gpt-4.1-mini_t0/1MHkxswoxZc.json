@@ -1,0 +1,139 @@
+{
+ "video_id": "1MHkxswoxZc",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v7b",
+ "seconds": 5.3,
+ "usage": {
+  "completion_tokens": 376,
+  "prompt_tokens": 5328,
+  "total_tokens": 5704,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 5328,
+  "completion_tokens": 376
+ },
+ "finish_reason": "stop",
+ "input_chars": 5828,
+ "raw": "{\"targets\":{\"게임\":[],\"삼성전자\":[{\"quote\":\"장대 양봉이 나왔다 그러면 그다음날도 또 올라갈 가능성이 있어\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null,\"confidence\":0.9},{\"quote\":\"장대 음봉이 났다 그러면 오늘 못 판 사람이 내일도 팔 수 있으니까 주가가 빠질 가능성이 높다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null,\"confidence\":0.9},{\"quote\":\"장대 음봉이 나온 이후로는 주가가 하락 압력을 받는다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null,\"confidence\":0.95},{\"quote\":\"거래량까지 늘어나고 이렇게 밑꼬리를 달고 주가가 올라가는 경우에는 그다음에 주가가 올라갈 가능성이 높다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null,\"confidence\":0.9},{\"quote\":\"장대 음봉이 두 번 나왔으니까 내일 또 빠지겠네라고 생각할 수 있잖아요 그런데 그렇지 않았습니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null,\"confidence\":0.85}],\"반도체\":[]}}",
+ "target_list": "- 게임 [문맥 확인]\n- 삼성전자 — '삼성'은 그룹 전체일 수 있음\n- 반도체",
+ "context_only": [
+  "게임"
+ ],
+ "skipped_targets": [],
+ "unknown_targets": [],
+ "calls": [
+  {
+   "quote": "장대 양봉이 나왔다 그러면 그다음날도 또 올라갈 가능성이 있어",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "confidence": 0.9,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "in_list": true,
+   "located_time": "04:57",
+   "time": "04:57",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up"
+  },
+  {
+   "quote": "장대 음봉이 났다 그러면 오늘 못 판 사람이 내일도 팔 수 있으니까 주가가 빠질 가능성이 높다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "confidence": 0.9,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "in_list": true,
+   "located_time": "05:18",
+   "time": "05:18",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down"
+  },
+  {
+   "quote": "장대 음봉이 나온 이후로는 주가가 하락 압력을 받는다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "confidence": 0.95,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "in_list": true,
+   "located_time": "07:31",
+   "time": "07:31",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down"
+  },
+  {
+   "quote": "거래량까지 늘어나고 이렇게 밑꼬리를 달고 주가가 올라가는 경우에는 그다음에 주가가 올라갈 가능성이 높다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "confidence": 0.9,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "in_list": true,
+   "located_time": "08:04",
+   "time": "08:04",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up"
+  },
+  {
+   "quote": "장대 음봉이 두 번 나왔으니까 내일 또 빠지겠네라고 생각할 수 있잖아요 그런데 그렇지 않았습니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "confidence": 0.85,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "in_list": true,
+   "located_time": "09:36",
+   "time": "09:36",
+   "quote_match": "fuzzy",
+   "is_call": true,
+   "model_direction": "up"
+  }
+ ]
+}

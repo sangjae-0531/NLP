@@ -1,0 +1,110 @@
+{
+ "video_id": "o7Qv2IyzwVc",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 5.4,
+ "usage": {
+  "completion_tokens": 350,
+  "prompt_tokens": 9950,
+  "total_tokens": 10300,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 9950,
+  "completion_tokens": 350
+ },
+ "finish_reason": "stop",
+ "input_chars": 13812,
+ "raw": "{\"calls\":[{\"quote\":\"그래서 저는 이제 8, 9월에는 그렇게까지 무리하게 배팅 안 하고 좀 가만히 있는 편입니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 주식\",\"target_type\":\"other\",\"direction\":\"neutral\",\"call_type\":\"action\",\"horizon\":\"quarter\",\"condition\":null},{\"quote\":\"진짜로 많이 빠지면 산다, 밀리면 산다.이 정도 보시는 것도 나쁘지 않고\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 주식\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"action\",\"horizon\":\"quarter\",\"condition\":null},{\"quote\":\"그래서 저는 AI 인프라 주도주 변화가 없다고 보여집니다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"AI 인프라 주도주\",\"target_type\":\"sector\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null},{\"quote\":\"그래서 저는 이제 큰 그림은 연준이 항복했다가 포커스기 때문에 기조 전환했기 때문에 9월까지 큰 그림으로 금리나 사이클은 계속 이어질 거다. 증시는 기대감으로 가니까 조정 좀 받더라도 오히려 하락의 매수가 유리하다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"미국 주식\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "그래서 저는 이제 8, 9월에는 그렇게까지 무리하게 배팅 안 하고 좀 가만히 있는 편입니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 주식",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "16:17",
+   "time": "16:17",
+   "quote_match": "fuzzy",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "진짜로 많이 빠지면 산다, 밀리면 산다.이 정도 보시는 것도 나쁘지 않고",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 주식",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "action",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "19:00",
+   "time": "19:00",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 저는 AI 인프라 주도주 변화가 없다고 보여집니다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "AI 인프라 주도주",
+   "target_type": "sector",
+   "direction": "neutral",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "14:45",
+   "time": "14:45",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "그래서 저는 이제 큰 그림은 연준이 항복했다가 포커스기 때문에 기조 전환했기 때문에 9월까지 큰 그림으로 금리나 사이클은 계속 이어질 거다. 증시는 기대감으로 가니까 조정 좀 받더라도 오히려 하락의 매수가 유리하다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "미국 주식",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "21:01",
+   "time": "21:01",
+   "quote_match": "fuzzy",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

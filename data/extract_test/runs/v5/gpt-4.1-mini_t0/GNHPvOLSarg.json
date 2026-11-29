@@ -1,0 +1,110 @@
+{
+ "video_id": "GNHPvOLSarg",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 6.4,
+ "usage": {
+  "completion_tokens": 474,
+  "prompt_tokens": 4779,
+  "total_tokens": 5253,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 4779,
+  "completion_tokens": 474
+ },
+ "finish_reason": "stop",
+ "input_chars": 5278,
+ "raw": "{\"calls\":[{\"quote\":\"최근에 나온 테슬라 fsd 로드맵은 10월 10일 날 발표된 로보택시 어떤 상관이 있을까 여기 에 대해서 좀 얘기를 나누고자 합니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"other\",\"target_type\":\"other\",\"direction\":\"neutral\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"최근에 테슬라 AI 로드맵을 발표했는데 이제 9월 24일 날 12.5.2 버전에서는이 개입이 무려 세배 가까이 더 늘어난다고 합니다 그러니까 얼추 한 2,000 마일당 한 번의 개입 정도가 발생을 할 거라는 거고요 10월에 나올 버전 13 자율 주행에서는 이제 여섯 배 가까이 더 늘어나는 대략 4000마일 당 개입 한 번 그러니까 한 6,000km 당 한 번의 개입이 일어난다는 거겠죠\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"other\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"quarter\",\"condition\":null},{\"quote\":\"25년에 중국과 유럽에서 fs 를 런칭할 것이다 와 이거는 상당히 기대가 됩니다 지금 생각보다 법적 규제나 이런 부분에서 많은 합의가 이루어진 것으로 보이는데 이제곧 세계 저녁에서 fsdl 볼 수 있지 않을까라는 기대를 좀 해봅니다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"other\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null},{\"quote\":\"테슬라는 데이터도 있고 컴퓨팅 파워도 충분히 갖춰져 있기 때문에 폭발적인 fsd 성장을 한번 기대해 볼 수가 있겠다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":false,\"target\":\"other\",\"target_type\":\"other\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"long\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "최근에 나온 테슬라 fsd 로드맵은 10월 10일 날 발표된 로보택시 어떤 상관이 있을까 여기 에 대해서 좀 얘기를 나누고자 합니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "other",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "00:23",
+   "time": "00:23",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "neutral",
+   "confidence": null
+  },
+  {
+   "quote": "최근에 테슬라 AI 로드맵을 발표했는데 이제 9월 24일 날 12.5.2 버전에서는이 개입이 무려 세배 가까이 더 늘어난다고 합니다 그러니까 얼추 한 2,000 마일당 한 번의 개입 정도가 발생을 할 거라는 거고요 10월에 나올 버전 13 자율 주행에서는 이제 여섯 배 가까이 더 늘어나는 대략 4000마일 당 개입 한 번 그러니까 한 6,000km 당 한 번의 개입이 일어난다는 거겠죠",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "other",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "quarter",
+   "condition": null,
+   "located_time": "07:26",
+   "time": "07:26",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "25년에 중국과 유럽에서 fs 를 런칭할 것이다 와 이거는 상당히 기대가 됩니다 지금 생각보다 법적 규제나 이런 부분에서 많은 합의가 이루어진 것으로 보이는데 이제곧 세계 저녁에서 fsdl 볼 수 있지 않을까라는 기대를 좀 해봅니다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "other",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "07:56",
+   "time": "07:56",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "테슬라는 데이터도 있고 컴퓨팅 파워도 충분히 갖춰져 있기 때문에 폭발적인 fsd 성장을 한번 기대해 볼 수가 있겠다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": false,
+   "target": "other",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "long",
+   "condition": null,
+   "located_time": "08:49",
+   "time": "08:49",
+   "quote_match": "exact",
+   "is_call": false,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

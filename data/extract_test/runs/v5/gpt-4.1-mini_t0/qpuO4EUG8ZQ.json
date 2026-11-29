@@ -1,0 +1,92 @@
+{
+ "video_id": "qpuO4EUG8ZQ",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 9.2,
+ "usage": {
+  "completion_tokens": 689,
+  "prompt_tokens": 7051,
+  "total_tokens": 7740,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 7051,
+  "completion_tokens": 689
+ },
+ "finish_reason": "stop",
+ "input_chars": 9176,
+ "raw": "{\"calls\":[{\"quote\":\"엔저 때문에네 급격한 엔저 때문에 그렇죠 그게 이제 많이 급격한 엔저가 되다 보니까 예를 들어서 내가 지금까지 봤던 그 예를 들어서 최저 수당이 뭡니까 한 시간 동 우리가 우리 만 만 원 좀 넘어가잖아 그 일본에는도 교만 해도 11 얼마 그 만원 조금 넘어갈지 모르는데 지방하천이 다 똑같잖아요 최재 금이 그 지방에 가면은 뭐 8800엔 9900엔 이러니까 근데 그게 달러를 바꾸면 인주로가 가지고 완전히 폭락한 거 아닙니까 그렇죠 그런데이 사람들이 호주에 가서 돈을 벌잖아요 달러를 받잖아요 호주 달러로 받겠죠 그럼 그게이 환율 차가 엄청나잖아요 거기다가 최저 임금제도 두 배 세 배 정도 되니까 해외를 다 나가는 거예요 아 야 젊은이들이 돈 벌러 나간다\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"엔/달러 환율\",\"target_type\":\"fx\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"해외 노동자들이 그동안 일본에 왔던 해외 노동자들이 시급이 한국이 더 높으니까 일본을 안 가고 한국으로 온다 그런 걸도 올라옵니다 그렇죠 이거는 심각하다는 거죠네 왜냐 일본은 지금 일손이 부족해 가지고 정말 왜 완전 고용이라는 일본은 뭐 거의 지금 실험 률이 뭐 2% 3% 밖에 안 되니까 근데 그게 왜 그러냐 기업들이 별로 도사 안 하니까 그런 거예 쥐꼬리 많은 봉급 점에서 다 고용을 하고 있으니까 그게 과연 제대로 된 정상적인 완전 고용이라는 이렇게 이제 볼 수 있는데 어쨌든 해외에서 노동자들도 일본으로 안 오고 오히려 한국으로 간다 그런 현상들\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"일본 노동시장\",\"target_type\":\"other\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null},{\"quote\":\"일본은 특히 이제 뭐 플라자 비는 이제 워낙 시간이 오래 지났으니까 어느 정도 이제 좀 조정이 되고 극복이 됐다 칩시다 그래서 어쨌든 엔제로 왔잖아요 엔제로 오면은 그 플라자 합의 해 가지고 고통을 당했던 대기업 수출 기업들은 어느 정도 지금 회복이 되고 있단 말이에요 그러면서 이건 어느 정도 이제 커버가 되니까 또다시 이제 트럼프가 뭐 제의 플라비 뭐 이런 얘기가 나오는 거잖아요\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"일본 대기업 수출 기업 주가\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"unspecified\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "엔저 때문에네 급격한 엔저 때문에 그렇죠 그게 이제 많이 급격한 엔저가 되다 보니까 예를 들어서 내가 지금까지 봤던 그 예를 들어서 최저 수당이 뭡니까 한 시간 동 우리가 우리 만 만 원 좀 넘어가잖아 그 일본에는도 교만 해도 11 얼마 그 만원 조금 넘어갈지 모르는데 지방하천이 다 똑같잖아요 최재 금이 그 지방에 가면은 뭐 8800엔 9900엔 이러니까 근데 그게 달러를 바꾸면 인주로가 가지고 완전히 폭락한 거 아닙니까 그렇죠 그런데이 사람들이 호주에 가서 돈을 벌잖아요 달러를 받잖아요 호주 달러로 받겠죠 그럼 그게이 환율 차가 엄청나잖아요 거기다가 최저 임금제도 두 배 세 배 정도 되니까 해외를 다 나가는 거예요 아 야 젊은이들이 돈 벌러 나간다",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "엔/달러 환율",
+   "target_type": "fx",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "03:00",
+   "time": "03:00",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "해외 노동자들이 그동안 일본에 왔던 해외 노동자들이 시급이 한국이 더 높으니까 일본을 안 가고 한국으로 온다 그런 걸도 올라옵니다 그렇죠 이거는 심각하다는 거죠네 왜냐 일본은 지금 일손이 부족해 가지고 정말 왜 완전 고용이라는 일본은 뭐 거의 지금 실험 률이 뭐 2% 3% 밖에 안 되니까 근데 그게 왜 그러냐 기업들이 별로 도사 안 하니까 그런 거예 쥐꼬리 많은 봉급 점에서 다 고용을 하고 있으니까 그게 과연 제대로 된 정상적인 완전 고용이라는 이렇게 이제 볼 수 있는데 어쨌든 해외에서 노동자들도 일본으로 안 오고 오히려 한국으로 간다 그런 현상들",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "일본 노동시장",
+   "target_type": "other",
+   "direction": "none",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "03:55",
+   "time": "03:55",
+   "quote_match": "fuzzy",
+   "is_call": false,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "일본은 특히 이제 뭐 플라자 비는 이제 워낙 시간이 오래 지났으니까 어느 정도 이제 좀 조정이 되고 극복이 됐다 칩시다 그래서 어쨌든 엔제로 왔잖아요 엔제로 오면은 그 플라자 합의 해 가지고 고통을 당했던 대기업 수출 기업들은 어느 정도 지금 회복이 되고 있단 말이에요 그러면서 이건 어느 정도 이제 커버가 되니까 또다시 이제 트럼프가 뭐 제의 플라비 뭐 이런 얘기가 나오는 거잖아요",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "일본 대기업 수출 기업 주가",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "unspecified",
+   "condition": null,
+   "located_time": "17:11",
+   "time": "17:11",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}

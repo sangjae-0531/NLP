@@ -18,6 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SUBS = ROOT / "data" / "pilot" / "subs"
+FULL_SUBS = ROOT / "data" / "full" / "subs"
 
 TAG = re.compile(r"\[[^\]]{1,20}\]")
 FILLER = re.compile(r"^(어|음|엄)[,.]?$")
@@ -36,7 +37,11 @@ class Clean:
 
 def _raw_words(video_id: str):
     """json3 → [(시각 ms, 단어, 화자전환 여부)]"""
-    d = json.loads((SUBS / f"{video_id}.ko-orig.json3").read_text(encoding="utf-8"))
+    name = f"{video_id}.ko-orig.json3"
+    path = SUBS / name
+    if not path.exists():  # 파일럿에 없는 영상(정답지 60개 등)은 전체 수집본에서 찾는다
+        path = FULL_SUBS / name
+    d = json.loads(path.read_text(encoding="utf-8"))
     out, prev_event = [], None
     for e in d["events"]:
         segs = e.get("segs") or []

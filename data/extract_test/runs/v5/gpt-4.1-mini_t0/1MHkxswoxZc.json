@@ -1,0 +1,128 @@
+{
+ "video_id": "1MHkxswoxZc",
+ "run": "gpt-4.1-mini_t0",
+ "config": {
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0
+ },
+ "prompt_version": "v5",
+ "seconds": 5.5,
+ "usage": {
+  "completion_tokens": 378,
+  "prompt_tokens": 5176,
+  "total_tokens": 5554,
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": 0,
+   "audio_tokens": 0,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": 0,
+   "text_tokens": null
+  },
+  "prompt_tokens_details": {
+   "audio_tokens": 0,
+   "cache_write_tokens": null,
+   "cached_tokens": 0,
+   "image_tokens": null,
+   "text_tokens": null
+  }
+ },
+ "usage_total": {
+  "prompt_tokens": 5176,
+  "completion_tokens": 378
+ },
+ "finish_reason": "stop",
+ "input_chars": 5828,
+ "raw": "{\"calls\":[{\"quote\":\"장대 양봉이 나왔다 그러면 그다음날도 또 올라갈 가능성이 있어.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"장대 음봉이 났다. 그러면 오늘 못 판 사람이 내일도 팔 수 있으니까 주가가 빠질 가능성이 높다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"장대 음봉이 나오면은 그다음에 주가가 어떻게 됐을까? 빠졌겠지.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"down\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"밑꼬리를 달고 주가가 올라가는 경우에는 그다음에 주가가 올라갈 가능성이 높다라고 이해하시면 되는데\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null},{\"quote\":\"주가가 바닥을 쳤을 가능성이 높다.\",\"is_forward\":true,\"is_own_view\":true,\"is_price_view\":true,\"target\":\"삼성전자\",\"target_type\":\"stock\",\"direction\":\"up\",\"call_type\":\"forecast\",\"horizon\":\"short\",\"condition\":null}]}",
+ "calls": [
+  {
+   "quote": "장대 양봉이 나왔다 그러면 그다음날도 또 올라갈 가능성이 있어.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "04:57",
+   "time": "04:57",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "장대 음봉이 났다. 그러면 오늘 못 판 사람이 내일도 팔 수 있으니까 주가가 빠질 가능성이 높다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "05:18",
+   "time": "05:18",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "장대 음봉이 나오면은 그다음에 주가가 어떻게 됐을까? 빠졌겠지.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "down",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "07:09",
+   "time": "07:09",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "down",
+   "confidence": null
+  },
+  {
+   "quote": "밑꼬리를 달고 주가가 올라가는 경우에는 그다음에 주가가 올라갈 가능성이 높다라고 이해하시면 되는데",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "08:06",
+   "time": "08:06",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  },
+  {
+   "quote": "주가가 바닥을 쳤을 가능성이 높다.",
+   "is_forward": true,
+   "is_own_view": true,
+   "is_price_view": true,
+   "target": "삼성전자",
+   "target_type": "stock",
+   "direction": "up",
+   "call_type": "forecast",
+   "horizon": "short",
+   "condition": null,
+   "located_time": "06:20",
+   "time": "06:20",
+   "quote_match": "exact",
+   "is_call": true,
+   "model_direction": "up",
+   "confidence": null
+  }
+ ]
+}
