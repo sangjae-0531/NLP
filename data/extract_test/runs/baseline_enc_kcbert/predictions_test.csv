@@ -1,0 +1,252 @@
+﻿video_id,target,direction,horizon,confidence,p_call,p_down
+eBCKZPK0PVM,코스피(한국 증시),none,unspecified,0.5162,0.5162,0.4595
+eBCKZPK0PVM,나스닥,none,unspecified,0.0132,0.0132,0.7210
+eBCKZPK0PVM,미국 증시(S&P500),none,unspecified,0.0269,0.0269,0.7177
+eBCKZPK0PVM,엔화,up,unspecified,0.8115,0.8115,0.3341
+eBCKZPK0PVM,빅테크,none,unspecified,0.0318,0.0318,0.7509
+eBCKZPK0PVM,원/달러 환율,none,unspecified,0.0155,0.0155,0.8445
+eBCKZPK0PVM,니케이,none,unspecified,0.0158,0.0158,0.3137
+eBCKZPK0PVM,반도체,none,unspecified,0.1423,0.1423,0.1390
+eBCKZPK0PVM,엔비디아,none,unspecified,0.4616,0.4616,0.7810
+eBCKZPK0PVM,AMD,none,unspecified,0.0096,0.0096,0.6171
+eBCKZPK0PVM,삼성전자,none,unspecified,0.0071,0.0071,0.3396
+eBCKZPK0PVM,메모리 반도체(삼전·하이닉스),none,unspecified,0.0142,0.0142,0.6218
+eBCKZPK0PVM,SK하이닉스,none,unspecified,0.0065,0.0065,0.5741
+eBCKZPK0PVM,2차전지,down,unspecified,0.8987,0.8987,0.6380
+eBCKZPK0PVM,화장품,none,unspecified,0.0128,0.0128,0.2644
+eBCKZPK0PVM,정유·화학,none,unspecified,0.0086,0.0086,0.6879
+Rs_VnhnBG38,우주항공,none,unspecified,0.0579,0.0579,0.1177
+Rs_VnhnBG38,팔란티어,none,unspecified,0.0070,0.0070,0.4346
+Rs_VnhnBG38,빅테크,none,unspecified,0.0103,0.0103,0.7568
+Rs_VnhnBG38,테슬라,none,unspecified,0.0287,0.0287,0.4936
+Rs_VnhnBG38,나스닥,none,unspecified,0.0078,0.0078,0.5089
+Rs_VnhnBG38,애플,none,unspecified,0.0074,0.0074,0.5025
+Rs_VnhnBG38,금융주,up,unspecified,0.7641,0.7641,0.0205
+dwSONeIbBlE,미국 증시(S&P500),up,unspecified,0.6252,0.6252,0.4039
+dwSONeIbBlE,다우,none,unspecified,0.0060,0.0060,0.6041
+dwSONeIbBlE,나스닥,none,unspecified,0.0064,0.0064,0.6511
+dwSONeIbBlE,필라델피아 반도체지수,none,unspecified,0.0111,0.0111,0.7245
+dwSONeIbBlE,원유,none,unspecified,0.0086,0.0086,0.5781
+dwSONeIbBlE,인텔,none,unspecified,0.0231,0.0231,0.3643
+dwSONeIbBlE,반도체,none,unspecified,0.0062,0.0062,0.5162
+dwSONeIbBlE,AMD,none,unspecified,0.0055,0.0055,0.5727
+dwSONeIbBlE,한미반도체,none,unspecified,0.0058,0.0058,0.5190
+dwSONeIbBlE,LG전자,none,unspecified,0.0172,0.0172,0.1962
+dwSONeIbBlE,빅테크,none,unspecified,0.0128,0.0128,0.7226
+0bqbNwy7azQ,삼성전자,none,unspecified,0.0460,0.0460,0.1060
+0bqbNwy7azQ,SK하이닉스,none,unspecified,0.0149,0.0149,0.2245
+0bqbNwy7azQ,원/달러 환율,none,unspecified,0.0140,0.0140,0.7233
+0bqbNwy7azQ,엔비디아,none,unspecified,0.0544,0.0544,0.5517
+0bqbNwy7azQ,오라클,none,unspecified,0.0436,0.0436,0.4935
+0bqbNwy7azQ,반도체,up,unspecified,0.6074,0.6074,0.0219
+0bqbNwy7azQ,조선,up,unspecified,0.9832,0.9832,0.0142
+0bqbNwy7azQ,방산,none,unspecified,0.0157,0.0157,0.5533
+0bqbNwy7azQ,바이오·제약,up,unspecified,0.9799,0.9799,0.0147
+0bqbNwy7azQ,코스피(한국 증시),none,unspecified,0.1044,0.1044,0.8697
+3nHCAOTLoYw,알파벳(구글),none,unspecified,0.0687,0.0687,0.3625
+3nHCAOTLoYw,반도체,none,unspecified,0.0740,0.0740,0.3814
+3nHCAOTLoYw,전력 인프라,none,unspecified,0.0216,0.0216,0.4369
+3nHCAOTLoYw,정유·화학,none,unspecified,0.0080,0.0080,0.4862
+3nHCAOTLoYw,카카오,none,unspecified,0.0789,0.0789,0.7243
+4uIiY9OwTMw,달러인덱스,none,unspecified,0.0095,0.0095,0.5885
+4uIiY9OwTMw,채권,none,unspecified,0.0123,0.0123,0.8075
+4uIiY9OwTMw,비트코인(암호화폐),none,unspecified,0.2728,0.2728,0.9394
+G0Cp06BHqfE,미국 국채금리,none,unspecified,0.0277,0.0277,0.7023
+G0Cp06BHqfE,반도체,none,unspecified,0.0110,0.0110,0.2605
+G0Cp06BHqfE,애플,none,unspecified,0.0071,0.0071,0.5301
+7fmViw7bYtQ,비트코인(암호화폐),up,unspecified,0.6591,0.6591,0.1245
+7fmViw7bYtQ,미국 증시(S&P500),none,unspecified,0.0407,0.0407,0.7028
+7fmViw7bYtQ,원유,none,unspecified,0.0089,0.0089,0.5195
+TVQ6P80muJo,미국 증시(S&P500),none,unspecified,0.0143,0.0143,0.5160
+TVQ6P80muJo,빅테크,none,unspecified,0.0273,0.0273,0.3675
+TVQ6P80muJo,알파벳(구글),none,unspecified,0.0056,0.0056,0.6449
+TVQ6P80muJo,원유,none,unspecified,0.0071,0.0071,0.4935
+0_pEvlpcJek,미국 국채금리,none,unspecified,0.0183,0.0183,0.5616
+0_pEvlpcJek,반도체,none,unspecified,0.1601,0.1601,0.0615
+0_pEvlpcJek,조선,up,unspecified,0.9659,0.9659,0.0075
+0_pEvlpcJek,지주사,up,unspecified,0.5584,0.5584,0.0260
+0_pEvlpcJek,가치주·배당주,none,unspecified,0.0175,0.0175,0.3050
+0_pEvlpcJek,2차전지,none,unspecified,0.0149,0.0149,0.4748
+0_pEvlpcJek,바이오·제약,up,unspecified,0.9715,0.9715,0.0113
+0_pEvlpcJek,코스피(한국 증시),up,unspecified,0.6558,0.6558,0.4159
+0_pEvlpcJek,원/달러 환율,none,unspecified,0.0099,0.0099,0.7601
+0_pEvlpcJek,방산,none,unspecified,0.3937,0.3937,0.4932
+0_pEvlpcJek,로봇,none,unspecified,0.0410,0.0410,0.1967
+0_pEvlpcJek,정유·화학,none,unspecified,0.0145,0.0145,0.3784
+0_pEvlpcJek,현대차,up,unspecified,0.9778,0.9778,0.0100
+0_pEvlpcJek,기아,up,unspecified,0.9114,0.9114,0.0155
+0_pEvlpcJek,미국 증시(S&P500),none,unspecified,0.0685,0.0685,0.8984
+0_pEvlpcJek,화장품,none,unspecified,0.0207,0.0207,0.2477
+0_pEvlpcJek,기술주·성장주,none,unspecified,0.0084,0.0084,0.5774
+0_pEvlpcJek,NAVER,none,unspecified,0.0056,0.0056,0.5713
+0_pEvlpcJek,카카오,none,unspecified,0.0106,0.0106,0.6532
+3IipLDz7GPo,달러인덱스,none,unspecified,0.0056,0.0056,0.5978
+3IipLDz7GPo,기아,none,unspecified,0.0136,0.0136,0.2629
+3IipLDz7GPo,원유,none,unspecified,0.0087,0.0087,0.6659
+3IipLDz7GPo,비트코인(암호화폐),none,unspecified,0.5147,0.5147,0.9411
+9blIdL3OkP4,알파벳(구글),none,unspecified,0.0074,0.0074,0.6866
+9blIdL3OkP4,NAVER,none,unspecified,0.0067,0.0067,0.6141
+9blIdL3OkP4,방산,none,unspecified,0.0646,0.0646,0.6509
+9blIdL3OkP4,팔란티어,none,unspecified,0.0476,0.0476,0.2212
+9blIdL3OkP4,우주항공,none,unspecified,0.0098,0.0098,0.4380
+9blIdL3OkP4,바이오·제약,none,unspecified,0.0798,0.0798,0.0852
+9blIdL3OkP4,테슬라,none,unspecified,0.0250,0.0250,0.2941
+9blIdL3OkP4,로봇,none,unspecified,0.0166,0.0166,0.4169
+9blIdL3OkP4,반도체,none,unspecified,0.0071,0.0071,0.4885
+9blIdL3OkP4,TSMC,none,unspecified,0.0057,0.0057,0.4993
+9blIdL3OkP4,미국 증시(S&P500),none,unspecified,0.0116,0.0116,0.7721
+9blIdL3OkP4,비트코인(암호화폐),none,unspecified,0.0911,0.0911,0.6174
+9blIdL3OkP4,양자컴퓨터,none,unspecified,0.0059,0.0059,0.5846
+_FSEs-9Ly1s,원/달러 환율,none,unspecified,0.0161,0.0161,0.8129
+_FSEs-9Ly1s,코스피(한국 증시),none,unspecified,0.0276,0.0276,0.5840
+jfVv3xhCyUo,두산에너빌리티,up,unspecified,0.6056,0.6056,0.0603
+jfVv3xhCyUo,지주사,none,unspecified,0.0534,0.0534,0.6098
+jfVv3xhCyUo,원전,up,unspecified,0.9698,0.9698,0.0219
+FW5LoB2uQrE,빅테크,none,unspecified,0.0367,0.0367,0.5660
+FW5LoB2uQrE,아마존,none,unspecified,0.0219,0.0219,0.4532
+FW5LoB2uQrE,알파벳(구글),none,unspecified,0.0070,0.0070,0.6829
+FW5LoB2uQrE,마이크로소프트,none,unspecified,0.0084,0.0084,0.6250
+FW5LoB2uQrE,테슬라,none,unspecified,0.0057,0.0057,0.6253
+FW5LoB2uQrE,애플,none,unspecified,0.0201,0.0201,0.2118
+FW5LoB2uQrE,현대차,none,unspecified,0.0062,0.0062,0.5474
+FW5LoB2uQrE,오라클,none,unspecified,0.0062,0.0062,0.5907
+FW5LoB2uQrE,브로드컴,none,unspecified,0.0071,0.0071,0.3702
+FW5LoB2uQrE,반도체,none,unspecified,0.0094,0.0094,0.3943
+FW5LoB2uQrE,전력 인프라,up,unspecified,0.5939,0.5939,0.0509
+FW5LoB2uQrE,메모리 반도체(삼전·하이닉스),none,unspecified,0.0124,0.0124,0.7690
+6CA-9z_nqoA,원유,none,unspecified,0.0114,0.0114,0.4818
+6CA-9z_nqoA,원전,none,unspecified,0.2956,0.2956,0.0659
+6CA-9z_nqoA,코스피(한국 증시),none,unspecified,0.3420,0.3420,0.6477
+6CA-9z_nqoA,코스닥,none,unspecified,0.0811,0.0811,0.9162
+6CA-9z_nqoA,삼성전자,none,unspecified,0.0103,0.0103,0.2777
+6CA-9z_nqoA,SK하이닉스,none,unspecified,0.0076,0.0076,0.4085
+6CA-9z_nqoA,달러인덱스,none,unspecified,0.0154,0.0154,0.5412
+6CA-9z_nqoA,원/달러 환율,none,unspecified,0.0191,0.0191,0.6539
+6CA-9z_nqoA,비트코인(암호화폐),down,unspecified,0.9596,0.9596,0.9806
+6CA-9z_nqoA,반도체,none,unspecified,0.0484,0.0484,0.2503
+6CA-9z_nqoA,조선,up,unspecified,0.6281,0.6281,0.0224
+6CA-9z_nqoA,방산,none,unspecified,0.0222,0.0222,0.2660
+6CA-9z_nqoA,전력 인프라,none,unspecified,0.0255,0.0255,0.2623
+C16NfrGp01Q,철강,up,unspecified,0.7001,0.7001,0.0652
+C16NfrGp01Q,정유·화학,none,unspecified,0.0334,0.0334,0.2770
+C16NfrGp01Q,반도체,none,unspecified,0.0102,0.0102,0.3479
+C16NfrGp01Q,조선,none,unspecified,0.0227,0.0227,0.1799
+C16NfrGp01Q,2차전지,none,unspecified,0.0449,0.0449,0.3623
+C16NfrGp01Q,바이오·제약,none,unspecified,0.0588,0.0588,0.0998
+C16NfrGp01Q,엔터,none,unspecified,0.0093,0.0093,0.6598
+C16NfrGp01Q,LG에너지솔루션,none,unspecified,0.0430,0.0430,0.1014
+C16NfrGp01Q,원전,none,unspecified,0.0118,0.0118,0.3729
+C16NfrGp01Q,전력 인프라,none,unspecified,0.0382,0.0382,0.3143
+C16NfrGp01Q,화장품,none,unspecified,0.0601,0.0601,0.1645
+yl0m-lxywNs,삼성전자,none,unspecified,0.4505,0.4505,0.0291
+yl0m-lxywNs,SK하이닉스,none,unspecified,0.0112,0.0112,0.2854
+yl0m-lxywNs,애플,none,unspecified,0.0100,0.0100,0.2534
+yl0m-lxywNs,코스피(한국 증시),none,unspecified,0.0589,0.0589,0.8615
+yl0m-lxywNs,메모리 반도체(삼전·하이닉스),none,unspecified,0.0101,0.0101,0.6727
+yl0m-lxywNs,기술주·성장주,none,unspecified,0.0063,0.0063,0.4749
+sOl5bu3Q_o4,미국 증시(S&P500),none,unspecified,0.0240,0.0240,0.8334
+sOl5bu3Q_o4,다우,none,unspecified,0.0077,0.0077,0.7115
+sOl5bu3Q_o4,나스닥,none,unspecified,0.0066,0.0066,0.6531
+sOl5bu3Q_o4,미국 국채금리,none,unspecified,0.0093,0.0093,0.7312
+sOl5bu3Q_o4,엔화,none,unspecified,0.0096,0.0096,0.7780
+sOl5bu3Q_o4,알파벳(구글),none,unspecified,0.0108,0.0108,0.7241
+sOl5bu3Q_o4,엔비디아,none,unspecified,0.0087,0.0087,0.7337
+vcoCU51ZPG4,코스피(한국 증시),down,unspecified,0.8533,0.8533,0.9454
+vcoCU51ZPG4,코스닥,down,unspecified,0.6497,0.6497,0.9703
+vcoCU51ZPG4,에코프로,none,unspecified,0.2464,0.2464,0.0496
+vcoCU51ZPG4,반도체,none,unspecified,0.0214,0.0214,0.5223
+vcoCU51ZPG4,SK하이닉스,none,unspecified,0.0146,0.0146,0.4801
+vcoCU51ZPG4,현대차,none,unspecified,0.0067,0.0067,0.3770
+vcoCU51ZPG4,기아,none,unspecified,0.0283,0.0283,0.1605
+vcoCU51ZPG4,삼성전자,none,unspecified,0.0181,0.0181,0.4517
+vcoCU51ZPG4,미국 증시(S&P500),none,unspecified,0.0550,0.0550,0.6751
+vcoCU51ZPG4,나스닥,none,unspecified,0.0061,0.0061,0.7269
+vcoCU51ZPG4,다우,none,unspecified,0.0063,0.0063,0.6303
+vcoCU51ZPG4,니케이,none,unspecified,0.0102,0.0102,0.5130
+vcoCU51ZPG4,상하이종합지수,none,unspecified,0.0111,0.0111,0.7679
+vcoCU51ZPG4,엔비디아,none,unspecified,0.1080,0.1080,0.4423
+vcoCU51ZPG4,레인보우로보틱스,none,unspecified,0.0067,0.0067,0.6394
+vcoCU51ZPG4,로봇,none,unspecified,0.0329,0.0329,0.1236
+vcoCU51ZPG4,한화오션,none,unspecified,0.0059,0.0059,0.5853
+vcoCU51ZPG4,조선,none,unspecified,0.0430,0.0430,0.1197
+vcoCU51ZPG4,한미반도체,none,unspecified,0.0074,0.0074,0.5514
+2-hWrrx4NWM,전력 인프라,none,unspecified,0.1892,0.1892,0.4713
+2-hWrrx4NWM,삼성전자,none,unspecified,0.0206,0.0206,0.2809
+2-hWrrx4NWM,SK하이닉스,none,unspecified,0.0110,0.0110,0.3052
+2-hWrrx4NWM,반도체,none,unspecified,0.0618,0.0618,0.0788
+2-hWrrx4NWM,메모리 반도체(삼전·하이닉스),none,unspecified,0.0138,0.0138,0.5966
+2-hWrrx4NWM,코스피(한국 증시),none,unspecified,0.2062,0.2062,0.7583
+2-hWrrx4NWM,TSMC,none,unspecified,0.0112,0.0112,0.6674
+2-hWrrx4NWM,삼성전기,none,unspecified,0.0566,0.0566,0.0851
+2-hWrrx4NWM,엔비디아,none,unspecified,0.0102,0.0102,0.7944
+2-hWrrx4NWM,마이크론,none,unspecified,0.0113,0.0113,0.7399
+2-hWrrx4NWM,알파벳(구글),none,unspecified,0.0125,0.0125,0.4987
+2-hWrrx4NWM,조선,none,unspecified,0.0139,0.0139,0.3328
+2-hWrrx4NWM,HD현대중공업,none,unspecified,0.0062,0.0062,0.6399
+2-hWrrx4NWM,현대차,none,unspecified,0.0101,0.0101,0.2946
+8ZObNM1xeGo,미국 증시(S&P500),none,unspecified,0.0278,0.0278,0.7491
+8ZObNM1xeGo,나스닥,none,unspecified,0.0077,0.0077,0.3929
+8ZObNM1xeGo,삼성전자,none,unspecified,0.0098,0.0098,0.2109
+8ZObNM1xeGo,SK하이닉스,none,unspecified,0.0054,0.0054,0.4933
+8ZObNM1xeGo,기술주·성장주,none,unspecified,0.0147,0.0147,0.2169
+8ZObNM1xeGo,원/달러 환율,none,unspecified,0.0065,0.0065,0.6040
+8ZObNM1xeGo,반도체,none,unspecified,0.0119,0.0119,0.2400
+gIMQosO_YEQ,미국 증시(S&P500),none,unspecified,0.1435,0.1435,0.7942
+gIMQosO_YEQ,조선,none,unspecified,0.0155,0.0155,0.2735
+gIMQosO_YEQ,미국 국채금리,none,unspecified,0.0067,0.0067,0.6877
+gIMQosO_YEQ,애플,none,unspecified,0.0060,0.0060,0.6393
+trBeGNuXams,코스피(한국 증시),down,unspecified,0.8511,0.8511,0.8064
+trBeGNuXams,코스닥,down,unspecified,0.9217,0.9217,0.9798
+trBeGNuXams,반도체,none,unspecified,0.0223,0.0223,0.4697
+trBeGNuXams,조선,none,unspecified,0.0538,0.0538,0.0979
+trBeGNuXams,방산,up,unspecified,0.8836,0.8836,0.1030
+trBeGNuXams,원전,up,unspecified,0.9776,0.9776,0.0106
+trBeGNuXams,삼성전자,none,unspecified,0.0263,0.0263,0.4164
+trBeGNuXams,SK하이닉스,none,unspecified,0.0159,0.0159,0.3172
+trBeGNuXams,지주사,none,unspecified,0.0050,0.0050,0.5878
+trBeGNuXams,미국 증시(S&P500),none,unspecified,0.0348,0.0348,0.8548
+trBeGNuXams,나스닥,none,unspecified,0.0060,0.0060,0.5499
+trBeGNuXams,다우,none,unspecified,0.0064,0.0064,0.5807
+trBeGNuXams,니케이,none,unspecified,0.0157,0.0157,0.3514
+trBeGNuXams,두산에너빌리티,none,unspecified,0.0424,0.0424,0.2363
+trBeGNuXams,바이오·제약,none,unspecified,0.0180,0.0180,0.1672
+ng1Alcyqals,조선,up,unspecified,0.9619,0.9619,0.0204
+ng1Alcyqals,원/달러 환율,none,unspecified,0.0170,0.0170,0.8171
+ng1Alcyqals,바이오·제약,none,unspecified,0.4603,0.4603,0.0396
+ng1Alcyqals,HD현대중공업,none,unspecified,0.0261,0.0261,0.6586
+ng1Alcyqals,한화오션,none,unspecified,0.1065,0.1065,0.1523
+ng1Alcyqals,방산,none,unspecified,0.0121,0.0121,0.2805
+ng1Alcyqals,철강,none,unspecified,0.1221,0.1221,0.3012
+ng1Alcyqals,정유·화학,none,unspecified,0.0091,0.0091,0.6852
+W2uIzQOijek,메모리 반도체(삼전·하이닉스),none,unspecified,0.0194,0.0194,0.5066
+W2uIzQOijek,미국 국채금리,none,unspecified,0.0312,0.0312,0.6710
+W2uIzQOijek,코스피(한국 증시),none,unspecified,0.1360,0.1360,0.7591
+W2uIzQOijek,애플,none,unspecified,0.0059,0.0059,0.6346
+W2uIzQOijek,빅테크,none,unspecified,0.0064,0.0064,0.4573
+W2uIzQOijek,코스닥,none,unspecified,0.0569,0.0569,0.8675
+W2uIzQOijek,삼성전자,none,unspecified,0.0563,0.0563,0.2241
+W2uIzQOijek,SK하이닉스,none,unspecified,0.0126,0.0126,0.4210
+W2uIzQOijek,비트코인(암호화폐),none,unspecified,0.3456,0.3456,0.9448
+W2uIzQOijek,엔화,none,unspecified,0.0120,0.0120,0.7389
+1Gctl2_suzM,비트코인(암호화폐),none,unspecified,0.0405,0.0405,0.7777
+1Gctl2_suzM,태양광·신재생,none,unspecified,0.0108,0.0108,0.3896
+vvRB-spLnv8,삼성전자,none,unspecified,0.4891,0.4891,0.0335
+vvRB-spLnv8,반도체,none,unspecified,0.0235,0.0235,0.3245
+vvRB-spLnv8,메모리 반도체(삼전·하이닉스),none,unspecified,0.0162,0.0162,0.7443
+vvRB-spLnv8,SK하이닉스,none,unspecified,0.0150,0.0150,0.2717
+vvRB-spLnv8,코스피(한국 증시),up,unspecified,0.9360,0.9360,0.0488
+vvRB-spLnv8,미국 증시(S&P500),up,unspecified,0.7950,0.7950,0.0576
+oRPza9FG97E,삼성전자,none,unspecified,0.0228,0.0228,0.4296
+oRPza9FG97E,현대차,up,unspecified,0.7828,0.7828,0.0256
+oRPza9FG97E,원/달러 환율,none,unspecified,0.0094,0.0094,0.5861
+oRPza9FG97E,미국 증시(S&P500),none,unspecified,0.0208,0.0208,0.7958
+oRPza9FG97E,가치주·배당주,up,unspecified,0.7353,0.7353,0.0520
+oRPza9FG97E,코스피(한국 증시),up,unspecified,0.9046,0.9046,0.1044
+oRPza9FG97E,SK하이닉스,none,unspecified,0.0054,0.0054,0.4945
+oRPza9FG97E,바이오·제약,none,unspecified,0.1958,0.1958,0.0728
+oNNLq92wZ1c,SK하이닉스,none,unspecified,0.0057,0.0057,0.5507
+oNNLq92wZ1c,코스피(한국 증시),none,unspecified,0.5150,0.5150,0.3651
+oNNLq92wZ1c,조선,none,unspecified,0.0220,0.0220,0.2401
+oNNLq92wZ1c,로봇,none,unspecified,0.0081,0.0081,0.7288
+oNNLq92wZ1c,반도체,none,unspecified,0.0094,0.0094,0.3136
+oNNLq92wZ1c,미국 증시(S&P500),up,unspecified,0.9769,0.9769,0.0854

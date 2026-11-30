@@ -32,3 +32,4 @@ data/gold/label_A_done.csv
 data/gold/label_B_done.csv
 data/gold/label_calibration_done.csv
 data/extract_test/runs/stage2_*/gpt-4.1-mini_t0/G*.json
+.venv-enc/
