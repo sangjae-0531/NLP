@@ -11,6 +11,13 @@
    짧은 영상 합집합이 긴 영상의 >=80%를 채우면 긴 영상을 duplicate_full_version으로 제외하고
    (더 이른 업로드일 보존), 80% 미만이면 긴 영상을 유지하고 포함된 짧은 영상만
    duplicate_part_of_fv로 제외한다 (고유 분량 손실 방지).
+4. 3의 두 번째 경우, 남긴 긴 영상이 흡수한 짧은 영상보다 늦게 올라오는 일이 대부분이다.
+   콜 날짜가 처음 공개된 날보다 늦어지지 않도록 다음 열을 남긴다.
+   - absorbed_clips: 남긴 긴 영상이 흡수한(제외된) 짧은 영상 ID 목록 (;로 구분)
+   - absorbed_into: 제외된 짧은 영상이 흡수된 긴 영상 ID
+   - first_seen_date: 자기 업로드일과 absorbed_clips 업로드일 중 가장 이른 날
+   추출 후에는 콜의 quote를 absorbed_clips 자막에서 찾아(preprocess.locate),
+   찾히면 그 클립 중 가장 이른 업로드일을 콜 날짜로 쓴다. first_seen_date는 영상 단위 하한일 뿐이다.
 
 출력:
 - data/full/video_speakers.csv (전체 자막 보유 영상 마스터 화자표)
@@ -645,6 +652,10 @@ def main() -> None:
 
     n_dup_fv = 0
     n_dup_part = 0
+    absorbed: dict[str, list[dict]] = defaultdict(list)  # 남긴 긴 영상 ID -> 흡수된 짧은 영상 행
+    for r in rows:
+        r["absorbed_clips"] = ""
+        r["absorbed_into"] = ""
     for (_, _), group in inc_by_sc.items():
         if len(group) < 2:
             continue
@@ -702,6 +713,8 @@ def main() -> None:
                         c["kind"] = "duplicate_part_of_fv"
                         c["include_in_extract"] = 0
                         c["reason"] = f"dup_part_of_fv_cov{long_cov:.2f}"
+                        c["absorbed_into"] = r["video_id"]
+                        absorbed[r["video_id"]].append(c)
                         n_dup_part += 1
                         audit_log.append({
                             "category": "dup_part_of_fv", "video_id": c["video_id"], "channel": c["channel"],
@@ -710,10 +723,18 @@ def main() -> None:
                             "title": c["title"],
                         })
 
+    # 5) 첫 공개일: 남긴 긴 영상이 흡수한 짧은 영상 중 더 이른 업로드일이 있으면 그날로
+    for r in rows:
+        clips = sorted(absorbed.get(r["video_id"], []), key=lambda c: (c["upload_date"], c["video_id"]))
+        r["absorbed_clips"] = ";".join(c["video_id"] for c in clips)
+        r["first_seen_date"] = min([r["upload_date"]] + [c["upload_date"] for c in clips])
+    n_redated = sum(r["first_seen_date"] < r["upload_date"] for r in rows if r["include_in_extract"] == 1)
+
     out_path = FULL / "video_speakers.csv"
     cols = [
-        "video_id", "source", "channel", "upload_date", "duration_sec",
-        "speaker", "kind", "include_in_extract", "is_full_version", "reason", "title",
+        "video_id", "source", "channel", "upload_date", "first_seen_date", "duration_sec",
+        "speaker", "kind", "include_in_extract", "is_full_version", "reason",
+        "absorbed_clips", "absorbed_into", "title",
     ]
     with open(out_path, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols)
@@ -746,6 +767,7 @@ def main() -> None:
         f"(총 {dup_hrs:.0f}시간 절감) | 잔여 포함 풀버전표기: {len(fv_inc)}편 ({fv_hrs:.0f}시간, 포함 분량의 {fv_hrs/inc_hrs:.1%})"
     )
     print(f"  자막 오프닝 숨은 게스트 차단: {n_hidden}편 | 개별 육안검수 예외: {n_manual}편")
+    print(f"  첫 공개일이 업로드일보다 이른 포함 영상(흡수한 짧은 영상이 먼저 올라옴): {n_redated}편")
 
     print("\n=== 메인 14개 채널별 분류 ===")
     by_ch = defaultdict(list)
