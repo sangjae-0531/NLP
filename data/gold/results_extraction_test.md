@@ -89,6 +89,30 @@ LLM끼리 비교한 결과(`stage2`가 `v5`·`v7b`보다 F1 +11~12%p 높음)는 
 - **사전학습 인코더가 TF-IDF보다 못했다.** 학습 데이터가 370쌍(콜 63건, 하락 12건)뿐이면 1억 파라미터 모델을 미세조정해도 일반화하지 못한다. 구어체 사전학습(kcbert)이 일반 한국어(klue)보다 오히려 나빴다. seed 1개라 시드에 따른 변동은 확인하지 않았다.
 - **결국 병목은 모델이 아니라 라벨 수다.** 사람 라벨 수백 건(영상 30편)으로 학습하는 방식은 어떤 모델을 써도 새 영상에 일반화하지 못했다. 라벨이 수천 건이면 인코더가 LLM에 근접할 수도 있으므로, 주장은 "현실적인 라벨 예산에서는"으로 한정한다.
 
+## 2c. 학습 곡선: 라벨이 더 있으면 비-LLM이 따라오나 (2026-11-30)
+
+`dev` 30편 안에서만 실험했다(`test` 비접촉). 본 실험과 같은 5-fold 분할에서 fold마다 검증 6편은 고정하고, 나머지 24편 중 k편(6·12·18·24)만 뽑아 학습했다. k < 24는 무작위 추출을 ML 5번, klue 1번 반복했다. 임계값은 추출마다 본 실험과 같은 중첩 절차로 골랐고, 정규화 강도는 본 실험에서 고른 값으로 고정했다. 코드: `extract/learning_curve.py`, 원자료: `data/gold/learning_curve.csv`.
+
+![학습 곡선](figures/learning_curve.png)
+
+| 모델 | 6편 | 12편 | 18편 | 24편 | 추세 |
+|---|---:|---:|---:|---:|---|
+| TF-IDF+규칙 (hybrid) | 36.7% | 43.4% | 43.8% | 42.9% | 12편부터 평평 |
+| 상승 전용 hybrid | 35.5% | 38.4% | 39.4% | 43.2% | 완만히 상승 |
+| hybrid + kiwi | 34.9% | 36.1% | 40.0% | 47.8% | 상승 중 |
+| TF-IDF | 23.2% | 21.5% | 27.2% | 36.2% | 상승 중 |
+| klue/roberta 미세조정 | 14.6% | 21.1% | 20.3% | 21.3% | 12편부터 평평 |
+| (기준) LLM `stage2` | — | — | — | — | 50.0% (학습 라벨 0개) |
+
+ML 수치는 무작위 추출 5번의 평균이다. 24편은 본 실험 dev OOF와 같은 설정이라 kiwi(47.8%)와 상승 전용(43.2%)은 §2b 값과 일치한다. hybrid(42.9%)와 TF-IDF(36.2%)는 정규화 강도를 하나로 고정해서 §1 값(45.8%, 36.5%)과 조금 다르다.
+
+해석:
+- **어느 모델도 24편까지 LLM의 50%에 닿지 못했다.** 가장 가까운 kiwi(47.8%)도 test에서는 32.6%였다(§0).
+- **두 모델은 이미 평평하다.** hybrid는 12편 이후 43% 언저리에 멈췄고, klue는 12편 이후 21%에서 거의 움직이지 않는다. 이 둘은 영상을 더 라벨링해도 크게 좋아질 것 같지 않다. klue는 1억 파라미터 모델이라 수십 편 수준의 추가로는 부족하고, 수백~수천 편 규모가 필요할 가능성이 크다.
+- **TF-IDF와 kiwi는 24편에서도 오르고 있다.** 그래서 "라벨이 더 있었다면 이 둘이 LLM에 근접했을 수 있다"는 가능성은 배제할 수 없다. 다만 kiwi의 마지막 상승(18→24편 +7.8%p)은 test에서 재현되지 않았고(32.6%), 추출 1번짜리 24편 값은 변동이 크다(음영 참고).
+- **곡선이 실제보다 좋게 나왔을 수 있다.** hybrid·kiwi의 규칙 사전과 극성 단어는 `dev` 30편 전체를 보고 만들었다. 그래서 학습 영상이 6편일 때도 검증 영상의 표현을 이미 일부 알고 있다. 사전을 안 쓰는 TF-IDF와 klue가 더 깨끗한 곡선이다.
+- **논문 문장:** "영상 24편(콜 약 50건)까지 늘려도 비-LLM은 LLM의 zero-shot 성능에 미치지 못했고, 일부 모델은 이미 정체됐다. 라벨을 훨씬 많이 모으면 격차가 줄 수 있지만, 그 라벨링 비용 자체가 LLM을 쓰는 이유다."
+
 ## 3. LLM을 쓰는 근거
 
 1. **비-LLM은 새 영상에 일반화하지 못한다 (핵심 근거, §0).** `dev`에서는 비-LLM도 LLM과 비슷했다(최고 47.8% vs 50.0%). 하지만 `test`에서 비-LLM은 평균 7.9%p 떨어졌고 LLM은 평균 12.6%p 올랐다. 규칙 사전은 46.2%에서 25.0%로 가장 크게 무너졌다. 화자와 영상마다 구어 표현이 달라서, 30편을 보고 만든 사전이 다른 영상에 맞지 않은 것이다. 형태소 분석(kiwi)과 사전학습 인코더(klue/roberta, kcbert)를 더해도 나아지지 않았고, `test` 최고는 하락을 포기한 상승 전용 하이브리드의 42.6%였다(§2b). LLM은 학습 라벨 없이 판단하므로 `dev`의 특정 표현에 묶이지 않는다.
@@ -102,6 +126,6 @@ LLM끼리 비교한 결과(`stage2`가 `v5`·`v7b`보다 F1 +11~12%p 높음)는 
 - **정답 분포가 상승 쪽으로 치우쳐 있다** (up 57 : down 8). 상승장 편향은 점수 단계의 초과 적중률(Hit − p)에서 따로 통제한다.
 
 ## 산출물
-- 코드: `extract/baseline_nonllm.py` (1차 베이스라인), `extract/baseline_nonllm2.py` (2차: kiwi·상승 전용·인코더), `extract/stage2.py`, `extract/cv_select_stage2.py`, `extract/eval_gold.py`
+- 코드: `extract/baseline_nonllm.py` (1차 베이스라인), `extract/baseline_nonllm2.py` (2차: kiwi·상승 전용·인코더), `extract/learning_curve.py` (학습 곡선, 그림 `data/gold/figures/learning_curve.png`), `extract/stage2.py`, `extract/cv_select_stage2.py`, `extract/eval_gold.py`
 - 예측: `data/extract_test/runs/baseline_{rule,ml_tfidf,ml_hybrid,ml_kiwi,ml_hybrid_uponly,ml_kiwi_uponly,enc_klue,enc_kcbert}/predictions_{dev_oof,test}.csv` (인코더는 `cv_state.json`에 OOF 확률·임계값),
 - 로그: `data/extract_test/baseline2_{ml_dev,ml_test,enc,enc_test}.log`, `data/extract_test/runs/stage2_medium/`
