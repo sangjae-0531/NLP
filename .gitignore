@@ -8,9 +8,8 @@ data/channels/interview_videos/
 
 __pycache__/
 .DS_Store
-data/full/subs/
-data/full/interview_videos/
-data/full/_test/
+# 전체 수집 원본 자막·메타데이터·로그·화자 분류 산출물 (classify_speakers.py로 재현)
+data/full/
 data/lexicon/units.csv
 data/lexicon/units_full.csv
 
