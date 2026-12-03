@@ -336,6 +336,17 @@ def build_user_prompt(mode: str, cand: dict, text_body: str) -> str:
     )
 
 
+METRIC_KEYS = (
+    "margin_target", "margin_forward", "margin_own", "margin_price", "dir_margin", "dir_opp_margin",
+    "gate_min_margin", "min_all_margin", "joint_logprob", "joint_prob", "rivals_found", "dir_lps",
+)
+REASONING_EFFORT = "low"
+
+
+def is_reasoning_model(model: str) -> bool:
+    return model.startswith(("gpt-5", "o1", "o3", "o4"))
+
+
 def call_one(client, model: str, mode: str, cand: dict, text_body: str, dest_dir: Path) -> dict:
     rid = cand["row_id"]
     out_json = dest_dir / f"{rid}.json"
@@ -351,18 +362,24 @@ def call_one(client, model: str, mode: str, cand: dict, text_body: str, dest_dir
     last_err = None
     for attempt in range(3):
         try:
-            resp = client.chat.completions.create(
+            kw = dict(
                 model=model,
-                temperature=0,
-                logprobs=True,
-                top_logprobs=20,
                 response_format={"type": "json_schema", "json_schema": schema},
                 messages=[{"role": "system", "content": sys_prompt}, {"role": "user", "content": user}],
             )
+            if is_reasoning_model(model):
+                # 추론형 모델은 temperature·logprobs를 받지 않는다 → 확신도 지표 없이 기록
+                kw["reasoning_effort"] = REASONING_EFFORT
+            else:
+                kw.update(temperature=0, logprobs=True, top_logprobs=20)
+            resp = client.chat.completions.create(**kw)
             raw = resp.choices[0].message.content or ""
             parsed = json.loads(raw)
-            lp_list = resp.choices[0].logprobs.content
-            metrics = extract_logprob_metrics(raw, parsed, lp_list, qfirst=qfirst)
+            if is_reasoning_model(model):
+                metrics = dict.fromkeys(METRIC_KEYS)
+            else:
+                lp_list = resp.choices[0].logprobs.content
+                metrics = extract_logprob_metrics(raw, parsed, lp_list, qfirst=qfirst)
             usage = resp.usage.model_dump()
             cached = ((usage.get("prompt_tokens_details") or {}).get("cached_tokens")) or 0
             usd = costlog.log(
@@ -420,11 +437,17 @@ def main() -> None:
     ap.add_argument("--model", default=MODEL_DEFAULT)
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--limit", type=int, default=0, help="앞 N쌍만 테스트 실행")
+    ap.add_argument("--reasoning-effort", default="low", help="추론형 모델(gpt-5 등)에만 적용")
     args = ap.parse_args()
+
+    global RUN_NAME, REASONING_EFFORT
+    if is_reasoning_model(args.model):
+        REASONING_EFFORT = args.reasoning_effort
+        RUN_NAME = f"{costlog.base_model(args.model)}_{REASONING_EFFORT}"
 
     load_key()
     from openai import OpenAI  # noqa: E402
-    client = OpenAI(timeout=120, max_retries=1)
+    client = OpenAI(timeout=300 if is_reasoning_model(args.model) else 120, max_retries=1)
 
     cands = eg.read_csv(GOLD / "candidates_all.csv")
     if args.split != "all":

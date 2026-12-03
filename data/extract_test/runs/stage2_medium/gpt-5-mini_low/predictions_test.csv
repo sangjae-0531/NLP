@@ -1,0 +1,257 @@
+﻿row_id,video_id,target,target_type,direction,raw_direction,horizon,is_target_match,is_forward,is_own_view,is_price_view,dir_margin,gate_min_margin,min_all_margin,joint_logprob,joint_prob,margin_target,margin_forward,margin_own,margin_price,dir_opp_margin,quote,prompt_tokens,cached_tokens,completion_tokens,cost_usd
+G024,eBCKZPK0PVM,코스피(한국 증시),index,up,up,short,True,True,True,True,,,,,,,,,,,"8월말 9월 초까지는 «코스피»가 2,700 대까지 반등 시도는 충분히 있겠다",4687,0,395,0.001962
+G025,eBCKZPK0PVM,나스닥,index,none,none,unspecified,True,False,True,False,,,,,,,,,,,생각하고 있어요 그래서 실질적으로 «나스당» 매출액이나 이런 것들을 보면 여전히 두 자리입니다 내년까지도 그리고 총로 본다 하더라도 40% 대에서 계속 조금씩 조금씩 올라가요 성장성에 대한 방향성이 바뀐 건 아직 아니다라고 보는게 맞을 거 같고 따라서 저는 지금은 기울기 조정이 어느 정도 된 거 아닌가 가격적으로 생각을하고 있어요,4547,0,525,0.002187
+G026,eBCKZPK0PVM,미국 증시(S&P500),index,none,none,unspecified,True,False,False,False,,,,,,,,,,,보시면은 어느 지역 어느 나라가 충격이 가장 컸나요 나스닥 일본 대만 한국 이게 왜 그럴까를 고민하다 보면은 경기 침체 우리였다면 특히 미국 경기 침체 우리였다면 «미국 중시» 가 더 빠지지 않았을까,4064,0,299,0.001614
+G027,eBCKZPK0PVM,엔화,fx,down,down,short,True,True,True,True,,,,,,,,,,,저는 달러 환율은 단기적으로 좀 반등을 할 수 있다라고 생각합니다 151 152 정도까지 반등을 하고,5443,1664,523,0.002032
+G028,eBCKZPK0PVM,빅테크,sector,up,up,medium,True,True,True,True,,,,,,,,,,,성장성에 대한 방향성이 바뀐 건 아직 아니다라고 보는게 맞을 거 같고 따라서 저는 지금은 기울기 조정이 어느 정도 된 거 아닌가 가격적으로 생각을하고 있어요. 저는 엔비디아는 뭐 그리고 «빅테크» 종목들은 ... 무조건 사야 되는 것이 아닐까 더 밑으로 내려가면 더 사도 되는 구간이 된 거 아닐까라는 생각 하는 거고,4907,1664,525,0.001902
+G029,eBCKZPK0PVM,원/달러 환율,fx,up,up,short,True,True,True,True,,,,,,,,,,,저는 «달러 환율»은 단기적으로 좀 반등을 할 수 있다라고 생각합니다 151 152 정도까지 반등을 하고,3175,1664,333,0.001085
+G030,eBCKZPK0PVM,니케이,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,[11:08] 또 재밌는 그림은 여기 보시면은 우에다 총재와 자신의 생각 차이가 있는 것이 아니라 시장 상황이 바뀌었다는 것이다 ... 미국 정시대 «일본 정시» 대폭락 이걸 보고 치하는 그니까 일본 경제가 많이 몰락했다고 하더라도 굉장히 큰 규모든 한 나라의 통화 정책을 그 전까지만 하더라도 되게 완화적으로...,3010,0,398,0.001548
+G031,eBCKZPK0PVM,반도체,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,이번 시장 폭락에 가장 큰 타격을 받은 섹터가 «반도체 섹터»인요,3718,1664,583,0.001721
+G032,eBCKZPK0PVM,엔비디아,stock,up,up,medium,True,True,True,True,,,,,,,,,,,저는 «엔비디아»는... 90달러 100달러를 깨질 때는 무조건 사야 되는 것이 아닐까 더 밑으로 내려가면 더 사도 되는 구간이 된 거 아닐까라는 생각을 하고 있고 좀 그동안 많이 사셨던 분들은 좀 기다리시는게 좀 낫지 않을까라는 생각을 하고 있습니다,4033,0,382,0.001772
+G033,eBCKZPK0PVM,AMD,stock,up,up,unspecified,True,True,True,True,,,,,,,,,,,«AMD» ... 그쪽도 그 종목들도 충분히 살 만한 거까지 내려가 있다라고 생각하고 있습니다,2957,1664,263,0.000891
+G034,eBCKZPK0PVM,삼성전자,stock,up,up,long,True,True,True,True,,,,,,,,,,,그래서 제가 좀 길게 보면 전자도 괜찮다 좋을 것 같다라는 말씀을 드렸던 거죠,3973,0,776,0.002545
+G035,eBCKZPK0PVM,메모리 반도체(삼전·하이닉스),sector,up,up,medium,True,True,True,True,,,,,,,,,,,근데 2월 달부터 ... 물량이 늘어나고 있어요 그러면은 실질적인 메모리 반도체 사이클이 바닥을 잡은 거 아닐까 ... 저는 탄력적인 흐름들을 좀 기대해 볼 수 있지 않을까라는 생각을 하고 있고요,4194,0,557,0.002162
+G036,eBCKZPK0PVM,SK하이닉스,stock,up,up,unspecified,True,True,True,True,,,,,,,,,,,메모리 반도체 사이클이 턴어라운드 하는 가운데 AI 반도체 모멘텀은 플러스 알파 정도 마이너스 알파 정도의 흐름이 되지 않을까라는 예상을 하고 있습니다,2938,0,737,0.002208
+G037,eBCKZPK0PVM,2차전지,sector,up,up,medium,True,True,True,True,,,,,,,,,,,저는 좀 모아 가신다면 지금보다 조금 높은 가격에서 수익을 보실 수 있겠다는 생각을 많이 하고 있습니다.,4880,0,345,0.00191
+G038,eBCKZPK0PVM,화장품,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,그림이 뭐냐면요 위에 그림이 최근 저평가되고 낙폭과대 업종들의 12개월 서행 EPS 추에요 잘가는 반도체 자동차 IT 하드웨어 소프트웨어 «화장품»류 기계,2946,0,420,0.001576
+G039,eBCKZPK0PVM,정유·화학,sector,up,up,medium,True,True,True,True,,,,,,,,,,,그런 것들이 현실화 된다면 지금 레벨보다 높은 그림을 그려볼 수 있겠다라는 보고 있습니다... 그럼에도 불구하고 하반기는 좀 괜찮게 생각하는 이유 중에 하나는...,2908,0,476,0.001679
+G084,Rs_VnhnBG38,우주항공,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,,4757,0,559,0.002307
+G085,Rs_VnhnBG38,팔란티어,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,[02:26] ...«팔란티어»나 이런 회사들이 만들어지기도 하고 그래서 힘으로 눌러야 된다 이런 얘기를 했는데 진짜 그 오히려 이제 거꾸로... [03:25] 그죠? 지금 사실 AI 덕분에 전쟁을 되게 잘 수행하고 있는 건 맞는 거 같아요. ... «팔란티아» 써가지고 끝났는데,2753,0,328,0.001344
+G086,Rs_VnhnBG38,빅테크,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,미국이 공격하는데 «빅테크»들도 도움을 준 거다. 그러니까 나는 «빅테크»도 공격할 명분이 있다라고 하면서 이제 데이터 센터를 공격하겠다는 얘기고,2627,0,289,0.001235
+G087,Rs_VnhnBG38,테슬라,stock,down,down,long,True,True,True,True,,,,,,,,,,,밸류에이션 자체가 너무 높다라는 얘기 계속 나오고 있어요. «테슬라»가 힘들어질 수밖에 없었던 거고,3465,1664,530,0.001552
+G088,Rs_VnhnBG38,나스닥,index,up,up,short,True,True,True,True,,,,,,,,,,,그래서 스페이스텍스를 상장하고 15일 만에 «나스닥»에 들어가면서 이제 패시브 ETF들이 쭉 들어오면서 올라가긴 할 텐데,2571,0,488,0.001619
+G089,Rs_VnhnBG38,애플,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,일단 스페이스 X가 어떻게 보면 아이폰이라는 생각을 굉장히 많이 해요. ... 우주 산업 전체의 «애플»이라고 생각을 하는 거예요.,2207,0,342,0.001236
+G090,Rs_VnhnBG38,금융주,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,이게 스토리를 공부를 해 보면은 그런게 있더라고요. IPO가 되기 시작할 때 그리고 나서 한 1년 정도는 주가가 오히려 더 많이 올랐다라는 분석들도 있어요.,2404,1664,416,0.001059
+G115,dwSONeIbBlE,미국 증시(S&P500),index,none,none,unspecified,True,False,False,False,,,,,,,,,,,전일 미국 증시 먼저 한번 살펴봅시다. 미국의 3대 증시가 모두 하락 마감했어요. ... SP 500은 0.41% 하락했고,3507,0,409,0.001695
+G116,dwSONeIbBlE,다우,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,"«다우 지수»가 0.36%, 나스닥 종종합 0.89%, SP 500은 0.41% 하락했고",2806,0,274,0.001249
+G117,dwSONeIbBlE,나스닥,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,"미국의 3대 증시가 모두 하락 마감했어요. 다우 지수가 0.36%, 나스닥 종합 0.89%, SP 500은 0.41% 하락했고",2810,1664,350,0.001028
+G118,dwSONeIbBlE,필라델피아 반도체지수,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,필라델피아 반도체 지수는 1.71% 상승.로 로 오늘까지 17거래일 연속 상승만을 하고 있는 상황이네요.,2831,0,212,0.001132
+G119,dwSONeIbBlE,원유,commodity,none,none,unspecified,True,False,False,False,,,,,,,,,,,그래서 «국제 유가»도 급등세를 좀 보이기도 했는데 오늘 국내 증시가 어떤 내용을 어떻게 반영할지 한번 잘 지켜보겠습니다.,2859,0,404,0.001523
+G120,dwSONeIbBlE,인텔,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,두 번째로는 «인텔»이 실적을 발표했는데 꽤 잘 나왔습니다. 그래서 시간 외에서 20% 가까이 급등하다 보니까 그에 대해서 반도체가 수급이 좀 견인되고 있는 부분들,2868,0,419,0.001555
+G121,dwSONeIbBlE,반도체,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,그래서 시간 외에서 20% 가까이 급등하다 보니까 그에 대해서 «반도체»가 수급이 좀 견인되고 있는 부분들 AMD도 함께 따라가고 하는 두 가지 포인트가 있는 거 같아요.,2864,0,481,0.001678
+G122,dwSONeIbBlE,AMD,stock,up,up,short,True,True,True,True,,,,,,,,,,,시간 외에서 20% 가까이 급등하다 보니까 그에 대해서 반도체가 수급이 좀 견인되고 있는 부분들 AMD도 함께 따라가고 하는 두 가지 포인트가 있는 거 같아요.,2861,1664,412,0.001165
+G123,dwSONeIbBlE,한미반도체,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,사실 지금 포트폴리오에 저희 계좌에 차익 실현할 수 있는 종목은 많아요. 뭐 «한미 반도체»도 200%고 뭐 LG 전자도 16%고 ...,2937,0,352,0.001438
+G124,dwSONeIbBlE,LG전자,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,«LG 전자»도 16%고 ... «LG 전자» 여기서 잡았죠. 바닥에서 다 같은 관점인 거 같아요.,3681,0,528,0.001976
+G125,dwSONeIbBlE,빅테크,sector,up,up,short,True,True,True,True,,,,,,,,,,,저는 좀 다음 주 «빅테크»들의 실적 발표도 있고 다양한 일정들을 같이 생각해 본다고 했을 때 미래에 대한 기대 가치가 슬슬 부각될 때가 되지 않았나 싶은 생각이 있습니다.,2823,0,479,0.001664
+G148,0bqbNwy7azQ,삼성전자,stock,up,up,medium,True,True,True,True,,,,,,,,,,,내년도 어느 시점에 평균 분기 실적에 대한 영업 이익 기대치가 15조가 가시권으로 보인다면은 그러면 아마도 «삼성전자» 하이닉스는 9만 원 40만 원을 도달할 겁니다.,4118,1664,492,0.001639
+G149,0bqbNwy7azQ,SK하이닉스,stock,up,up,medium,True,True,True,True,,,,,,,,,,,내년도 어느 시점에 평균 분기 실적에 대한 영업 이익 기대치가 15조가 가시권으로 보인다면은 그러면 아마도 삼성전자 하이닉스는 9만 원 40만 원을 도달할 겁니다.,4138,1792,553,0.001737
+G150,0bqbNwy7azQ,원/달러 환율,fx,down,down,short,True,True,True,True,,,,,,,,,,,만약 «환율»이 13일 아침 시작했어. 만약 근데 이게 1390 이하로 내려가 무조건 사시면 돼요.,4617,1792,658,0.002067
+G151,0bqbNwy7azQ,엔비디아,stock,up,up,unspecified,True,True,True,True,,,,,,,,,,,AI 버블이 아니다면은 «엔비디아» 투자라든지 «비디아» 오라클 오픈에 투자가 허상이 아니라고 볼 수 있는 거고,3240,1792,533,0.001473
+G152,0bqbNwy7azQ,오라클,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,10월 13일 16일 날 «오라클» «오라클»도 중요하죠. «오라클이» AI에 대해서 큰 행사를 해요.,3245,1792,469,0.001346
+G153,0bqbNwy7azQ,반도체,sector,up,up,short,True,True,True,True,,,,,,,,,,,만약 환율이 13일 아침 시작했어... 1385 이렇게 하면 저는 무조건 들어갈 수 있다고 봅니다. 만약에 한 달 모멘텀이나 이런게 따지면 다 필요 없고 은을 사라고 할 수도 있어요.,3809,1792,806,0.002161
+G154,0bqbNwy7azQ,조선,sector,up,up,unspecified,True,True,True,True,,,,,,,,,,,그래서 빠지더라도 «조선»과 AI를 잡는게 맞다고 보는 것이 컨센서스이고요.,2935,1792,329,0.000989
+G155,0bqbNwy7azQ,방산,sector,up,up,unspecified,True,True,True,True,,,,,,,,,,,조선 평화 협정이 안 되면은 유럽에서 계속 싸우면 괜찮은 «방산» 조선이 좀 하죠.,2915,1792,207,0.00074
+G156,0bqbNwy7azQ,바이오·제약,sector,up,up,unspecified,True,True,True,True,,,,,,,,,,,금리 인하가 꾸준할 수 있다고 가정을 하면은 제약 바이오의 어텐션이 갈 거예요.,2942,1792,522,0.001376
+G157,0bqbNwy7azQ,코스피(한국 증시),index,up,up,short,True,True,True,True,,,,,,,,,,,전체적으로는 수급도 단기적으로 악화되기는 쉽지 않다라고 본다면은 아마도 지금은 주식이 한 반 플레이를 잘하신 분은 한 70% 정도는 갖고 있으면서 추석을 맞이하는 것이 필요하지 않을까라는게 제 판단입니다.,2623,0,366,0.001388
+G158,3nHCAOTLoYw,알파벳(구글),stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,며칠 전에 «구글»에서가 발표했죠 원래 «구글»이 생산한 모든 소프트웨어 25% AI 같지 않던거다,5013,0,273,0.001799
+G159,3nHCAOTLoYw,반도체,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,퍼포먼스 올라가고 그런 걸 하는 거죠 아 그 AI 활용해서 어쨌든 반도체는 수요를 잡는 것도 중요하고 저 전력도 중요한데 이런 거에 도움을 받을 수 있는죠,3416,1664,415,0.00131
+G160,3nHCAOTLoYw,전력 인프라,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,,2898,0,175,0.001074
+G161,3nHCAOTLoYw,정유·화학,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,(09:38) 그거 40% 줄이면 얼마예요 그러니깐요 그럼이 패턴으로 암이나 이런 거에도 활용을 할 수 있겠죠 그렇죠 의료 지금 의료 쪽도 이번에 노벨 화학상 받은게 알파 폴드,2886,0,362,0.001445
+G162,3nHCAOTLoYw,카카오,stock,none,none,unspecified,True,True,True,False,,,,,,,,,,,"""카카오는 AI 약간 이제 투자를 두리고 있다고 말씀하셨는데 그럼 카카오는 다시 투자를 해야 되는 걸까요"" — ""해야 되죠""",2477,0,658,0.001935
+G163,4uIiY9OwTMw,달러인덱스,fx,none,none,unspecified,True,False,False,False,,,,,,,,,,,가장 대표적으로 미국의 달러 인덱스를 보시면 상당 부분 달러 가치가 떨어진 건 사실이죠. 미달러화가 약세화를 보였다.,2816,0,340,0.001384
+G164,4uIiY9OwTMw,채권,rate,down,down,medium,True,True,True,True,,,,,,,,,,,그럼 미국의 «채권 가격»은 떨어질 수도 있는 것이죠.,2615,0,382,0.001418
+G165,4uIiY9OwTMw,비트코인(암호화폐),crypto,none,none,unspecified,True,False,False,False,,,,,,,,,,,"15:28 채권 가격은 떨어질 수도 있는 것이죠. 그러니까 스테이블 «코인»이다. 또 제가 여러 번 말씀드렸던
+15:39 레버리지 레이시오 부채 비율에 대한 조정 그래서 그것을 이제 서플리멘터리라는 표현을 써서 SLR이라고 했는데이 SLR이라는 툴을 이용해서 스테이블 «코인»이라는 툴을 이용해서",2788,0,462,0.001621
+G181,G0Cp06BHqfE,미국 국채금리,rate,none,none,unspecified,True,False,True,False,,,,,,,,,,,근데 '국채 금리'가 올라가면 이자 상환액이 더 커지죠.,3385,0,517,0.00188
+G182,G0Cp06BHqfE,반도체,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,"[08:18] ...미국과 중국은 «반도체 장비»와 기술, 히토류 수출을 규제하며 서로의 급소를 찔렀다.
+[10:23] ...미국 소프트웨어와 네덜란드 장비에 도움을 받아 대만의 «반도체»로 완성된다.",3216,1792,253,0.000907
+G183,G0Cp06BHqfE,애플,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,23년 «애플»의 부품 공급처 목록에는 28개국 약 200개 기업이 올라와 있다.,2698,1792,201,0.000673
+G184,7fmViw7bYtQ,비트코인(암호화폐),crypto,none,none,unspecified,True,False,False,False,,,,,,,,,,,"""어제 트럼프의 다보스 포럼 화상 연설이 있었는데요... 첫 번째 미국은 AI 암호화폐 분야에 세계 수도가 될 것이다""",3630,0,340,0.001587
+G185,7fmViw7bYtQ,미국 증시(S&P500),index,up,up,medium,True,True,True,True,,,,,,,,,,,이 계절성을 생각해 봤을 때 올해 가장 좋은 분할 매수 타이밍은 올해 1분기와 3분기라는 것을 생각해 볼 수 있습니다.,2518,0,532,0.001693
+G186,7fmViw7bYtQ,원유,commodity,none,none,unspecified,True,False,False,False,,,,,,,,,,,"""또한 금리 인하와 «유가» 인하를 생각해 보면 미국의 골드락 성장을 꿈꾸고 있습니다 그리고 트럼프의 말 한마디에 «유가»는 바로 하락으로 반응하는 모습을 보여주었죠""",3164,0,360,0.001511
+G187,TVQ6P80muJo,미국 증시(S&P500),index,none,none,unspecified,True,False,True,False,,,,,,,,,,,전일 «뉴욕 증시»는 원이로 큰 파동 없이 약부학권에 머물렀습니다. 투자자로서도 추위를 계속 지켜보면서 미국 빅테크 밸류에 대한 고민을 계속 해 보아야 될 것 같습니다.,2582,0,491,0.001628
+G188,TVQ6P80muJo,빅테크,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,저가형 고속능 AI가 속성 나오고 있어 «빅테크»의 고심이 커지는 것 같습니다. 투자자로서도 추위를 계속 지켜보면서 미국 «빅테크» 밸류에 대한 고민을 계속 해 보아야 될 것 같습니다.,2614,0,620,0.001894
+G189,TVQ6P80muJo,알파벳(구글),stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,«구글»은 보안 AI 스타트업인 위즈를 320억 달러에 최종 인수했다고 밝혔습니다.,2610,0,204,0.001061
+G190,TVQ6P80muJo,원유,commodity,none,none,unspecified,True,False,False,True,,,,,,,,,,,트럼프 대통령이 취임하고 나서부터 «국제 유가»는 뚝뚝 떨어지고 있는 상황이죠. 백악관에서도 베럴당 50달러 선까지 후퇴시킬 것이라는 얘기가 나오는 상황입니다.,2585,0,423,0.001492
+G210,0_pEvlpcJek,미국 국채금리,rate,up,up,medium,True,True,True,True,,,,,,,,,,,우선 인플레이션에 대한 우려가 완전히 가시지 않았으면서 «장기 금리»가 쉽게 내려오고 있지 않은 하방 경직성을 보이고 있다라는 거죠.,3762,0,797,0.002534
+G211,0_pEvlpcJek,반도체,sector,up,up,short,True,True,True,True,,,,,,,,,,,조정심하다 비중을 좀 늘려가는 전략 지금으로선는 괜찮지 않을까라고 말씀을 좀 드리고 싶고요.,4926,1664,525,0.001907
+G212,0_pEvlpcJek,조선,sector,up,up,medium,True,True,True,True,,,,,,,,,,,실적 전망을 유지하는 업종은 사실 «조선»이라든지 ... 하반기에 견조한 실적을 좀 기대할 수 있기 때문에 여러분들의 안정적인 포트폴리오의 어떤 기반이 좀 될 수 있을 것 같고요.,5321,0,740,0.00281
+G213,0_pEvlpcJek,지주사,sector,up,up,unspecified,True,True,True,True,,,,,,,,,,,지주하고 뭐 증권 업종에 관심을 좀 가지시면 좋을 것 같고요.,4138,0,387,0.001808
+G214,0_pEvlpcJek,가치주·배당주,sector,up,up,short,True,True,True,True,,,,,,,,,,,«가치주»가 여전히 선호되는 그런 환경에 있다. ... 지주하고 뭐 증권 업종에 관심을 좀 가지시면 좋을 것 같고요.,2820,0,275,0.001255
+G215,0_pEvlpcJek,2차전지,sector,up,up,short,True,True,True,True,,,,,,,,,,,동시에 정부 정책이 신성장 업종에 집중이 되고 그리고 하반기에도 연준의 금리나 사이클이 시작이 된다라고 하는 점에서 국내 뭐 AI 소프트웨어라든지 뭐 2차전지 또는 바이오 업종에 주목을 할 필요가 좀 있지 않을까라고 말씀을 드리고 싶습니다.,3737,0,312,0.001558
+G216,0_pEvlpcJek,바이오·제약,sector,up,up,short,True,True,True,True,,,,,,,,,,,"27:06 ...바이오 업종, 2차전지 관련돼 있는 이런 종목들 주목하시면 좀 좋지 않을까라고 판단을 좀 하고 있고요.",4680,0,340,0.00185
+G217,0_pEvlpcJek,코스피(한국 증시),index,up,up,short,True,True,True,True,,,,,,,,,,,"코스피 지수가 2021년 6월 달에 기록했었던 최고점이 3,310포인트 정도 부근이거든요. 다시 한번 지금 돌파를 시도할 전망으로 보여지고 있는데",6062,0,349,0.002214
+G218,0_pEvlpcJek,원/달러 환율,fx,up,up,unspecified,True,True,True,True,,,,,,,,,,,안만하게 상승하는 «원달러 환율»은 수출 기업의 어떤 수익성을 계산하는데 좀 긍정적인 영향을 미친다고 볼 수 있고요.,3044,0,340,0.001441
+G219,0_pEvlpcJek,방산,sector,up,up,short,True,True,True,True,,,,,,,,,,,두 번째는 정책 변화의 민감한 업종이죠. 그러니까 방산이라든지...지정학적 리스크가 여전한 상황에서 방산주는 꾸준한 관심을 받을 것으로 좀 판단을 하고 있고요.,2766,0,354,0.001399
+G220,0_pEvlpcJek,로봇,sector,up,up,short,True,True,True,True,,,,,,,,,,,"시스템 통합과 함께 «로봇» 관련되 있는 종목들, 또 정부가 추신하고 있는 핵심 정치 테마 관련되 있는 이런 종목들도 역시나 성장 모멘텀을 갖고 있기 때문에 집중해 보실 필요는 있어 보일 것 같습니다.",4653,0,426,0.002015
+G221,0_pEvlpcJek,정유·화학,sector,down,down,long,True,True,True,True,,,,,,,,,,,석유·화학 같은 전통 제조업 분야죠. 해당 섹터의 밸류에이션의 부담은 작용을 할 수 있을 것 같습니다.,2876,0,528,0.001775
+G222,0_pEvlpcJek,현대차,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,네 번째는 «현대차»인데 «현대차» 같은 경우에 그룹의 실질적인 사업 주체로서 그 가치를 인정받고 있지만 사실은 지배 구조 개편의 직접적인 수도는 방금 앞에 말씀드린 새 기업보다 훨씬 낮기 때문에 지배 구조 관련되어 있는 종목 중에 «현대차»는 약간 뭐 소외돼 있다.,4019,0,452,0.001909
+G223,0_pEvlpcJek,기아,stock,up,up,medium,True,True,True,True,,,,,,,,,,,마지막으로는 «기아»인데요. 보유 중에 있는 현대 모비스 지분의 어떤 가치가 재조명을 받고 또 지배 구조 개편 과정에서 주주 환원 정책이 강화될 가능성이 굉장히 크다라고 볼 수 있는 «기아»가 세 번째고요.,3628,1664,432,0.001397
+G224,0_pEvlpcJek,미국 증시(S&P500),index,none,none,unspecified,True,False,False,False,,,,,,,,,,,과거에도 1995년이라든지 또 2000년 들어서 2019년이라든지 보험적 금리 인하 시기에도 «SP» 500 지수는 모두 상승했다라고 하는 점을 여러분들이 기억하셨으면 좋겠습니다.,2921,0,359,0.001448
+G225,0_pEvlpcJek,화장품,sector,up,up,short,True,True,True,True,,,,,,,,,,,"앞서 말씀드린 것처럼 무비자 입국 10월 국경절 연휴 시진핑 방안 가능성까지 이어진다라고 하면 관련 섹터의 강력한 어떤 시세 분출이 예상이 될 수 있고요. 그렇게 되면 여러분들이 잘 알고 계시는 뭐 «화장품», 뭐 면세점, 호텔, 카지노, 항공 여행 뭐 이런 쪽의 어떤 종목군들 집중하시는 거 당연하겠죠.",2985,1664,274,0.00092
+G226,0_pEvlpcJek,기술주·성장주,sector,up,up,short,True,True,True,True,,,,,,,,,,,그다음으로는 금리 인하 수혜 업종인 «성장주». ... 억눌려 왔었던 «성장주»들이 가장 큰 수를 입을 수 있고 특히 AI 혁명을 이끌고 있는 주도주 그룹은 시장의 유동성이 풀릴 때 가장 먼저 반응할 것으로 판단하고 있고...,2855,0,438,0.00159
+G227,0_pEvlpcJek,NAVER,stock,up,up,short,True,True,True,True,,,,,,,,,,,사실은 뭐 인터넷 플랫폼 관련되 있는 종목들 특히 몇 번 영상에서도 말씀드렸던 뭐 «네이버»라든지 카카오 같은 이런 종목들 ... 주목하시면 좀 좋지 않을까라고 판단을 좀 하고 있고요.,2843,0,419,0.001549
+G228,0_pEvlpcJek,카카오,stock,up,up,short,True,True,True,True,,,,,,,,,,,인터넷 플랫폼 관련되 있는 종목들 특히 몇 번 영상에서도 말씀드렸던 뭐 네이버라든지 카카오 같은 이런 종목들 ... 주목하시면 좀 좋지 않을까라고 판단을 좀 하고 있고요.,2843,0,478,0.001667
+G229,3IipLDz7GPo,달러인덱스,fx,down,down,long,True,True,True,True,,,,,,,,,,,길게 보고 한 5년 10년을 기준으로 볼 때 지금보다 5년 10년 뒤에 «달러 가치»가 훨씬 더 낮을 거라는 건 모두가 다 하는데,2803,0,346,0.001393
+G230,3IipLDz7GPo,기아,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,금에 대한 상승률이 더욱더 «기아»급수적으로 올라갈 수 있는 그런 어떤 환경이 만들어졌다라고 우리가 충분히 생각해 볼 수 있을 것 같습니다.,2773,0,403,0.001499
+G231,3IipLDz7GPo,원유,commodity,none,none,unspecified,True,False,False,False,,,,,,,,,,,그래도 ETF가 상장 폐지되는 경우도 상당히 많았고 우리 «원유» 사태 때도 그 막 괴류율 같은 거 이런 것들을 경험해 봤다시피 그렇게 사실 종이 시장에 되게 불안한 요소가 많은 건 사실입니다.,2814,1664,235,0.000799
+G232,3IipLDz7GPo,비트코인(암호화폐),crypto,none,none,unspecified,True,False,False,False,,,,,,,,,,,"""금이 실물을 사실 사고 파는 타이밍... 금은... 다른 투자들처럼 뭐 ‹코인› 투자라든가 이런 것처럼 되게 어려운 형태는 아니에요.""",2964,0,216,0.001173
+G253,9blIdL3OkP4,알파벳(구글),stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,그래서 지금 실제로도 제 영상이 아니더라도 유튜브나 «구글»에다가 네이버에다가 장단기 금리차 역전 정상화라고 치시면 이제 요런 설명이 자세하게 나옵니다,2919,0,159,0.001048
+G254,9blIdL3OkP4,NAVER,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,유튜브나 구글에다가 «네이버»에다가 장단기 금리차 역전 정상화라고 치시면 이제 요런 설명이 자세하게 나옵니다,2908,0,339,0.001405
+G255,9blIdL3OkP4,방산,sector,down,down,unspecified,True,True,True,True,,,,,,,,,,,전통 «방산주»는 안 좋고 신흥 «방산주» 대표적으로 팔란티어 드론 우주 뭐 이런데 난리 났죠,3051,0,855,0.002473
+G256,9blIdL3OkP4,팔란티어,stock,up,up,long,True,True,True,True,,,,,,,,,,,떨어질 때 이 관련 분야 주식만 그냥 4년 동안 사서 모으려고 저도 해 놨거든요. 전통 방산주는 안 좋고 신흥 방산주 대표적으로 «팔란티어» 드론 우주 뭐 이런데 난리 났죠,3690,0,747,0.002416
+G257,9blIdL3OkP4,우주항공,sector,up,up,long,True,True,True,True,,,,,,,,,,,그래서 떨어질 때이 관련 분야 주식만 그냥 4년 동안 사서 모으려고 저도 해 놨거든요,3857,0,714,0.002392
+G258,9blIdL3OkP4,바이오·제약,sector,up,up,long,True,True,True,True,,,,,,,,,,,떨어질 때이 관련 분야 주식만 그냥 4년 동안 사서 모으려고 저도 해 놨거든요. ... AI 기반으로 의료를 혁신할 수 있는 또 의료 '바이오' AI 주도 또 주목을 받을 수도 있고.,2875,0,423,0.001565
+G259,9blIdL3OkP4,테슬라,stock,up,up,long,True,True,True,True,,,,,,,,,,,그래서 떨어질 때이 관련 분야 주식만 그냥 4년 동안 사서 모으려고 저도 해 놨거든요. 머스크는 «테슬라»의 다음 먹걸이가 로봇이라고 계속해서 밝혔기 때문에 생산성 높이는데 집중하겠죠.,3690,0,364,0.001651
+G260,9blIdL3OkP4,로봇,sector,up,up,unspecified,True,True,True,True,,,,,,,,,,,머스크는 테슬라의 다음 먹걸이가 «로봇»이라고 계속해서 밝혔기 때문에 생산성 높이는데 집중하겠죠 ... 테마에 1 2등으로 또 주목받는게 아닌가 싶습니다,3045,0,674,0.002109
+G261,9blIdL3OkP4,반도체,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,그래서 이번에 전 세계 «반도체» 생산 기지 1등 tsmc CEO 머스크랑 대화한 내용을 공개했죠 ... 옵티머스용 «반도체» 만들어 달라고 준비해 달라고 요청을 했다는 얘기가 공개됐습니다.,3031,0,362,0.001482
+G262,9blIdL3OkP4,TSMC,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,이번에 전 세계 반도체 생산 기지 1등 «tsmc» CEO 머스크랑 대화한 내용을 공개했죠 … «tsmc» CE 테 옵티머스용 반도체 만들어 달라고 준비해 달라고 요청을 했다는 얘기가 공개됐습니다.,3031,0,299,0.001356
+G263,9blIdL3OkP4,미국 증시(S&P500),index,none,none,unspecified,True,False,False,False,,,,,,,,,,,«smp» 500 주식에서 1 2등 자리를 지금까지 놓치고 있지 않는게 테슬라 팔란티어 그래서 지금 비트코인 빼고 주식 중에서 «smp» 500 중에서 제가 여기 맨 오른쪽 당선 이후에 가장 많이 오른 s&p 500 주식들 딱 꼽으면 테슬라 팔란티어 지금 순위권에서 계속 1 2등을 차지하고 있는 상황입니다.,2861,0,342,0.001399
+G264,9blIdL3OkP4,비트코인(암호화폐),crypto,none,none,unspecified,True,True,True,False,,,,,,,,,,,,3061,0,431,0.001627
+G265,9blIdL3OkP4,양자컴퓨터,sector,up,up,unspecified,True,True,True,True,,,,,,,,,,,중소형 주에서는 «양자» 컴퓨팅 주식들 막 난리 났고요 ... 돌아가면서 또 오를 거라고 보고 있습니다,2895,0,271,0.001266
+G266,_FSEs-9Ly1s,원/달러 환율,fx,up,up,unspecified,True,True,True,True,,,,,,,,,,,세 번째 금융 시장 불안 그래서 우리나라 금융 시장도 흔들려서 주식 시장이 하락하거나 투자 위축되거나 이런 «환율» 상승하거나 이런 영향이 갈 가능성이 크다,3747,0,473,0.001883
+G267,_FSEs-9Ly1s,코스피(한국 증시),index,down,down,unspecified,True,True,True,True,,,,,,,,,,,그래서 우리나라는 수출로 먹고 사는데 주요 수출품에 수요 감소가 돼서 중국이 타격을 받으니까 한국 기업들이 타격을 입고 그렇게 되니까 «한국 주가»가 못 갑니다,2837,1664,482,0.001299
+G285,jfVv3xhCyUo,두산에너빌리티,stock,up,up,short,True,True,True,True,,,,,,,,,,,"손절한 다음에 재진입하는 방법 나중에 어차피 흐름 자체는 굉장히 좋기 때문에... 며칠 더 한 58,000원 위로 어떻게 올라오는지 그걸 지켜봐도 될 거 같기도 하고요.",3554,0,486,0.00186
+G286,jfVv3xhCyUo,지주사,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,흐름이 좀 묘하긴 해요. 얼마 전에 대주주 양도세...«지주사» 종목이죠. 지주다 종목들 지금 다 밑으로 힘을 잃어버린 상태잖아요.,2944,0,548,0.001832
+G287,jfVv3xhCyUo,원전,sector,down,down,medium,True,True,True,True,,,,,,,,,,,지금 언론에서 보도가 많이 집중적으로 되고 있기 때문에 이게 좀 잠잠해질 때까지 기다려야 돼요.,4107,0,586,0.002199
+G288,FW5LoB2uQrE,빅테크,sector,up,up,medium,True,True,True,True,,,,,,,,,,,빅테크 투자하는 것도 나쁘지 않습니다만 결국에는 이거는 오를 수밖에 없단 말이죠.,4502,1664,329,0.001409
+G289,FW5LoB2uQrE,아마존,stock,up,up,unspecified,True,True,True,True,,,,,,,,,,,근데 요게 성공만 한다면 저는 이게 «아마존»이 되게 또 치고 나가는 그런 기회가 되지 않을까라고 생각을 합니다.,3742,0,418,0.001772
+G290,FW5LoB2uQrE,알파벳(구글),stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,"04:22 ""구글이 또 더 많이 치고 올라왔어요. 그래서 제가 봤을 때요 부분에 대해서 좀 압박이 가서...""",3715,0,464,0.001857
+G291,FW5LoB2uQrE,마이크로소프트,stock,up,up,unspecified,True,True,True,True,,,,,,,,,,,그래서 사실 오픈 AI가 잘돼야지 이 «마이크로소프트»의 주가도 좀 탄력을 받을 텐데,3901,0,332,0.001639
+G292,FW5LoB2uQrE,테슬라,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,이게 사실 «테슬라»가 더 많이 늘었는데 아직 얘네들에 비하면은 그렇게까지 많이 넣는 건 아닌 거 같아요.,2668,0,208,0.001083
+G293,FW5LoB2uQrE,애플,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,"그 와중에 «애플» 야, 이거 진짜 대단합니다. 저는 이거 좀 대단하다 생각해요. 투자 안 해도 본인들 잘하고 있다. 요거 보여 주는 거 같은데. 글쎄요. 이게 언제까지 갈지는 모르겠습니다.",2842,0,366,0.001442
+G294,FW5LoB2uQrE,현대차,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,"""현대차가 2025년부터 10년 동안 투자하겠다는 금액이 100조원이었습니다.""",2983,0,521,0.001788
+G295,FW5LoB2uQrE,오라클,stock,none,none,unspecified,True,False,True,True,,,,,,,,,,,제가 봤을 때요 부분에 대해서 좀 압박이 가서 «오라클» 주가가 많이 떨어졌었는데 이거를 좀 증명을 해 줘야 될 것 같아요. 오픈 AI가 증명을 해야 된다라고 생각을 합니다.,2950,1664,358,0.001079
+G296,FW5LoB2uQrE,브로드컴,stock,up,up,unspecified,True,True,True,True,,,,,,,,,,,"자, 뭘 투자하면 된다?... 이제 «브로드컴»의운형 반도체도 좋습니다. 그래서 계속해서 저는 이 데이터 센터 인프라 관련은 무조건 갈 것이다라고 말씀을 드리는 거예요.",2876,1664,353,0.001051
+G297,FW5LoB2uQrE,반도체,sector,up,up,medium,True,True,True,True,,,,,,,,,,,브로드컴의 반도체도 좋습니다. 그요 녀석들은 꾸준히 갈 수밖에 없다.,2875,0,583,0.001885
+G298,FW5LoB2uQrE,전력 인프라,sector,up,up,medium,True,True,True,True,,,,,,,,,,,이제 브로드컴의... 그다음 가장 기본적으로 깔릴 «전력 인프라» 회사들. «전력 인프라» 회사 정말 많잖아요. 그 좋은 회사들 진짜 많습니다. 그요 녀석들은 꾸준히 갈 수밖에 없다.,2884,0,365,0.001451
+G299,FW5LoB2uQrE,메모리 반도체(삼전·하이닉스),sector,up,up,long,True,True,True,True,,,,,,,,,,,"결국에는 이거는 오를 수밖에 없단 말이죠. GPU, 메모리, 서버, 파워, 데이터 센터, 클라우드 이거 안 쓸 수가 없거든요.",2313,1664,412,0.001028
+G356,6CA-9z_nqoA,원유,commodity,up,up,medium,True,True,True,True,,,,,,,,,,,보통 한 80불 정도를 보고 있는 거 같아요. 그러면... 중기화된다라고 한다라면 '유가'가 올라갈 수밖에 없는 거고 '유가'가 올라간다라는 것은...,4402,0,607,0.002315
+G357,6CA-9z_nqoA,원전,sector,none,none,unspecified,True,True,True,False,,,,,,,,,,,보통 한 80불 정도를 보고 있는 거 같아요. 그러면 지금 뭐 우리나라 같은 경우도 신재생 에너지 비중도 상당히 좀 올라가 있는 상태이고 «원전»도 다시 지강동하겠다라는 부분들 글로벌리 그다음에 이제 석유에 대한 의존도가 낮아져 있다라는 측면에 있어서 보면 상당히 이례적이다라고 말씀드릴 수 있겠죠.,4641,0,587,0.002334
+G358,6CA-9z_nqoA,코스피(한국 증시),index,down,down,short,True,True,True,True,,,,,,,,,,,근데 지금 주가 보니까 코스피가 지금 뭐 장 중이긴 한데 3% 정도 어느 정도 조정은 크게 겪고 있고... 가만히 있어도 조정은 한번 올 것이다라고 생각들 했었죠.,2819,0,481,0.001667
+G359,6CA-9z_nqoA,코스닥,index,none,none,unspecified,True,False,True,False,,,,,,,,,,,근데 지금 주가 보니까 코스피가 지금 뭐 장 중이긴 한데 3% 정도 어느 정도 조정은 크게 겪고 있고 «코스닥»은 뭐 0.28% 뭐 마이너스 좀 차이가 좀 큰 거 같아요.,2769,1664,361,0.00104
+G360,6CA-9z_nqoA,삼성전자,stock,up,up,short,True,True,True,True,,,,,,,,,,,두 가지 요소가 합쳐진 겁니다. 하나는 가만히 있어 조정인 거고 하나는 외부 변수에 따른 건데이 둘을 합쳐서 «삼성전자» 하이니스가 한 5%대 조정을 받고 있거든요.,2770,0,616,0.001924
+G361,6CA-9z_nqoA,SK하이닉스,stock,up,up,short,True,True,True,True,,,,,,,,,,,삼성전자 하이닉스가 한 5%대 조정을 받고 있거든요... 강하게 버티고 있는 거죠.,2778,0,395,0.001484
+G362,6CA-9z_nqoA,달러인덱스,fx,up,up,unspecified,True,True,True,True,,,,,,,,,,,전기시 투자자리 달러나 또 금같은 안전 사상을 쏠리는 «강달러» 현상이 심화될 텐데... 많은 분들이 심리적인 부분들은 1450원을 1차적으로 넘는 거 그다음에 1480원 1500원 이렇게 염두를 해 두고 계실 거예요.,3566,1664,380,0.001277
+G363,6CA-9z_nqoA,원/달러 환율,fx,down,down,unspecified,True,True,True,True,,,,,,,,,,,지금은 소리 소문 없이 우리 환율이 내려왔죠. 소리 없이 이제 원화 강세가이고 달러 약세가 이루어진 건데...생각만큼 달러 강세도 이루어지고 있는 것 같지는 않습니다.,2818,0,868,0.00244
+G364,6CA-9z_nqoA,비트코인(암호화폐),crypto,none,none,unspecified,True,False,False,False,,,,,,,,,,,하지만 비트코인이 만약에 안전 자산 정도라면 금보다 먼저 올라가야 되는데 변동성을 보이면 안 되죠...비트코인 투자분들이 좀 고민을 좀 해 보셔야 될 문제인 거 같아요.,3225,0,356,0.001518
+G365,6CA-9z_nqoA,반도체,sector,up,up,short,True,True,True,True,,,,,,,,,,,반면에 해운주 ... 여전히 굳건한 «반도체»가 밀르면 매수 관점 접근 이건 유효하겠다라고 말씀드릴 수가 있겠습니다.,3017,0,470,0.001694
+G366,6CA-9z_nqoA,조선,sector,down,down,short,True,True,True,True,,,,,,,,,,,따라서 우리가 볼 때는 «조선» 방상 같은 경우는 올라올 때마다 조금 그 기회를 이용해서 차익을 실현하시는 것이 좋고,2667,0,337,0.001341
+G367,6CA-9z_nqoA,방산,sector,down,down,unspecified,True,True,True,True,,,,,,,,,,,조선 «방상» 같은 경우는 올라올 때마다 조금 그 기회를 이용해서 차익을 실현하시는 것이 좋고,2661,0,587,0.001839
+G368,6CA-9z_nqoA,전력 인프라,sector,up,up,short,True,True,True,True,,,,,,,,,,,펀드멘탈이 흔들리지 않았다라고 하면 매수 관점의 접근은 유효하겠다. 그 대표적인게 반도체 사이클. 그다음에 우리가 이제 전력 인프라든지 이런 쪽 사이클이 아니겠나,2221,1664,421,0.001023
+G369,C16NfrGp01Q,철강,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,지금 석유화학이랑 «철강»이 조금 위험했어요. 지금 석유화학이랑 «철강» 쪽이 제일 지금 압박이 심한데,5103,0,729,0.002734
+G370,C16NfrGp01Q,정유·화학,sector,none,none,unspecified,True,True,True,False,,,,,,,,,,,지금 석유화학이랑 철강 쪽이 제일 지금 압박이 심한데... 제가 이렇게 전 이렇게 생각해요. 5년 정도 지나면... 전 산업이 우리나라 산업들이 다 잠식을 당할 거고 그렇게 되면... 미래가 없습니다.,3784,0,618,0.002182
+G371,C16NfrGp01Q,반도체,sector,none,none,unspecified,True,True,True,False,,,,,,,,,,,,2923,0,431,0.001593
+G372,C16NfrGp01Q,조선,sector,none,none,unspecified,True,True,True,False,,,,,,,,,,,"우리나라 10개의 업종이 전부 다 중국에 뺏기고 있다. 반도체 자동차 조선업 디스플레이 석유 화학 2차전지 철강 바이오제약 엔터 콘텐츠 게임 IT 금융까지 다 뺏기고 있습니다.
+5년 정도 지나면이 속도면은 전 산업이 우리나라 산업들이 다 잠식을 당할 거고 그렇게 되면 일자리는 진짜 기하급수...",2924,0,466,0.001663
+G373,C16NfrGp01Q,2차전지,sector,down,down,short,True,True,True,True,,,,,,,,,,,«배터리» 쪽도 지금 이제 조만간 문제가 많이 터질 것 같아요. 우리나라 «배터리» 셀 업체마저도 우리나라 «배터리» 그 재료 업체 안 써요.,3115,0,479,0.001737
+G374,C16NfrGp01Q,바이오·제약,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,우리나라 10개의 업종이 전부 다 중국에 뺏기고 있다. ... «바이오»제약,2926,0,266,0.001264
+G375,C16NfrGp01Q,엔터,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,우리나라 10개의 업종이 전부 다 중국에 뺏기고 있다... 바이오제약 엔터 콘텐츠 게임 IT 금융까지 다 뺏기고 있습니다.,2923,0,533,0.001797
+G376,C16NfrGp01Q,LG에너지솔루션,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,배터리 쪽도 지금 이제 조만간 문제가 많이 터질 것 같아요. 우리나라 배터리 셀 업체마저도 우리나라 배터리 그 재료 업체 안 써요. «LG 에너지 솔루션»이나 이런데 걸 써 줘야 되는데 그런데 걸 안 씁니다.,2907,0,436,0.001599
+G377,C16NfrGp01Q,원전,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,원자력을 개발하게 되면 두 배에서 여섯 배 정도 저렴하게 전기를 공급받을 수 있는데 한국이 심지어 «원전» 기술 전 세계 1입니다.,2876,0,279,0.001277
+G378,C16NfrGp01Q,전력 인프라,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,게다가 제가 얘기를 듣기로는 한국 «전력»은 전라도 분들이 되게 좀 높은 자리를 많이 차지하고 있다고 하더라고요.,2908,0,529,0.001785
+G379,C16NfrGp01Q,화장품,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,근데 이런 얘기들이 많이 있었어요. 그 당시에 소를 이용해서 만드는 «화장품» 샘리대 이런 라면 뭐 이런 것들도 그걸 제품을 사용해도 광우병 전염된다.,2894,0,223,0.001169
+G404,yl0m-lxywNs,삼성전자,stock,up,up,unspecified,True,True,True,True,,,,,,,,,,,이거 진짜... 엄청 엄청 좋은 기회야. 7.8%면 괜찮지 않나? 그러니까 이게 그 하나 또 해야 되는 거는... 판단하셔 가지고 투자하시면 좋을 것 같습니다.,5721,0,353,0.002136
+G405,yl0m-lxywNs,SK하이닉스,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,"""하이닉스는 자사주를 매입해서 소각할게요라고 얘기한 거고""",3860,0,456,0.001877
+G406,yl0m-lxywNs,애플,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,«애플»이 만약에 은행을 만들면 어떻게 될까? 은행이 만들면은 이제 돈을 무한대로 찍어내 가지고 돈 빌려줘 버릴 수도 있단 말이야. 그러니까 이거는 좀 위험하다.,2918,0,245,0.00122
+G407,yl0m-lxywNs,코스피(한국 증시),index,none,none,unspecified,True,False,False,False,,,,,,,,,,,[07:42] 배당 수익률이 나온다는 겁니다. 5.7%... 제 생각에는 «코스피»의 배당 수익률이 7.5% 나오는 거 별로 없거든.,2791,0,482,0.001662
+G408,yl0m-lxywNs,메모리 반도체(삼전·하이닉스),sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,게다가 알겠지만 삼성전자는 지금 이렇쿵 저렇쿵에도 지금 뭐 «메모리»에서 반도 뭐이 이익도 많이 나고 막 이런 성장주인데다가 배당을 이렇게 많이 주는데 이렇게 성장한다.,2822,1664,419,0.001169
+G409,yl0m-lxywNs,기술주·성장주,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,게다가 알겠지만 삼성전자는 지금 이렇쿵 저렇쿵에도 지금 뭐 메모리에서 반도 뭐이 이익도 많이 나고 막 이런 «성장주»인데다가 배당을 이렇게 많이 주는데 이렇게 성장한다.,2800,0,228,0.001156
+G410,sOl5bu3Q_o4,미국 증시(S&P500),index,none,none,unspecified,True,False,False,False,,,,,,,,,,,"금일 «미국 증시»는 하락 마감했습니다 다우 지수는 1,000포인트 이상 하락하며 2022년 9월 이후 최대 낙폭을 기록했고 나스닥 종합 지수는 3.43% s&p 500 지수도 3% 가까이 하락하며 2002년 이후 월강 기준 최악의 출발을 보였습니다",2645,1664,518,0.001323
+G411,sOl5bu3Q_o4,다우,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,"금일 미국 증시는 하락 마감했습니다 «다우 지수»는 1,000포인트 이상 하락하며 2022년 9월 이후 최대 낙폭을 기록했고",2630,0,280,0.001218
+G412,sOl5bu3Q_o4,나스닥,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,"[00:00] 금일 미국 증시는 하락 마감했습니다 다우 지수는 1,000포인트 이상 하락하며 2022년 9월 이후 최대 낙폭을 기록했고 «나스닥» 종합 지수는 3.43% s&p 500 지수도 3% 가까이 하락하며 2002년 이후 월강 기준 최악의 출발을 보였습니다",2635,1792,329,0.000914
+G413,sOl5bu3Q_o4,미국 국채금리,rate,none,none,unspecified,True,False,False,False,,,,,,,,,,,한편 «미국 국채 금리»는 급등세가 다소 진정되었지만 연주의 통화 정체에 민감한 2년만기 «국채금리»가 10년 만개 국제 금리를 2년 만에 처음으로 하회하는 등 시장의 불안감은 여전합니다,2841,1792,502,0.001311
+G414,sOl5bu3Q_o4,엔화,fx,none,none,unspecified,True,False,False,False,,,,,,,,,,,일본에서도 트레이더들이 인기 있는 캐리 트레이드를 청산하며 «엔화»가치가 2% 급등하고 토픽스 주가 지수는 1959년 이후 3일 만에 최대 낙폭이 12% 기록하는 등 폭락 장세가 이어졌습니다,2791,1792,305,0.000905
+G415,sOl5bu3Q_o4,알파벳(구글),stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,팔런 티형 실적 발표 예상 상해 «구글» 미연방 법원 «구글» 반독점 위반 판결 엔비디아 차기 인공지능 집 출시 지연 카더라 델 영업팀 구조 조정 소식이 있었습니다,2457,1792,233,0.000677
+G416,sOl5bu3Q_o4,엔비디아,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,팔런 티형 실적 발표 예상 상해 구글 미연방 법원 구글 반독점 위반 판결 «엔비디아» 차기 인공지능 집 출시 지연 카더라 델 영업팀 구조 조정 소식이 있었습니다,2450,0,295,0.001203
+G417,vcoCU51ZPG4,코스피(한국 증시),index,up,up,short,True,True,True,True,,,,,,,,,,,지수 자체가 반등을 하고 있다라는 것은 연초에는 전반적으로 시장 분위기가 바뀔 수 있지 않나 이런 생각을 해볼 수가 있고... «코스피» 코스닥은 그나마 선방하고 있지 않나 저는 그렇게 판단이 됩니다,4285,0,426,0.001923
+G418,vcoCU51ZPG4,코스닥,index,none,none,unspecified,True,False,True,False,,,,,,,,,,,그리고 지수 자체가 반등을 하고 있다라는 것은 연초에는 전반적으로 시장 분위기가 바뀔 수 있지 않나 이런 생각을 해볼 수가 있고 또 «코스닥»은 반대로 «코스닥»은 오늘 별다른 수급 변화는 없었습니다 그러나 오늘까지 7일 연속으로 빨간 불이요,3791,0,442,0.001832
+G419,vcoCU51ZPG4,에코프로,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,자 그리고 코스닥은 보시는 것처럼 «에코프로» BM 오늘 99% 큰 급등이 나왔고,3303,1792,265,0.000953
+G420,vcoCU51ZPG4,반도체,sector,up,up,medium,True,True,True,True,,,,,,,,,,,저는 조심스럽게이 박스권을 돌파한다면 직전 고점까지 향해 갈 수 있는 충분한 재료와 모멘텀이 있는 시점이라고 말씀드리겠습니다.,5270,0,600,0.002518
+G421,vcoCU51ZPG4,SK하이닉스,stock,up,up,unspecified,True,True,True,True,,,,,,,,,,,저는 조심스럽게 이 박스권을 돌파한다면 직전 고점까지 향해 갈 수 있는 충분한 재료와 모멘텀이 있는 시점이라고 말씀드리겠습니다.,4772,1792,473,0.001736
+G422,vcoCU51ZPG4,현대차,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,또 반면에 «현대차» 쪽에서는 국내의 투자 소식이 나왔음에도 불구하고 오늘은 조금 조용했고 반대로 기아 쪽에서 2% 빨간 벌이 들어 왔었네요,2836,1792,224,0.000754
+G423,vcoCU51ZPG4,기아,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,그리고 오늘은 «기아»도 흐름이 좋았었죠 역시 외국인의 많은 수수가 들어왔습니다,3454,1792,263,0.000986
+G424,vcoCU51ZPG4,삼성전자,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,"물론 삼성 성자는 조금 빠지고 있습니다 ""삼성전자""는 개별적인 슈가 있었죠 우선 어제 발표되었던 4분기 실적 생각보다 실적에 그렇게 좋지 못했었고...",4756,1792,415,0.001616
+G425,vcoCU51ZPG4,미국 증시(S&P500),index,none,none,unspecified,True,False,False,False,,,,,,,,,,,어제 제가 영상을 쉬었을 때는 미국 증시는 큰 변동은 없었습니다 다만 전날에는 크게 급락을 했었고 그리고 최근 몇주 동안에 미국 정시의 흐름을 보면 연말부터 연초까지 그렇게 썩 좋은 흐름은 나오진 않고 있습니다,2910,1792,237,0.000798
+G426,vcoCU51ZPG4,나스닥,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,그리고 SM 500도 마찬가지로 최근에 «나스닥»과 굉장히 비슷하죠,2864,0,199,0.001114
+G427,vcoCU51ZPG4,다우,index,none,none,unspecified,True,False,True,False,,,,,,,,,,,그리고 «다우지수»는 다 지수는 연말에 한차례 급락하고 나서 마찬가지로 움직임이 정체되어 있습니다,2859,1792,336,0.000984
+G428,vcoCU51ZPG4,니케이,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,그리고 지금 아시아 증시를 보면 일본 «니케이»는 -1.4% 또 대만은,2861,1792,262,0.000836
+G429,vcoCU51ZPG4,상하이종합지수,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,,2896,1792,111,0.000543
+G430,vcoCU51ZPG4,엔비디아,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,또 엔비디아 주가 흐름을 봤을 때도 어제 한차례 또 조성이 들어왔지만 연초에 다시 한번 신고가를 경신했다아요,3689,1792,532,0.001583
+G431,vcoCU51ZPG4,레인보우로보틱스,stock,up,up,unspecified,True,True,True,True,,,,,,,,,,,연초부터 충분히 관심을 가져오자는 말씀드리겠습니다 그래서 일단 대장주는 «레인보» 로보틱스를 중심으로 해서,3270,1792,590,0.001594
+G432,vcoCU51ZPG4,로봇,sector,up,up,unspecified,True,True,True,True,,,,,,,,,,,그래서 그런 관점에서 로봇 관련주들 이쪽도 이제는 AI 관련주로서 연초부터 충분히 관심을 가져오자는 말씀드리겠습니다,3292,1792,338,0.001096
+G433,vcoCU51ZPG4,한화오션,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,그리고 그 밑에는 «하나 오션»이 있죠 조선주는 제가 꾸준히 말씀을 드렸던만큼 내용적인 부분을 생략하고요,2777,1792,402,0.001095
+G434,vcoCU51ZPG4,조선,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,그리고 그 밑에는 하나 오션이 있죠 «조선주»는 제가 꾸준히 말씀을 드렸던만큼 내용적인 부분을 생략하고요,2773,1792,275,0.00084
+G435,vcoCU51ZPG4,한미반도체,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,«한미 반도체»이 종목도 반도체 관련 예요 그래서 전반적으로 대부분의 종목들이 반도체 AI 로봇 다 키워드가 조금씩 다르다고 할 수가 있지만 저는 하나의 세트로서 묶어 볼 수 있는 재료라고 생각이 됩니다,2780,1792,304,0.0009
+G455,2-hWrrx4NWM,전력 인프라,sector,up,up,unspecified,True,True,True,True,,,,,,,,,,,"아 그러니까 데이라 센터 관련되는 그 «전력»이 부족하다는게 «전력» 좋잖아요. 그럼 그 주식이 올라가잖아요.
+반도체 말고 주도주 비슷한게 뭐냐... «전력 인프라»... 같이 긁어 가는게 맞죠.",3388,0,441,0.001729
+G456,2-hWrrx4NWM,삼성전자,stock,up,up,medium,True,True,True,True,,,,,,,,,,,나는 삼성원자에서 좋아해. 그리고 올라가야 돼. 저도. 저는 그다 6개월 버팁니다.,5197,1792,729,0.002354
+G457,2-hWrrx4NWM,SK하이닉스,stock,neutral,neutral,medium,True,True,True,True,,,,,,,,,,,그니까 주가가 빠져서 ... 아무것도 하지 마세요. ... 저는 그다 6개월 버팁니다.,5196,1792,650,0.002196
+G458,2-hWrrx4NWM,반도체,sector,up,up,medium,True,True,True,True,,,,,,,,,,,지금도 6개월을 바라보세요. 6개월 바라보고 6개월 뒤까지 수급이 바뀌지 않는다 보면은...,4140,0,653,0.002341
+G459,2-hWrrx4NWM,메모리 반도체(삼전·하이닉스),sector,up,up,medium,True,True,True,True,,,,,,,,,,,지금도 6개월을 바라보세요. 6개월 뒤까지 수급이 바뀌지 않는다 보면은 지금도 삼성... 메인은 맞아. / 삼성전자가 지금 5.7배고 하이닉스가... 다섯 배... 마이크론도 여섯 배니까 싸요.,3847,1792,434,0.001427
+G460,2-hWrrx4NWM,코스피(한국 증시),index,neutral,neutral,short,True,True,True,True,,,,,,,,,,,그니까 오늘 판단하지 마세요. 그 가만 있어야 돼. ... 오랜 1.5% 지금 코스피 다시 조금 올라왔어요. 가만히 있으라고.,2988,1792,405,0.001154
+G461,2-hWrrx4NWM,TSMC,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,«TSMC»가 지금 20회인데 «TSMC»는 45% 50% 마진이 꽤 오랫동안 그 꽤 이사 매년 30% 성장을 했단 말이야.,2836,1792,285,0.000876
+G462,2-hWrrx4NWM,삼성전기,stock,down,down,unspecified,True,True,True,True,,,,,,,,,,,«삼성전기»도 마찬가지고 ... 그때 살 거예요. 팔 거예요. 일단 더 사지 말아야 돼.,3251,1792,482,0.001374
+G463,2-hWrrx4NWM,엔비디아,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,아 아니 근데 보니까 «엔비디아»가 65% TSM 58% 뭐 삼성전자도 43% 이런데 하이니스가 이렇게 막 70%가 넘는 영업이데,2085,1792,284,0.000686
+G464,2-hWrrx4NWM,마이크론,stock,none,none,unspecified,True,False,True,True,,,,,,,,,,,마이크론도 여섯 배니까 싸요.,2429,1792,442,0.001088
+G465,2-hWrrx4NWM,알파벳(구글),stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,그리고 그 밸류에이션이 지나치지 않으면 지금 밸류에이션 지나치지 않아. 근데 그게 흔들릴 수 있느냐? 언제든지 흘릴 수 있죠.,3357,0,476,0.001791
+G466,2-hWrrx4NWM,조선,sector,up,up,unspecified,True,True,True,True,,,,,,,,,,,그거 쉽지. 어저께 «조선주»가 좀 올랐지. 오늘 좀 빠지고 있는데... 보니까 ... 리레이팅이 될 소지가 있겠구나.,2289,1792,343,0.000855
+G467,2-hWrrx4NWM,HD현대중공업,stock,up,up,short,True,True,True,True,,,,,,,,,,,근데 지금 다른 주가들 많이 가갖고 «현대중 공업»이 상당적으로 ... 그러면 올라가는 거지 그러면 그럴 때는 3% 올라갈게 한 8% 10% 올라갈 수 있는 거예요.,2705,1792,421,0.001115
+G468,2-hWrrx4NWM,현대차,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,저기 «현대차» «현대차»도 비 싸지 않는데 다른 소부장 웬만한 거 다 미국보다 비쌉니다.,2284,1792,274,0.000716
+G490,8ZObNM1xeGo,미국 증시(S&P500),index,none,none,unspecified,True,False,False,False,,,,,,,,,,,과거 수익률로 비교해 보면 «SMP» 500에 투자한다면 월 90만 원이 필요하고 나스닥에 투자한다면 40만 원보다 작습니다.,2956,0,472,0.001683
+G491,8ZObNM1xeGo,나스닥,index,up,up,long,True,True,True,True,,,,,,,,,,,과거 수익률로 비교해 보면 SMP 500에 투자한다면 월 90만 원이 필요하고 «나스닥»에 투자한다면 40만 원보다 작습니다. 그 대신 변동성이 커지고 리스크 또한 올라가겠죠.,2954,0,421,0.001581
+G492,8ZObNM1xeGo,삼성전자,stock,up,up,medium,True,True,True,True,,,,,,,,,,,한 가지 말씀드리고 싶은 건 «삼성전자»와 SK 하이닉스의 주가 움직임에 따라서 함께 움직인다는 겁니다. 최근 주가가 크게 올랐고 내년까지 전망이 참 좋죠.,2926,0,352,0.001435
+G493,8ZObNM1xeGo,SK하이닉스,stock,up,up,medium,True,True,True,True,,,,,,,,,,,국내 커버드 콜이 나쁜 건 아니지만 한 가지 말씀드리고 싶은 건 삼성전자와 SK 하이닉스의 주가 움직임에 따라서 함께 움직인다는 겁니다. 최근 주가가 크게 올랐고 내년까지 전망이 참 좋죠.,2933,0,362,0.001457
+G494,8ZObNM1xeGo,기술주·성장주,sector,down,down,short,True,True,True,True,,,,,,,,,,,가까운 시기에 쓸동까지 «성장주»에 넣어두면 시장이 내 은퇴 날짜를 결정할 수 있습니다.,2920,0,332,0.001394
+G495,8ZObNM1xeGo,원/달러 환율,fx,none,none,unspecified,True,False,True,False,,,,,,,,,,,최근에 «환율»이 많이 내려와서 미국 지수위태프를 더 담아야 하나 고민하고 있는데요.,2677,0,458,0.001585
+G496,8ZObNM1xeGo,반도체,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,때마친 삼성 자산 운용에서 연금계좌 매수 이벤트를 진행합니다. 대상 종목은 미국 지수부터 국내 지수 «반도체»까지 총 여섯 개의 ETF입니다.,2497,1664,284,0.000818
+G500,gIMQosO_YEQ,미국 증시(S&P500),index,none,none,unspecified,True,False,False,False,,,,,,,,,,,금일 «미국 증시»는 상승 마감했습니다. 옵션 시장에서는 금요일 고용지표 후 S&P500이 ±1.3% 움직일 것으로 예상하고 있습니다,2795,0,405,0.001509
+G501,gIMQosO_YEQ,조선,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,헌팅턴 잉스는 트럼프 대통령이 배학간에 «조선» 관련 사무소를 설립하고 세금 인센티브를 제공할 것이라고 밝힌 후 12.3% 급등했습니다,2603,1792,224,0.000696
+G502,gIMQosO_YEQ,미국 국채금리,rate,none,none,unspecified,True,False,False,False,,,,,,,,,,,10년물 국채금리는 4P 상승한 4.28% 기록했습니다,2615,1792,193,0.000637
+G503,gIMQosO_YEQ,애플,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,[01:57] «애플» 신형 맥북 에어 맥스튜디오 출시,2603,0,196,0.001043
+G504,trBeGNuXams,코스피(한국 증시),index,none,none,unspecified,True,False,True,False,,,,,,,,,,,지금 보시는 것처럼 코스피는 1.2% 급등과 함께 이번 달은 9월 1일 첫날이 제외하고 현재 16일까지 매일같이 빨간 불만 들어오고 있습니다.,4773,0,609,0.002411
+G505,trBeGNuXams,코스닥,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,종가상의 코스닥은 약간의 파란불로 마무리되었지만 코스피는 지금 보시는 것처럼 1.2% 급등...,2836,1664,339,0.001013
+G506,trBeGNuXams,반도체,sector,up,up,medium,True,True,True,True,,,,,,,,,,,확실히 «반도체»적은 하반기에 조금 더 시장을 주도할 가능성이 높을 것 같습니다. 그래서 지금은 슈팅이 조금은 강하게 나왔지만 저는 꾸준히 하반기 내 관심을 갖자는 말씀드리겠습니다.,5694,0,487,0.002397
+G507,trBeGNuXams,조선,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,"그리고 밑에 «조선», 방산, 원전 그동안의 시장 주도주의 흐름도 좋았었고요.",2773,0,203,0.001099
+G508,trBeGNuXams,방산,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,그리고 «방상» 관련주의 흐름도 좋았습니다.,4446,1664,571,0.001879
+G509,trBeGNuXams,원전,sector,up,up,unspecified,True,True,True,True,,,,,,,,,,,어쨌든 미국이 주도를 했다는 것은이 원전 생태계에 대해서 하나의 규제 하나가 긍정적인 수급을 불러왔던 거 같습니다. 그래서 원전 관련주에 관심을 갖고 계시다면 이것도 ... 이 추세를 보면서 얼마나 강하게 돌파하는지 그 흐름을 참조해 보시고요. 또 손절 라인으로서는 지난번 저점을 잡으면 될 거 같습니다.,4066,0,592,0.002201
+G510,trBeGNuXams,삼성전자,stock,up,up,medium,True,True,True,True,,,,,,,,,,,지금은 보이자의 영역이라고 말씀드리겠습니다. 그리고 저라면 삼성전자는 이 추세 하단 부분까지 눌렸을 때 그때를 다시 한번 공략해 볼 거 같고,5311,0,473,0.002274
+G511,trBeGNuXams,SK하이닉스,stock,neutral,neutral,medium,True,True,True,True,,,,,,,,,,,물론 저는 지금 이지는(이치는) 철저하게 보유자의 영역이라고 생각하고 신규 매수 관점에서는 저는 권장을 드리진 않습니다.,5159,0,719,0.002728
+G512,trBeGNuXams,지주사,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,여기 SK 스퀘어는 하이닉스의 «지주사»죠. 그래서 하이닉스의 급등에 따른 지분 가치에 대한 기대감 그런 것들이 조금 작용이 되었던 거 같습니다.,2846,0,352,0.001416
+G513,trBeGNuXams,미국 증시(S&P500),index,none,none,unspecified,True,False,False,False,,,,,,,,,,,어제 다시 한번 «미국 증시»가 또 한 번의 신고가를 경신했습니다. ... 그리고 «SMP» 500 마찬가지로 0.4%의 빨간불과 함께 또 한 번의 역사적 신고가를 경신했고요.,2831,0,361,0.00143
+G514,trBeGNuXams,나스닥,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,"""어제 다시 한번 미국 증시가 또 한 번의 신고가를 경신했습니다. «나스당»은 0.9% 빨간불에 들어왔고 22,348포인트에 마무리되었습니다.""",2817,0,224,0.001152
+G515,trBeGNuXams,다우,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,«다우 지수»는 전날과 비슷했습니다.,2812,0,124,0.000951
+G516,trBeGNuXams,니케이,index,none,none,unspecified,True,False,False,False,,,,,,,,,,,"자, 그리고 «일본 증시». 오늘은 «일본 증시»도 0.5% 빨간불이 들어오고 있고 대만도 1% 빨간불이 들어오고 있습니다.",2816,0,220,0.001144
+G517,trBeGNuXams,두산에너빌리티,stock,up,up,short,True,True,True,True,,,,,,,,,,,지금 보니까 종가가 어디에서 형성이 될지 모르겠지만 20일선는 살짝 돌파하는 흐름이 나오고 있거든요. 저는 정말로 추세를 돌파했다면 조금 더 상승이 나와야 된다고 생각이 됐고,3056,0,553,0.00187
+G518,trBeGNuXams,바이오·제약,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,그리고 일동 «제약»은 14% 급등이 나오고 있습니다. 이거는 일동제학의 비만 치료제하고 항암제가 가시성이 성과를 보이고 있고,2661,0,217,0.001099
+G522,ng1Alcyqals,조선,sector,up,up,medium,True,True,True,True,,,,,,,,,,,지금의 이 실적을 믿을 만한 상황이라고 한다면 그 한 3년 뒤 2년 뒤의 실적에 대해서는 기대 수준을 조금 더 높여도 되겠다라는 약간 안도감이 생기는 거죠,5391,0,289,0.001926
+G523,ng1Alcyqals,원/달러 환율,fx,none,none,unspecified,True,False,True,True,,,,,,,,,,,과거에 저희 조선 한창 좋은 2007년보다 지금 원달러 환율도 높거든요 그래서 지금 원화 기준으로 본다라고 한다면 그때보다 훨씬 더 높은 상황에서 수주를 하고 있습니다.,3106,0,547,0.00187
+G524,ng1Alcyqals,바이오·제약,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,조선은네 저는 늘 그 조선이라는 산업 자체에 대해서 그렇게 막 놀랄 일이 별로 많은 업종이 아니잖아요 예를 들면 «바이오»는 갑자기 신약 발표 어디 FDA 통과 이러면 이제 빵빵 터지아요,2678,0,235,0.00114
+G525,ng1Alcyqals,HD현대중공업,stock,up,up,long,True,True,True,True,,,,,,,,,,,HD 현대 그룹이 아마 제일 많이 오는 상황일 겁니다,3466,0,508,0.001883
+G526,ng1Alcyqals,한화오션,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,«하나 오션»은 지금 현재 시장에서 저희가 알기로는 오버행 이슈도 좀 있는 상황이고요 ... 은행 계정으로 해서 지금 순매도가 나오고 있는 상황인데요,4093,0,475,0.001973
+G527,ng1Alcyqals,방산,sector,up,up,unspecified,True,True,True,True,,,,,,,,,,,«방상» 관련된 조선요 쪽에서도 수주가 나와준다고 한다면 시장에서...주가에 반영해 줄 수 있을 만한 움직임을 좀 보이지 않을까라고 보고 있습니다,2837,0,412,0.001533
+G528,ng1Alcyqals,철강,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,지금은 이제 700불 때까지 안정화된 상황이고 이제 최근에도 심지어 국내에 있는 «철강»사가 중국의이 «철강»회사에 대한 반덤핑 조사를 요구를 할 정도로 이제 전반적으로 국제적인 «철강» 가격이 굉장히 가격이 많이 안정화되고 있는 상황입니다,2894,1664,247,0.000843
+G529,ng1Alcyqals,정유·화학,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,,2884,0,239,0.001199
+G560,W2uIzQOijek,메모리 반도체(삼전·하이닉스),sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,지난주 금요일 날은 연기금이 «전자닉스» 계속 다 매수매수 들어왔거든요. 지수 8% 막 이렇게 올라갈 때 그 전자하고 하이닉스 급등할 때 근데 오늘은 다 또 순매도예요.,3956,0,747,0.002483
+G561,W2uIzQOijek,미국 국채금리,rate,up,up,medium,True,True,True,True,,,,,,,,,,,특히나 이제 장기체와 관련해 가지고는 노이즈가 생길 수밖에 없는게…단기 금리는 내릴 수 있지만 장기 금리는 오히려 올라가게 만드는 그런 리스크가 있는 건데,3750,1792,415,0.001364
+G562,W2uIzQOijek,코스피(한국 증시),index,down,down,short,True,True,True,True,,,,,,,,,,,지난번에 나왔을 때 이제 여름에 더운 기간에 좀 싸게 살 기회 있으니까 추가 매수보다는 조금 경계를 하는게 좋겠다는 취지로 말씀을 드렸는데,2816,0,602,0.001908
+G563,W2uIzQOijek,애플,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,미국 쪽에서 어닝 발표 전에 자 CXMT 상장한 데더라 뭐 «애플»이 CXMT 거 칩을 쓰게 해 달라고 요구했다더라.,2819,1792,214,0.00073
+G564,W2uIzQOijek,빅테크,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,미국 쪽에서 어닝 발표 전에 자 CXMT 상장한 데더라 뭐 애플이 CXMT 거 칩을 쓰게 해 달라고 요구했다더라. 그다음에 «하이퍼스케일러»들 뭐 현금 흐름이 어떻게 된다더라 하면서 이제 또 AI 정점론 노이즈 발생하고 이러니깐 역감마가 걸린 거죠.,2828,1792,327,0.000958
+G565,W2uIzQOijek,코스닥,index,none,none,unspecified,True,False,True,False,,,,,,,,,,,그다음에 올라온 거는. 그리고 레버리지 ETF 규제가 이제 발표가 되니까 바로 빠른 자금들은 어디로 넘어갔냐면은 코스닥 150 레버리지로 넘어가면서 그쪽을 갖다 전체적으로 통을 올려 버렸었죠.,2803,1792,493,0.001284
+G566,W2uIzQOijek,삼성전자,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,저는 원래 추석 전에는 주식을 사 가지고 넘어가는 경우는 거의 없었거든요. ... 작년에는 사실은 «삼성자» 하이닉스를 좀 매수하고 추가로 더 사야 되는 어떤 분위기였었때면 올해는 좀 고민이 좀 많습니다 사실은.,3580,0,432,0.001759
+G567,W2uIzQOijek,SK하이닉스,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,사실은 «하이닉스»가 40조면은 전자는 60조 정도 할 거다라고 기대를 했었고 저도 거기에 기대를 갖고 있었거든요.,4672,1792,665,0.002095
+G568,W2uIzQOijek,비트코인(암호화폐),crypto,none,none,unspecified,True,False,False,False,,,,,,,,,,,,3313,1792,239,0.000903
+G569,W2uIzQOijek,엔화,fx,none,none,unspecified,True,False,False,False,,,,,,,,,,,그러니깐 이런 부분들이 장기체 금리를 갖다가 이제 뒤흔드는 데다가 또 일본의 «엔화»가 또 이제 워낙에 약세를 보이다 보니까 그 부분에 대한 또 노이즈까지 경계감을 갖고 있는 상황이고,2841,0,297,0.001304
+G570,1Gctl2_suzM,비트코인(암호화폐),crypto,up,up,short,True,True,True,True,,,,,,,,,,,비트코인 역시 오늘 3% 상승하고 있습니다 특히 이제 투표를 본격적으로 시작하면서 더 상승하는 그런 방향으로 가고 있고요,2838,0,269,0.001247
+G571,1Gctl2_suzM,태양광·신재생,sector,none,none,unspecified,True,False,False,False,,,,,,,,,,,자 이것만 보는게 아니라 이제 반대쪽에 자산도 보는게 좋은 거 같은데 대표적으로는 이제 친환경 주식들을 좀 볼 필요가 있을 같습니다 어제 영상에서도 소개시켜 드렸던 «태양광» 주식 퍼스트 솔라 같은 경우는 오늘 0.77% 하락하고 있고 다른 친환경 주식들을 제가 조금 둘러봤는데 전반적으로 뭐 또이또이 하거나 약간 하락을 하고 있습니다,2844,0,336,0.001383
+G572,vvRB-spLnv8,삼성전자,stock,up,up,long,True,True,True,True,,,,,,,,,,,개인적으로 저는 배당과 시세 차익 두 가지 모두를 노릴 수 있는 «삼성 전자»란 주식을 꾸준히 가져가고 있는 투자자다 보니까 굳이 따지면 저는 구조적 성장 투자자가 맞는 거 같아요.,6032,0,743,0.002994
+G573,vvRB-spLnv8,반도체,sector,up,up,long,True,True,True,True,,,,,,,,,,,그러니까 진부한 말처럼 들릴 수도 있겠지만 결국 미래일 살은 «반도체»라고 볼 수 있으니까요.,5437,0,843,0.003045
+G574,vvRB-spLnv8,메모리 반도체(삼전·하이닉스),sector,up,up,long,True,True,True,True,,,,,,,,,,,제가 국장에서만큼은 절대 반도체 주식을 팔지 않는 이유가...개별주 뭐 삼성이나 하이닉스 같은 이런 주식을 꼭 하나 정도는 보유하라고 말씀드리는 이유기도 하거든요.,3064,1664,352,0.001096
+G575,vvRB-spLnv8,SK하이닉스,stock,up,up,long,True,True,True,True,,,,,,,,,,,제가 국장에서만큼은 절대 반도체 주식을 팔지 않는 이유가 ... 반도체 ETF라도 아니면 더 높은 상승률을 원한다면 개별주 뭐 삼성이나 하이닉스 같은 이런 주식을 꼭 하나 정도는 보유하라고 말씀드리는 이유기도 하거든요.,3742,1664,303,0.001167
+G576,vvRB-spLnv8,코스피(한국 증시),index,up,up,unspecified,True,True,True,True,,,,,,,,,,,제가 «국장»에서만큼은 절대 반도체 주식을 팔지 않는 이유가 그리고 «국장»에 투자할 것이라면 최소한 반도체 ETF라도 아니면... 개별주... 꼭 하나 정도는 보유하라고 말씀드리는 이유기도 하거든요.,3865,0,494,0.001954
+G577,vvRB-spLnv8,미국 증시(S&P500),index,up,up,unspecified,True,True,True,True,,,,,,,,,,,반대로 «미장»은 정말 주주 친화적이고 투자하기 좋은 기업들이 진짜 많아요. 그래서 전 과거에도 그랬지만 현재도 «미국 주식»은 평균 수익률을 올리는 용도로 꾸준히 투자해 가고 있고요.,2922,0,555,0.00184
+G578,oRPza9FG97E,삼성전자,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,그럼 배당 성향이 동일하게 유지된다는 가정 하에 보면 «삼성전자»는 이미 25%는 해당이 되는 거고 이제 배당액 10%만 늘리면 되는 거죠.,3248,0,350,0.001512
+G579,oRPza9FG97E,현대차,stock,none,none,unspecified,True,False,True,False,,,,,,,,,,,그리고 «현대차» 같은 경우에는 이제 배당금을 10% 늘리면 아마 24%에서 25%가 될 거거든요. 그럼 이제 여기 해당이 될 수 있는 거고,2857,0,540,0.001794
+G580,oRPza9FG97E,원/달러 환율,fx,none,none,unspecified,True,False,True,False,,,,,,,,,,,"경험하면서 고민하다가 내린 결론이 뭐였냐면은 ... 동시에 부동산 정책이고 동시에 환율 정책이라는 는 생각을 하게 됐어요.
+... 환율에 대한 그런 리스크도 줄일 수 있고",2668,0,353,0.001373
+G581,oRPza9FG97E,미국 증시(S&P500),index,down,down,unspecified,True,True,True,True,,,,,,,,,,,그래서 저는 사실 ... 굳이 복잡하게 막 신경 써 가면서 미국 주식 투자할 필요 없잖아요.,2763,0,395,0.001481
+G582,oRPza9FG97E,가치주·배당주,sector,up,up,long,True,True,True,True,,,,,,,,,,,이제 그렇게 되면 앞으로 우리나라도 이제 «배당주» 투자를 하면서 이제 노후 연금으로 쓰신 분들 점점 많아질 것 같아요. 그렇게 되면 코스피가 오히려 저점을 찍을 때마다 이때 더 «배당주» 투자 들어가야 돼 이러면서 매수해 주는 세력... 우상향하게 되겠네요.,3544,0,580,0.002046
+G583,oRPza9FG97E,코스피(한국 증시),index,up,up,long,True,True,True,True,,,,,,,,,,,내년에도 어쨌든 이제 계속 코스피를 위한 정책들이 계속 나올 거니까 투자자들 입장에서는 기대감을 가지고 같이 해 주면 정말 좋을 것 같습니다.,4584,0,726,0.002598
+G584,oRPza9FG97E,SK하이닉스,stock,up,up,unspecified,True,True,True,True,,,,,,,,,,,"ETF 안에 들어가 있는 개별 기업들 뭐 삼성전자, 하이닉스 이런 기업들의 배당이 늘어나면...주가도 같이 오르잖아요.",2359,0,468,0.001526
+G585,oRPza9FG97E,바이오·제약,sector,none,none,unspecified,True,False,True,False,,,,,,,,,,,[21:11] 평생 40년 동안 비상장 회사로 운영하다가 제가 뭐 뭐 무슨 «제약» 회사 땡땡 «제약» 있잖아요. 그 «제약» 회사도 그런 의심을 받는 거잖아요. 이제 와서 승계 앞두고 상장을 해요.,2189,0,377,0.001301
+G616,oNNLq92wZ1c,SK하이닉스,stock,none,none,unspecified,True,False,False,False,,,,,,,,,,,뭐냐면 «하이닉스»가 우리나라 대표 종목이잖아요. 이렇게 크게 오르니까 수익이 엄청나단 말이에요.,2846,0,275,0.001262
+G617,oNNLq92wZ1c,코스피(한국 증시),index,neutral,neutral,unspecified,True,True,True,True,,,,,,,,,,,코스피도 최근의 변동성이 굉장히 심하고 그리고 최근까지 움직임은 조정도 없이 쭉 올라와서 사람들에게 매수할 기회를 많이 주지 않았어요. 지금은 매수할 시점을 주나 싶은데 또 엄청나게 흔들고 있죠. 그러니까 이 시장을 절대로 만만하게 보지 마세요.,3810,0,639,0.00223
+G618,oNNLq92wZ1c,조선,sector,up,up,long,True,True,True,True,,,,,,,,,,,가치라는 건 올해 내내 반영할 주식이 있는 거고 2년 3년 뒤에 주식이 가치를 반영할 것들이 있는 거고 앞으로 계속적으로 모멘텀이 살아 있으면서 가치가 반영될 종목이 있는 거 그런 것들이 «조선»이겠고 그렇죠.,2943,0,499,0.001734
+G619,oNNLq92wZ1c,로봇,sector,up,up,long,True,True,True,True,,,,,,,,,,,"«로봇»은 뭐 2, 3년 안에 어쩌고 어쩌고 하겠고 올해 안에 가치를 반영하는 건 반도체고",2934,1664,404,0.001167
+G620,oNNLq92wZ1c,반도체,sector,up,up,medium,True,True,True,True,,,,,,,,,,,"로봇은 뭐 2, 3년 안에 어쩌고 어쩌고 하겠고 올해 안에 가치를 반영하는 건 «반도체»고 이렇게 명확한 목적을 가지고 주식을 투자하냐",2931,0,288,0.001309
+G621,oNNLq92wZ1c,미국 증시(S&P500),index,none,none,unspecified,True,False,False,False,,,,,,,,,,,물론 미국 증시도 만만치 않아요. 미국 증시도 그렇게 오른다고 해서 또 모든 사람이 다 수익을 보는 건 아닙니다. 미국 주식도 지금 수익을 못 주고 남들은 다 돈 벌었다고 하는데 난 늦게 들어왔으니까 어떤 투자를 하고 있어요? 곱하기 3 ETF 같은 걸 하고 있잖아요. 그래서 실버 ETF 곱하기 3으로 해서 한 순간에 그냥 돈이 다 없어지고 이런 일들도 지금 일어나고 있는 거예요.,2711,0,352,0.001382
