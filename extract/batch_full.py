@@ -18,6 +18,7 @@ gpt-4.1-mini-2025-04-14, temperature=0, logprobs=True, top_logprobs=20).
 """
 import argparse
 import csv
+import gzip
 import json
 import sys
 import time
@@ -419,7 +420,8 @@ def cmd_collect(_args) -> None:
             continue
         for kind, fid in (("output", b.output_file_id), ("error", b.error_file_id)):
             dest = RAWD / f"{name}_{kind}.jsonl"
-            if fid and not dest.exists():
+            # raw는 받은 뒤 gzip으로 보관한다(15GB → 약 2GB). .gz가 있으면 다시 받지 않는다.
+            if fid and not dest.exists() and not dest.with_suffix(".jsonl.gz").exists():
                 download_file(cl, fid, dest)
         out_path = RECD / f"{name}.jsonl"
         prob_path = RECD / f"{name}_problems.csv"
@@ -427,9 +429,13 @@ def cmd_collect(_args) -> None:
         with open(out_path, "w", encoding="utf-8") as fo:
             for kind in ("output", "error"):
                 p = RAWD / f"{name}_{kind}.jsonl"
-                if not p.exists():
+                if p.exists():
+                    fh = open(p, encoding="utf-8")
+                elif p.with_suffix(".jsonl.gz").exists():
+                    fh = gzip.open(p.with_suffix(".jsonl.gz"), "rt", encoding="utf-8")
+                else:
                     continue
-                for line in open(p, encoding="utf-8"):
+                for line in fh:
                     rec = json.loads(line)
                     cid = rec["custom_id"]
                     seen.add(cid)
