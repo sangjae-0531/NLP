@@ -6,7 +6,7 @@
   코인은 주말에도 값이 있고, 주식은 거래일만 있다. 채점은 달력 날짜 기준으로 맞춘다
 - prices.csv는 Yahoo 데이터라 저장소에 올리지 않는다 (.gitignore)
 
-사용: python3 data/prices/download_prices.py
+사용: python3 data/prices/download_prices.py [START]   # 점수화(p_j 1년 과거)용으로 2023-06-01부터 받음
 """
 import csv
 import sys
@@ -17,7 +17,7 @@ import pandas as pd
 import yfinance as yf
 
 HERE = Path(__file__).parent
-START = "2024-06-01"
+START = sys.argv[1] if len(sys.argv) > 1 else "2024-06-01"
 
 
 def main():
