@@ -20,8 +20,8 @@
 롱숏 = P(Q1) − P(Q_last). 3팩터(KOSPI·S&P500·금) 알파, Newey-West lag 5/20, Treynor-Mazuy(KOSPI),
 분위별 알파, 순열 검정(매월 화자를 분위에 무작위 배정), 거래비용 왕복 0.1%·0.2%.
 
-사용: python3 extract/score.py [--hold 7] [--nq 5] [--k 10] [--perm 1000]
-출력: data/full/scores/H{hold}_q{nq}_k{k}/
+사용: python3 extract/score.py [--hold 7] [--nq 5] [--k 10] [--perm 1000] [--window 12]
+출력: data/full/scores/H{hold}_q{nq}_k{k}[_w{window}]/  (--window: 최근 N개월 청산분만으로 형성, 기본 누적)
 """
 import argparse
 import csv
@@ -133,12 +133,25 @@ def build_positions(calls: pd.DataFrame, px: dict[str, pd.Series], sign: dict[st
     return pos.sort_values(["entry_date", "speaker"]).reset_index(drop=True)
 
 
-def monthly_scores(pos: pd.DataFrame, k: float, nq: int, min_n: int = 10) -> pd.DataFrame:
+def monthly_scores(pos: pd.DataFrame, k: float, nq: int, min_n: int = 10, window: int = 0,
+                   split: str | None = None) -> pd.DataFrame:
+    """window>0이면 최근 window개월 안에 청산된 포지션만으로 점수 (롤링 형성 창), 0이면 누적.
+    split='YYYY-MM'이면 고정 분할: split 전월 말까지 청산분으로 한 번만 점수·분위를 매기고
+    split월부터 끝까지 그대로 적용한다."""
+    if split:
+        s0 = pd.Period(split, freq="M")
+        one = monthly_scores(pos[pos["exit_date"] <= (s0 - 1).to_timestamp(how="end")], k, nq, min_n)
+        one = one[one.form_month == s0 - 1]
+        last = pos["call_month"].max()
+        return pd.concat([one.assign(apply_month=m) for m in pd.period_range(s0, last, freq="M")],
+                         ignore_index=True)
     months = pd.period_range(pos["call_month"].min(), pos["call_month"].max(), freq="M")
     out = []
     for m in months:
         t = m.to_timestamp(how="end")
         done = pos[pos["exit_date"] <= t]
+        if window:
+            done = done[done["exit_date"] > (m - window + 1).to_timestamp(how="start")]
         g = done.groupby("speaker")["e"].agg(["count", "mean"])
         g = g[g["count"] >= min_n]
         if len(g) < nq:
@@ -235,10 +248,17 @@ def main():
     ap.add_argument("--nq", type=int, default=5)
     ap.add_argument("--k", type=float, default=10)
     ap.add_argument("--perm", type=int, default=1000)
+    ap.add_argument("--window", type=int, default=0, help="형성 창 개월 수 (0 = 누적)")
+    ap.add_argument("--split", default=None, help="고정 분할 시작 월 YYYY-MM (그 전 형성, 그 뒤 검정)")
+    ap.add_argument("--calls", default=None, help="콜 파일 (기본 data/full/calls/calls.csv)")
+    ap.add_argument("--cstar", type=float, default=None, help="콜을 min_all_margin ≥ 값으로 추가 필터")
+    ap.add_argument("--tag", default="", help="출력 폴더 꼬리표")
     ap.add_argument("--seed", type=int, default=20261205)
     a = ap.parse_args()
     H, NQ = a.hold, a.nq
-    out = ROOT / f"data/full/scores/H{H}_q{NQ}_k{a.k:g}"
+    out = ROOT / (f"data/full/scores/H{H}_q{NQ}_k{a.k:g}" + (f"_w{a.window}" if a.window else "")
+                  + (f"_split{a.split}" if a.split else "") + (f"_c{a.cstar:g}" if a.cstar is not None else "")
+                  + (f"_{a.tag}" if a.tag else ""))
     out.mkdir(parents=True, exist_ok=True)
     log = []
 
@@ -246,13 +266,17 @@ def main():
         print(s)
         log.append(s)
 
-    calls = pd.read_csv(CALLS, encoding="utf-8-sig")
+    calls = pd.read_csv(ROOT / a.calls if a.calls else CALLS, encoding="utf-8-sig")
+    if a.cstar is not None:
+        calls = calls[calls["min_all_margin"] >= a.cstar].reset_index(drop=True)
     calls["speaker"] = calls["video_id"].map(speakers())
     assert calls["speaker"].notna().all(), "화자표에 없는 영상"
     sign = {r["ticker"]: int(r["sign"]) for r in csv.DictReader(TICKERS.open(encoding="utf-8-sig")) if r["sign"]}
     px = load_prices(set(calls["ticker"]) | set(FACTORS.values()))
     pos = build_positions(calls, px, sign, H)
-    say(f"# 점수화 결과 (보유 {H}거래일, {NQ}분위, k={a.k:g})\n")
+    form = f"고정 분할 {a.split}부터 검정" if a.split else (f"최근 {a.window}개월" if a.window else "누적")
+    say(f"# 점수화 결과 (보유 {H}거래일, {NQ}분위, k={a.k:g}, 형성 창 {form}"
+        + (f", 콜 {a.calls}" if a.calls else "") + (f", c* ≥ {a.cstar:g}" if a.cstar is not None else "") + ")\n")
     say(f"- 콜 {len(calls):,} → 가격·과거창 있는 콜 {pos.attrs['n_calls_priced']:,} → 포지션 {len(pos):,} "
         f"(반복 합침, 방향 엇갈린 묶음 {pos.attrs['n_conf']:,}개 제외)")
     say(f"- 화자 {pos.speaker.nunique()}명, up {int((pos.dir == 1).sum()):,} / down {int((pos.dir == -1).sum()):,}")
@@ -276,10 +300,10 @@ def main():
     say(f"\n## 화자별 초과 적중 (전체 기간, 서술용)\n- |t|>1.96(날짜 군집): "
         f"양수 {int((spk.t_cluster_date > 1.96).sum())}명, 음수 {int((spk.t_cluster_date < -1.96).sum())}명 / {len(spk)}명")
 
-    sc = monthly_scores(pos, a.k, NQ)
+    sc = monthly_scores(pos, a.k, NQ, window=a.window, split=a.split)
     sc.to_csv(out / "monthly_scores.csv", index=False, encoding="utf-8-sig")
     say(f"\n## 월별 분위\n- 분위 형성 {sc.form_month.nunique()}개월 ({sc.form_month.min()} ~ {sc.form_month.max()}), "
-        f"월평균 분류 화자 {sc.groupby('form_month').size().mean():.1f}명")
+        f"월평균 분류 화자 {sc.groupby('apply_month').size().mean():.1f}명")
 
     per = persistence(pos, sc, NQ)
     say("\n## 지속성")
@@ -337,8 +361,14 @@ def main():
         null = []
         for _ in range(a.perm):
             qm = {}
+            fixed = None
             for m, g in grp:
-                qs = rng.permutation(g["q"].values)
+                if a.split:  # 고정 분할은 한 번 섞은 배정을 모든 달에 쓴다
+                    if fixed is None:
+                        fixed = dict(zip(g["speaker"].values, rng.permutation(g["q"].values)))
+                    qs = [fixed[s] for s in g["speaker"].values]
+                else:
+                    qs = rng.permutation(g["q"].values)
                 qm.update({(m, s): q for s, q in zip(g["speaker"].values, qs)})
             qq = np.array([qm.get(kk, 0) for kk in keys])
             ls = (book.returns(qq == 1) - book.returns(qq == NQ))[live]

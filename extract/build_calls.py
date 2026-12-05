@@ -15,8 +15,10 @@
 - pairs_all.csv : 모든 (영상, 대상) 쌍 + 판정 열 (결과 없는 2건 포함, status=no_result)
 - calls.csv     : 점수화에 쓸 콜 (up/down, c* 통과)
 
-사용: python3 extract/build_calls.py
+사용: python3 extract/build_calls.py [--cstar 4.5] [--out data/full/calls]
+  강건성: --cstar 0 --out data/full/calls_c0 (c* 없는 전체 up/down 콜, 비교용)
 """
+import argparse
 import csv
 import json
 import sys
@@ -61,6 +63,12 @@ def cleaned(vid: str):
 
 
 def main() -> None:
+    global C_STAR, OUT
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--cstar", type=float, default=C_STAR)
+    ap.add_argument("--out", default=str(OUT))
+    a = ap.parse_args()
+    C_STAR, OUT = a.cstar, ROOT / a.out if not Path(a.out).is_absolute() else Path(a.out)
     manifest = {r["custom_id"]: r for r in csv.DictReader((B / "manifest.csv").open(encoding="utf-8-sig"))}
     speakers = {r["video_id"]: r for r in csv.DictReader((ROOT / "data/full/video_speakers.csv").open(encoding="utf-8-sig"))}
     recs = load_records()
