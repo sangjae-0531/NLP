@@ -1,0 +1,11 @@
+# Python 3.14 (anaconda) 기준으로 작성. 발표 덱 생성(extract/make_deck_ko.js)은 Node + `npm install pptxgenjs` 필요.
+pandas==3.0.3
+numpy==2.4.6
+scipy==1.18.0
+statsmodels==0.14.6
+matplotlib==3.11.0
+yfinance==1.8.0
+finance-datareader==0.9.202
+kiwipiepy==0.24.1
+tiktoken==0.14.0
+openai==3.52.0  # LLM 추출 재실행 시에만 필요 (.env에 OPENAI_API_KEY)

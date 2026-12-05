@@ -33,3 +33,6 @@ data/gold/label_B_done.csv
 data/gold/label_calibration_done.csv
 data/extract_test/runs/stage2_*/gpt-4.1-mini_t0/G*.json
 .venv-enc/
+
+# 데이터 묶음 (팀 내부 공유용, 저장소에는 올리지 않음)
+data.zip
