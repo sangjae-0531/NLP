@@ -363,6 +363,49 @@ def load_manifest() -> dict[str, dict]:
     return {r["custom_id"]: r for r in csv.DictReader(open(MANIFEST, encoding="utf-8-sig"))}
 
 
+def download_file(cl, fid: str, dest: Path) -> None:
+    """배치 출력 파일 받기. 파트당 ~1.6–1.9GB(logprobs 포함)인데 서버가 ~15분(약 2MB/s)에 연결을 끊고
+    이어받기(Range)도 지원하지 않는다. 그래서 curl로 받은 만큼 쓰고, 잘린 마지막 줄만 버린다.
+    빠진 행은 collect가 problems에 'no result'로 남기고 resync가 일반 호출로 채운다."""
+    import os
+    import subprocess
+    expected = cl.files.retrieve(fid).bytes
+    tmp = dest.with_suffix(".part")
+    t0 = time.time()
+    best = 0
+    for attempt in range(5):  # 연결이 일찍 끊기면 다시 받고, 가장 많이 받은 것을 쓴다
+        try_path = tmp.with_suffix(f".try{attempt}")
+        r = subprocess.run(
+            ["curl", "-sS", "-K", "-", "--max-time", "3000", "-o", str(try_path),
+             f"https://api.openai.com/v1/files/{fid}/content"],
+            input=f'header = "Authorization: Bearer {os.environ["OPENAI_API_KEY"]}"\n',
+            text=True, capture_output=True)
+        got = try_path.stat().st_size if try_path.exists() else 0
+        print(f"    try {attempt}: {got / 1024**2:,.0f} MB, curl exit {r.returncode} {r.stderr.strip()}", flush=True)
+        if got > best:
+            best = got
+            try_path.replace(tmp)
+        else:
+            try_path.unlink(missing_ok=True)
+        if best >= 0.98 * expected:
+            break
+        time.sleep(120)
+    if best == 0:
+        sys.exit(f"download failed {dest.name}")
+    with open(tmp, "rb+") as f:  # 마지막 줄이 잘렸으면 마지막 개행 뒤를 버림
+        f.seek(0, 2)
+        size = f.tell()
+        f.seek(max(0, size - 2_000_000))
+        tail = f.read()
+        if not tail.endswith(b"\n"):
+            f.truncate(size - len(tail) + tail.rfind(b"\n") + 1)
+    tmp.rename(dest)
+    got = dest.stat().st_size
+    note = "complete" if got >= expected - 1 else f"PARTIAL {got / expected:.1%} (curl: {r.stderr.strip()})"
+    print(f"  downloaded {dest.name}: {got / 1024**2:,.0f} / {expected / 1024**2:,.0f} MB, "
+          f"{time.time() - t0:.0f}s, {note}", flush=True)
+
+
 def cmd_collect(_args) -> None:
     st = load_state()
     cl = client()
@@ -377,7 +420,7 @@ def cmd_collect(_args) -> None:
         for kind, fid in (("output", b.output_file_id), ("error", b.error_file_id)):
             dest = RAWD / f"{name}_{kind}.jsonl"
             if fid and not dest.exists():
-                dest.write_bytes(cl.files.content(fid).read())
+                download_file(cl, fid, dest)
         out_path = RECD / f"{name}.jsonl"
         prob_path = RECD / f"{name}_problems.csv"
         n_ok, probs, seen = 0, [], set()
@@ -437,22 +480,37 @@ def cmd_resync(args) -> None:
         for attempt in range(3):
             resp = cl.chat.completions.create(**request_body(cand, snip))
             ch = resp.choices[0]
+            usage = resp.usage.model_dump()
+            usd = costlog.log(usage, script="batch_full.py/resync", prompt_version="stage2_medium",
+                              run=s2.RUN_NAME, model=MODEL, video_id=m["video_id"], stage=cid)
+            if ch.finish_reason == "length":  # temperature 0이라 다시 불러도 또 잘린다 → 포기
+                return None, "finish_reason length"
             if ch.logprobs and ch.logprobs.content:
                 raw = ch.message.content or ""
                 parsed = json.loads(raw)
                 metrics = s2.extract_logprob_metrics(raw, parsed, ch.logprobs.content)
-                usage = resp.usage.model_dump()
-                usd = costlog.log(usage, script="batch_full.py/resync", prompt_version="stage2_medium",
-                                  run=s2.RUN_NAME, model=MODEL, video_id=m["video_id"], stage=cid)
-                return make_record(cand, parsed, metrics, usage, usd, "sync")
+                return make_record(cand, parsed, metrics, usage, usd, "sync"), None
             time.sleep(2 * (attempt + 1))
-        return None
+        return None, "no logprobs after 3 tries"
 
+    def safe(cid: str):
+        try:
+            return (cid, *one(cid))
+        except Exception as e:  # noqa: BLE001 — 한 행 실패로 전체를 멈추지 않는다
+            return cid, None, f"error {e!r}"[:200]
+
+    n_ok, fails = 0, []
     with open(resync_path, "a", encoding="utf-8") as fo, ThreadPoolExecutor(max_workers=8) as ex:
-        for r in ex.map(one, todo):
+        for cid, r, why in ex.map(safe, todo):
             if r:
                 fo.write(json.dumps(r, ensure_ascii=False) + "\n")
                 fo.flush()
+                n_ok += 1
+            else:
+                fails.append((cid, why))
+    print(f"[resync] ok {n_ok}, failed {len(fails)}")
+    for cid, why in fails:
+        print(f"  {cid}: {why}")
 
 
 def main() -> None:
