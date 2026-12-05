@@ -8,7 +8,7 @@
   KST D에 올라온 영상보다 늦다.
 - 같은 화자·같은 티커 반복: 첫 콜(앵커) 진입 뒤 H거래일 안에 진입하는 콜은 하나로 합친다.
   묶음 안에 방향이 엇갈리면 묶음 전체를 뺀다.
-- 화자: guest 영상은 게스트, main 영상은 채널.
+- 화자: data/full/video_speakers.csv의 speaker 열 (화자표 v3.1, 메인 채널 게스트 출연분은 게스트).
 
 점수 (설계안 그대로)
 - hit_j = 보유 수익률이 발언 방향이면 1. p_j = 진입 전까지(2023-06~) 같은 자산의 H거래일 수익률이
@@ -34,6 +34,7 @@ from scipy import stats
 
 ROOT = Path(__file__).resolve().parent.parent
 CALLS = ROOT / "data/full/calls/calls.csv"
+SPEAKERS = ROOT / "data/full/video_speakers.csv"
 PRICES = ROOT / "data/prices/prices.csv"
 TICKERS = ROOT / "data/prices/tickers.csv"
 ASIA_IDX = {"^KS11", "^KQ11", "^N225", "000001.SS"}
@@ -63,8 +64,10 @@ def load_prices(needed: set[str]) -> dict[str, pd.Series]:
     return out
 
 
-def speaker(r) -> str:
-    return r["guest"] if r["source"] == "guest" and isinstance(r["guest"], str) and r["guest"] else r["channel"]
+def speakers() -> dict[str, str]:
+    """video_id → 화자 (화자표 v3.1)."""
+    with SPEAKERS.open(encoding="utf-8-sig") as f:
+        return {r["video_id"]: r["speaker"] for r in csv.DictReader(f)}
 
 
 def build_positions(calls: pd.DataFrame, px: dict[str, pd.Series], sign: dict[str, int], H: int) -> pd.DataFrame:
@@ -244,7 +247,8 @@ def main():
         log.append(s)
 
     calls = pd.read_csv(CALLS, encoding="utf-8-sig")
-    calls["speaker"] = calls.apply(speaker, axis=1)
+    calls["speaker"] = calls["video_id"].map(speakers())
+    assert calls["speaker"].notna().all(), "화자표에 없는 영상"
     sign = {r["ticker"]: int(r["sign"]) for r in csv.DictReader(TICKERS.open(encoding="utf-8-sig")) if r["sign"]}
     px = load_prices(set(calls["ticker"]) | set(FACTORS.values()))
     pos = build_positions(calls, px, sign, H)
